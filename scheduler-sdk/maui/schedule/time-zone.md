@@ -886,7 +886,7 @@ public partial class MainPage : ContentPage
             EndTime = DateTime.Now.AddHours(1),
             StartTimeZone = TimeZoneInfo.FindSystemTimeZoneById("Asia/Kolkata"),
             EndTimeZone = TimeZoneInfo.FindSystemTimeZoneById("Asia/Kolkata")
-        });	
+        });
 
         this.scheduler.AppointmentsSource = appointments;
     }
@@ -917,7 +917,7 @@ Set the specific time zone to schedule using the [TimeZone](https://help.syncfus
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            TimeZone="{Binding SchedulerTimeZoneInfo}">
     </scheduler:SfScheduler>
 </ContentPage>

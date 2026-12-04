@@ -9,9 +9,9 @@ keywords : .net maui smart scheduler
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Getting Started with .NET MAUI AI-Powered Scheduler
+# Getting started with .NET MAUI AI-Powered Scheduler
 
-This section explains how to add the smart scheduler as well as the essential aspects for getting started with the smart Scheduler and also provides a walk-through to configure the [.NET MAUI Smart Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.html) control in a real-time scenario. Follow the steps below to add a .NET Smart Scheduler control to your project.
+This section explains how to configure the [.NET MAUI Smart Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.html) control in a .NET MAUI project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -19,18 +19,18 @@ This section explains how to add the smart scheduler as well as the essential as
 ## Prerequisites
 
 Before proceeding, ensure the following are set up:
-1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later is installed.
-2. Set up a .NET MAUI environment with Visual Studio 2022 (v17.3 or later) or Visual Studio 2026 (18.0.0) or Visual Studio Code. For Visual Studio Code users, ensure that the .NET MAUI workload is installed and configured as described [here.](https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation?view=net-maui-9.0&tabs=visual-studio-code)
+1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
+2. Set up a .NET MAUI environment with Visual Studio 2022 (v17.3 or later), Visual Studio 2026 (18.0.0), or Visual Studio Code. For Visual Studio Code, ensure that the .NET MAUI workload is installed and configured as described [here](https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation?view=net-maui-9.0&tabs=visual-studio-code).
 
-## Step 1: Create a New .NET MAUI Project
+## Step 1: Create a new .NET MAUI project
 
 1. Go to **File > New > Project** and choose the **.NET MAUI App** template.
 2. Name the project and choose a location. Then click **Next**.
 3. Select the .NET framework version and click **Create**.
 
-## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI Smart Scheduler NuGet Package
+## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI Smart Scheduler NuGet package
 
-1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
+1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for [Syncfusion.Maui.SmartScheduler](https://www.nuget.org/packages/Syncfusion.Maui.SmartScheduler) and install the latest version.
 3. Verify that the package and its dependencies are installed correctly.
 
@@ -40,18 +40,18 @@ Before proceeding, ensure the following are set up:
 ## Prerequisites
 
 Before proceeding, ensure the following are set up:
-1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later is installed.
-2. Set up a .NET MAUI environment with Visual Studio Code. 
+1. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later.
+2. Set up a .NET MAUI environment with Visual Studio Code.
 3. Ensure that the .NET MAUI extension is installed and configured as described [here.](https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation?view=net-maui-9.0&tabs=visual-studio-code)
 
-## Step 1: Create a New .NET MAUI Project
+## Step 1: Create a new .NET MAUI project
 
-1. Open the command palette by pressing `Ctrl+Shift+P` and type **.NET:New Project** and enter.
+1. Open the command palette by pressing `Ctrl+Shift+P`, type **.NET:New Project**, and press Enter.
 2. Choose the **.NET MAUI App** template.
 3. Select the project location, type the project name and press **Enter**.
-4. Then choose **Create project.**
+4. Choose **Create project**.
 
-## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI Smart Scheduler NuGet Package
+## Step 2: Install the Syncfusion<sup>&reg;</sup> .NET MAUI Smart Scheduler NuGet package
 
 1. Press <kbd>Ctrl</kbd> + <kbd>`</kbd> (backtick) to open the integrated terminal in Visual Studio Code.
 2. Ensure you're in the project root directory where your .csproj file is located.
@@ -69,15 +69,15 @@ Before proceeding, ensure the following are set up:
 2. Install [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later is installed.
 3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
 
-## Step 1: Create a new .NET MAUI Project
+## Step 1: Create a new .NET MAUI project
 
-1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
-2. Enter the Project Name, Solution Name, and Location.
-3. Select the .NET framework version and click Create.
+1. Go to **File > New Solution**, select **.NET (C#)**, and choose the **.NET MAUI App** template.
+2. Enter the project name, solution name, and location.
+3. Select the .NET framework version and click **Create**.
 
-## Step 2: Install the Syncfusion<sup>®</sup> MAUI Smart Scheduler NuGet Package
+## Step 2: Install the Syncfusion<sup>®</sup> MAUI Smart Scheduler NuGet package
 
-1. In **Solution Explorer,** right-click the project and choose **Manage NuGet Packages.**
+1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for [Syncfusion.Maui.SmartScheduler](https://www.nuget.org/packages/Syncfusion.Maui.SmartScheduler) and install the latest version.
 3. Verify that the package and its dependencies are installed correctly.
 
@@ -99,10 +99,10 @@ Register the Syncfusion core handler in your `CreateMauiApp` method of `MauiProg
 {% tabs %}
 {% highlight c# %}
 builder.ConfigureSyncfusionCore();
-{% endhighlight %} 
+{% endhighlight %}
 {% endtabs %}
 
-## Step 4: Register the AI Service
+## Step 4: Register the AI service
 
 Make sure to add the namespace.
 
@@ -126,7 +126,7 @@ IChatClient azureChatClient = azureOpenAIClient.GetChatClient(deploymentName).As
 
 builder.Services.AddChatClient(azureChatClient);
 builder.ConfigureSyncfusionAIServices();
-{% endhighlight %} 
+{% endhighlight %}
 {% endtabs %}
 
 ## Step 5: Import the namespace
@@ -160,6 +160,6 @@ Initialize [SfSmartScheduler](https://www.syncfusion.com/scheduler-sdk/maui-smar
 
 SfSmartScheduler smartScheduler = new SfSmartScheduler();
 this.Content = smartScheduler;
-    
+
 {% endhighlight %}
 {% endtabs %}

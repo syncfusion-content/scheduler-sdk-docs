@@ -8,34 +8,34 @@ documentation: ug
 keywords : .net maui smartScheduler, maui smart scheduler, ai scheduling, natural language scheduling, resource-aware booking, free time finder, appointment summarization.
 ---
 
-# About Syncfusion® .NET MAUI AI-Powered Scheduler Control
+# About the Syncfusion® .NET MAUI AI-Powered Scheduler control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI AI-Powered Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-smart-scheduler) combines the power of the Scheduler with AI-driven intent understanding. Users can create, update, delete, and explore appointments using plain language, reducing clicks and turning scheduling into a conversation. It respects current view context, resources, and availability, and can detect conflicts, find free time, and summarize schedules.
 
 <img src="images\overview\maui-smart-scheduler-overview.png" width="600" alt=".NET MAUI AI-Powered Scheduler." />
 
-## Business use cases
+## Use cases
 
-- Enterprise applications that require intelligent scheduling with natural language input for faster task management.  
-- Booking systems that support resource-aware scheduling such as rooms, equipment, or personnel availability.  
-- Productivity and calendar applications that provide smart insights such as conflict detection and availability suggestions.  
-- Business tools that require automated scheduling assistance and summarization of appointments.  
-- Scheduler applications where users move across dates or switch active views through conversational prompts in the assist panel instead of using the built-in header controls.  
+- Enterprise applications that require intelligent scheduling with natural language input for faster task management.
+- Booking systems that support resource-aware scheduling such as rooms, equipment, or personnel availability.
+- Productivity and calendar applications that provide smart insights such as conflict detection and availability suggestions.
+- Business tools that require automated scheduling assistance and summarization of appointments.
+- Scheduler applications where users move across dates or switch active views through conversational prompts in the assist panel instead of using the built-in header controls.
 
-## Key features
+## Key capabilities
 
-- **Natural language CRUD** allows creating, updating, and deleting appointments using simple text input.  
-- **Resource-aware booking** allows scheduling based on availability of resources and suggests alternative slots when needed.  
-- **Conflict detection** allows identifying overlapping appointments and proposing resolution options.  
-- **Smart summarization** allows generating quick summaries of schedules or upcoming events.  
-- **Smart navigation** allows moving across dates or switching the active view of the scheduler using natural language input from the assist panel.
+- **Natural language CRUD:** Create, update, and delete appointments using text input.
+- **Resource-aware booking:** Schedule based on resource availability and suggest alternative slots.
+- **Conflict detection:** Identify overlapping appointments and suggest resolution options.
+- **Smart summarization:** Generate summaries of schedules or upcoming events.
+- **Smart navigation:** Move across dates or switch views using natural language input.
     - **Date navigation** supports jumping to an absolute date (e.g., *July 4, 2026*), a week or month range, or a relative date such as *next Friday*.
     - **View switching** supports changing the active view (Day, Week, Work Week, Month, Timeline, or Agenda) through conversational prompts in the assist panel.
-- **Adaptive assist panel** allows displaying AI interaction UI in compact or expanded layouts across devices.  
-- **Assist button customization** allows enabling, disabling, or customizing the trigger UI for AI interactions.  
-- **Event handling** allows controlling how AI-driven changes are applied through manual or automatic workflows.  
-- **Smart rescheduling** allows rescheduling multiple matching appointments at once using a single natural language request.
-- **Custom appointment and resource mapping** allows binding your own business objects as appointments and resources by mapping their properties to the scheduler fields, so the assist view creates, edits, and deletes them directly.
+- **Adaptive assist panel:** Display AI interactions in compact or expanded layouts.
+- **Assist button customization:** Enable, disable, or customize the AI interaction trigger.
+- **Event handling:** Apply AI-driven changes manually or automatically.
+- **Smart rescheduling:** Reschedule multiple matching appointments using a single request.
+- **Custom appointment and resource mapping:** Map business objects to appointments and resources so the assist view can create, edit, and delete them.
 
 ## Globalization
 
@@ -48,14 +48,14 @@ The following table summarizes the globalization support available in this contr
 
 .legend{
   display: inline-flex !important;
-  flex-direction: row !important; 
+  flex-direction: row !important;
   gap: 16px !important;
 }
 </style>
 
 <div class="legend">
 <span style="display: inline-flex; align-items: center; gap: 6px;">
-<img src="../Images/full-support.svg" width="16"> Full Support
+<img src="../Images/full-support.svg" width="16"> Full support
 </span>
 </div>
 
@@ -75,21 +75,21 @@ The following table summarizes the globalization support available in this contr
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
-</tr> 
+</tr>
 </table>
 
 ## Related controls
 
-- [Scheduler](https://help.syncfusion.com/scheduler-sdk/maui/schedule/overview) for traditional scheduling and calendar-based appointment management.  
-- [Smart DataGrid](https://help.syncfusion.com/maui/smartdatagrid/overview) for AI-driven data analysis and interaction in tabular form.  
-- [Calendar](https://help.syncfusion.com/maui/calendar/overview) for basic date selection and navigation interfaces.  
+- [Scheduler](https://help.syncfusion.com/scheduler-sdk/maui/schedule/overview) for traditional scheduling and calendar-based appointment management.
+- [Smart DataGrid](https://help.syncfusion.com/maui/smartdatagrid/overview) for AI-driven data analysis and interaction in tabular form.
+- [Calendar](https://help.syncfusion.com/maui/calendar/overview) for basic date selection and navigation interfaces.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/smartscheduler/getting-started) shows a step‑by‑step guide to begin using the AI‑Powered Scheduler control.  
-- [Smart Scheduler](https://help.syncfusion.com/maui/smartscheduler/working-with-smart-scheduler) explains how AI helps auto‑schedule tasks and events.  
-- [Styles](https://help.syncfusion.com/maui/smartscheduler/styles) helps customize look and feel to match your app design.  
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
+- [Getting Started](https://help.syncfusion.com/maui/smartscheduler/getting-started) shows a step‑by‑step guide to begin using the AI‑Powered Scheduler control.
+- [Smart Scheduler](https://help.syncfusion.com/maui/smartscheduler/working-with-smart-scheduler) explains how AI helps auto‑schedule tasks and events.
+- [Styles](https://help.syncfusion.com/maui/smartscheduler/styles) helps customize look and feel to match your app design.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources
 

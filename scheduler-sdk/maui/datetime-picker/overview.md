@@ -8,62 +8,62 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# About Syncfusion® .NET MAUI Date Time Picker Control
+# About the Syncfusion® .NET MAUI Date Time Picker control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Date Time Picker](https://www.syncfusion.com/maui-controls/maui-datetimepicker) provides a way to pick a date, time, or date and time. The Date Time Picker also enables you to set date ranges and date and time formats and to customize its dialog appearance by configuring its header, footer, and more.
 
-## Business use cases
+## Use cases
 
 - Scheduling and calendar applications that require selecting both date and time for events or appointments.  
 - Booking and reservation systems that depend on validated date-time inputs within specific ranges.  
 - Form-based applications that require structured date and time entry for user data.  
 - Data-driven applications that use time-based filtering and configuration for analytics or reporting.  
 
-## Key features
+## Key capabilities
 
-- **Header view support** allows displaying predefined or custom header text with date and time formatting.
+- **Header view:** Display predefined or custom header text with date and time formatting.
 
    ![Header view in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-header-view.png)
 
-- **Column header view support** allows separating and customizing headers for date and time elements.  
+- **Column header view:** Separate and customize headers for date and time elements.
 
    ![Column header view in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-column-header-view.png)
 
-- **Footer view support** provides OK and Cancel buttons with customizable text and appearance.  
+- **Footer view:** Provide OK and Cancel buttons with customizable text and appearance.
 
    ![Footer view in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-footer-view.png)
 
-- **Selection view support** allows displaying the selected date and time in a configurable section.
+- **Selection view:** Display the selected date and time in a configurable section.
 
    ![Selection view in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-selection-view.png)
 
-- **Date format support** allows representing date values using predefined formats.  
+- **Date formatting:** Represent date values using predefined formats.
 
    ![Date format in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-date-format.png)
 
-- **Time format support** allows configuring time values using predefined formats.  
+- **Time formatting:** Configure time values using predefined formats.
 
    ![Time format in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-time-format.png)
 
-- **Picker mode options** allow displaying the picker in popup or dialog modes with flexible positioning.
+- **Picker modes:** Display the picker in popup or dialog mode with flexible positioning.
 
    ![Picker mode in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-mode.gif)
 
-- **Date restriction support** allows limiting date selection within minimum and maximum values.  
+- **Date restrictions:** Limit date selection to minimum and maximum values.
 
    ![Minimum date in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-minimum-date.png)
 
    ![MAximum date in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-maximum-date.png)
 
-- **Date interval support** allows configuring intervals for days, months, and years. 
+- **Date intervals:** Configure intervals for days, months, and years.
 
    ![Date intervals in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-date-interval.gif)
 
-- **Time interval support** allows configuring intervals for hours, minutes, and seconds.
+- **Time intervals:** Configure intervals for hours, minutes, and seconds.
 
    ![Time intervals in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-time-interval.gif)
 
-- **User interaction support** allows selecting values through intuitive tap and scroll gestures.
+- **User interactions:** Select values through tap and scroll gestures.
 
    ![Picker interactions in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-interaction.gif)  
 
@@ -85,7 +85,7 @@ The following table summarizes the globalization support available in this contr
 
 <div class="legend">
 <span style="display: inline-flex; align-items: center; gap: 6px;">
-<img src="../Images/full-support.svg" width="16"> Full Support
+<img src="../Images/full-support.svg" width="16"> Full support
 </span>
 </div>
 
@@ -114,7 +114,7 @@ The following table summarizes the globalization support available in this contr
 - [Calendar](https://help.syncfusion.com/maui/calendar/overview) for navigating and selecting dates using full calendar views.
 - [Time Picker](https://help.syncfusion.com/maui/timepicker/overview) for picking time values with an intuitive clock‑style interface.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/datetimepicker/getting-started) shows a step‑by‑step guide to begin using the Date Time Picker control.  
 - [Formatting](https://help.syncfusion.com/maui/datetimepicker/formatting) explains how to configure date and time formats.  

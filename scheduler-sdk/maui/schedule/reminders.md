@@ -59,7 +59,7 @@ Reminders can be enabled by setting the [EnableReminder](https://help.syncfusion
 {% endhighlight %}
 {% endtabs %}
 
-## Adding Reminders
+## Adding reminders
 
 Configure the appointment reminders with [SchedulerReminder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerReminder.html). The `SchedulerReminder` has the following properties for reminder alert.
 
@@ -85,7 +85,7 @@ Configure the appointment reminders with [SchedulerReminder](https://help.syncfu
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="Schedule" 
+    <scheduler:SfScheduler x:Name="Schedule"
                            AppointmentsSource="{Binding Events}"
                            EnableReminder="True">
         <scheduler:SfScheduler.BindingContext>
@@ -96,7 +96,7 @@ Configure the appointment reminders with [SchedulerReminder](https://help.syncfu
 
 {% endhighlight %}
 {% highlight c# tabtitle="ReminderViewModel.cs" %}
- public class ReminderViewModel 
+ public class ReminderViewModel
  {
     ...
     public ObservableCollection<SchedulerAppointment> Events { get; set; } = new ObservableCollection<SchedulerAppointment>();
@@ -202,9 +202,9 @@ public class Reminder
     /// Gets or sets a value that decides to notify the reminder before the appointment’s start time.
     /// </summary>
     public TimeSpan TimeBeforeStart { get; set; }
-    
+
     /// <summary>
-    /// Gets or sets the value indicating whether the reminder is dismissed or not. 
+    /// Gets or sets the value indicating whether the reminder is dismissed or not.
     /// </summary>
     public bool IsDismissed { get; set; }
 
@@ -222,7 +222,7 @@ Map those properties of the `Event` class with the [SfScheduler](https://help.sy
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="Schedule" 
+    <scheduler:SfScheduler x:Name="Schedule"
                            AppointmentsSource="{Binding Events}"
                            EnableReminder="True">
         <scheduler:SfScheduler.BindingContext>
@@ -252,7 +252,7 @@ Map those properties of the `Event` class with the [SfScheduler](https://help.sy
 
 {% endhighlight %}
 {% highlight c# tabtitle="ReminderViewModel.cs" %}
-public class ReminderViewModel 
+public class ReminderViewModel
 {
   ...
    public ObservableCollection<Event> Events { get; set; } = new ObservableCollection<Event>();
@@ -332,7 +332,7 @@ public partial class MainPage : ContentPage
 
     private async void Scheduler_ReminderAlertOpening(object sender, ReminderAlertOpeningEventArgs e)
     {
-        bool snooze = await DisplayAlert("Reminder", e.Reminders[0].Appointment.Subject + " - " + e.Reminders[0].Appointment.StartTime.ToString(" dddd, MMMM dd, yyyy, hh:mm tt"), "Snooze", "Dismiss"); 
+        bool snooze = await DisplayAlert("Reminder", e.Reminders[0].Appointment.Subject + " - " + e.Reminders[0].Appointment.StartTime.ToString(" dddd, MMMM dd, yyyy, hh:mm tt"), "Snooze", "Dismiss");
     }
 }
 
@@ -402,7 +402,7 @@ public partial class MainPage : ContentPage
                     e.Reminders[i].IsDismissed = true;
                 }
             }
-        }    
+        }
 
     }
 }
@@ -410,8 +410,8 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Handle Snooze for reminders
-If Snooze time is set to 5 minutes, then the value of reminder [TimeBeforeStart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerReminderMapping.html#Syncfusion_Maui_Scheduler_SchedulerReminderMapping_TimeBeforeStart) property is calculated by 
+## Handle snooze for reminders
+If Snooze time is set to 5 minutes, then the value of reminder [TimeBeforeStart](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerReminderMapping.html#Syncfusion_Maui_Scheduler_SchedulerReminderMapping_TimeBeforeStart) property is calculated by
 
 * For Future appointments, `TimeBeforeStart = Appointment.StartTime - AlertTime - snoozeTime`.
 
@@ -456,7 +456,7 @@ public partial class MainPage : ContentPage
             {
                 e.Reminders[0].TimeBeforeStart = e.Reminders[0].Appointment.StartTime.AddSeconds(DateTime.Now.Second) - DateTime.Now - snoozeTime;
             }
-           
+
             if (!string.IsNullOrEmpty(e.Reminders[0].Appointment.RecurrenceRule))
             {
                 ObservableCollection<SchedulerAppointment> appointments = scheduler.AppointmentsSource as ObservableCollection<SchedulerAppointment>;
@@ -482,7 +482,7 @@ public partial class MainPage : ContentPage
                 {
                     appointments.Add(exceptionAppointment);
                 }
-            }          
+            }
         }
     }
 }

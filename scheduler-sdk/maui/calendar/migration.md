@@ -8,11 +8,11 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---  
 
-# Migration from Xamarin Calendar to .NET MAUI Calendar control 
+# Migration from Xamarin Calendar to .NET MAUI Calendar control
 
-To make the migration from the [Xamarin Calendar](https://www.syncfusion.com/xamarin-ui-controls/xamarin-calendar) to [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) easier, most of the APIs from the Xamarin Calendar were kept in the.NET MAUI Calendar. However, to maintain the consistency of API naming in the .NET MAUI Calendar, some of the APIs have been renamed. Please find the difference in the following topics.
+To make migration from the [Xamarin Calendar](https://www.syncfusion.com/xamarin-ui-controls/xamarin-calendar) to [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) easier, most of the Xamarin Calendar APIs are also available in the .NET MAUI Calendar. Some APIs were renamed to maintain consistent naming conventions. The following topics show the differences.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
@@ -23,7 +23,7 @@ To make the migration from the [Xamarin Calendar](https://www.syncfusion.com/xam
 <td>Syncfusion.Maui.Calendar</td></tr>
 </table>
 
-N> The selection-based `.NET MAUI Calendar` does not manage appointments like the `Xamarin Calendar` does. If you require appointment/events management use `.NET MAUI SfScheduler`.
+N> The selection-based `.NET MAUI Calendar` does not manage appointments like the `Xamarin Calendar`. To manage appointments or events, use `.NET MAUI SfScheduler`.
 
 ## Initialize control
 
@@ -89,7 +89,7 @@ this.Content = calendar;
 </td></tr>
 </table>
 
-## Classes 
+## Classes
 
 <table>
 <tr>
@@ -99,17 +99,17 @@ this.Content = calendar;
 <tr>
 <td>{{'[SelectionRange](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfCalendar.XForms.SelectionRange.html)'| markdownify }}</td>
 <td>{{'[CalendarDateRange](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Calendar.CalendarDateRange.html)'| markdownify }}</td>
-<td>Represents a class which holds the start and end date of the range in SfCalendar.</td>
+<td>Represents the start and end dates of a range in SfCalendar.</td>
 </tr> 
 <tr>
 <td>{{'[MonthViewSettings](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfCalendar.XForms.MonthViewSettings.html)' | markdownify }}</td>
 <td>{{'[CalendarMonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Calendar.CalendarMonthView.html)' | markdownify }}</td>
-<td>Represents a class which is used to configure all the properties and styles of calendar month view.</td>
+<td>Configures the properties and styles of the calendar month view.</td>
 </tr> 
 <tr>
 <td>{{'[YearViewSettings](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfCalendar.XForms.YearViewSettings.html)' | markdownify }}</td>
 <td>{{'[CalendarYearView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Calendar.CalendarYearView.html)' | markdownify }}</td>
-<td>Represents a class which is used to used to configure all the properties and styles of calendar year, decade and century view.</td>
+<td>Configures the properties and styles of the calendar year, decade, and century views.</td>
 </tr>
 <tr>
 <td>{{'[CalendarTappedEventArgs](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfCalendar.XForms.CalendarTappedEventArgs.html)' | markdownify }}</td>
@@ -193,11 +193,11 @@ this.Content = calendar;
 </tr>
 </table>
 
-## Properties 
+## Properties
 
 ### SfCalendar
 
-The following code example, explains how to initialize the properties of the `Xamarin Calendar` and `.NET MAUI Calendar` class.
+The following code examples show how to initialize properties in the `Xamarin Calendar` and `.NET MAUI Calendar` classes.
 
 <table>
 <tr>

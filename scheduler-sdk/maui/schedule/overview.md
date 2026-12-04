@@ -10,70 +10,70 @@ keywords : .net maui scheduler, maui appointment scheduling, .net maui agenda vi
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# About Syncfusion® .NET MAUI Scheduler Control
+# About the Syncfusion® .NET MAUI Scheduler control
 
-The [.NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler) has nine different types of built-in configurable view modes that provides all the common scheduling functionalities to display appointments in different views, and allows users to create and manage appointments efficiently. It exposes user interface for custom working days and hours, and basic operations such as viewing daily/all day/spanned appointments, date navigation, selection, and Data binding to different sources.
+The [.NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler) provides nine configurable views for scheduling appointments. It supports custom working days and hours, date navigation, selection, recurring appointments, resources, and data binding.
 
 ![overview-in-maui-scheduler](images/overview/overview-in-maui-scheduler.png)
 
-## Business use cases
+## Use cases
 
-- Calendar and booking applications that require managing appointments, meetings, and schedules efficiently.  
-- Enterprise systems that track employee schedules, tasks, and resource planning.  
-- Health care and service applications that manage appointments with recurrence and time-based availability.  
-- Productivity and collaboration apps that display events across multiple calendar views for better planning. 
+- Calendar and booking applications that require managing appointments, meetings, and schedules efficiently.
+- Enterprise systems that track employee schedules, tasks, and resource planning.
+- Health care and service applications that manage appointments with recurrence and time-based availability.
+- Productivity and collaboration apps that display events across multiple calendar views for better planning.
 
-## Key features
+## Key capabilities
 
-- **Built‑in views** switch between Day, Week, WorkWeek, Month, Agenda, and Timeline views for flexible scheduling
+- **Built-in views:** Switch between Day, Week, WorkWeek, Month, Agenda, and Timeline views.
 
  ![built-in-views-in-maui-scheduler](images/overview/built-in-views-in-maui-scheduler.png)
 
-- **Appointments** create and manage events with start/end time, subject, and notes
+- **Appointments:** Create and manage events with start and end times, subjects, and notes.
 
  ![appointment-events-in-maui-scheduler](images/overview/appointment-events-in-maui-scheduler.png)
 
-- **Recurrence events** schedule repeating events daily, weekly, monthly, or yearly with exceptions
+- **Recurring appointments:** Schedule repeating events daily, weekly, monthly, or yearly with exceptions.
 
  ![recurring-events-with-exceptions-dates-in-maui-scheduler](images/overview/recurring-events-with-exceptions-dates-in-maui-scheduler.png)
 
-- **Appointment mapping** bind custom data objects to appointments for seamless integration
+- **Appointment mapping:** Bind custom data objects to appointments.
 
-- **Time zone support** schedule across regions with automatic daylight saving adjustments
+- **Time zone support:** Schedule appointments across regions with daylight-saving adjustments.
 
-- **Agenda view** view appointments in a simple list format grouped by week
+- **Agenda view:** View appointments in a list grouped by week.
 
  ![agenda-view-events-in-maui-scheduler](images/overview/agenda-view-events-in-maui-scheduler.png)
 
-- **Timeline month view** display appointments horizontally across days for long‑term planning
+- **Timeline month view:** Display appointments horizontally across days.
 
  ![timeline-month-view-in-maui-scheduler](images/overview/timeline-month-view-in-maui-scheduler.png)
 
-- **First day of the week** customize the start day (e.g., Monday or Sunday) to match regional preferences
+- **First day of the week:** Set Monday, Sunday, or another regional starting day.
 
  ![first-day-of-week-in-maui-scheduler](images/overview/first-day-of-week-in-maui-scheduler.png)
 
-- **Flexible working days** define working and non‑working days for realistic business schedules
+- **Flexible working days:** Define working and non-working days.
 
-- **Date range limits** restrict navigation to minimum and maximum dates for controlled scenarios
+- **Date range limits:** Restrict navigation to a minimum and maximum date.
 
-- **Special time regions** block or highlight unavailable slots such as holidays or breaks
+- **Special time regions:** Block or highlight unavailable slots such as holidays or breaks.
 
  ![recurring-special-time-region-in-maui-scheduler](images/overview/recurring-special-time-region-in-maui-scheduler.png)
 
-- **Blackout dates** disable specific dates to prevent scheduling on restricted days
+- **Blackout dates:** Disable restricted dates.
 
  ![selectable-day-predicate-or-blackout-dates-in-maui-scheduler](images/overview/selectable-day-predicate-or-blackout-dates-in-maui-scheduler.png)
 
-- **Hide leading & Trailing dates** remove extra month dates for a cleaner calendar view
+- **Hide leading and trailing dates:** Remove extra month dates.
 
  ![hide-leading-and-trailing-dates-in-maui-scheduler](images/overview/hide-leading-and-trailing-dates-in-maui-scheduler.png)
 
-- **Custom start & End hours** show only relevant time ranges by hiding unnecessary hours
+- **Custom start and end hours:** Show only relevant time ranges.
 
  ![flexible-working-hours-in-maui-scheduler](images/overview/flexible-working-hours-in-maui-scheduler.png)
 
- N> Looking for the full .NET MAUI Scheduler component overview, features, pricing, and documentation? Visit the [.NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler) page. 
+ N> Looking for the full .NET MAUI Scheduler component overview, features, pricing, and documentation? Visit the [.NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler) page.
 
 ## Globalization
 
@@ -86,14 +86,14 @@ The following table summarizes the globalization support available in this contr
 
 .legend{
   display: inline-flex !important;
-  flex-direction: row !important; 
+  flex-direction: row !important;
   gap: 16px !important;
 }
 </style>
 
 <div class="legend">
 <span style="display: inline-flex; align-items: center; gap: 6px;">
-<img src="../Images/full-support.svg" width="16"> Full Support
+<img src="../Images/full-support.svg" width="16"> Full support
 </span>
 </div>
 
@@ -113,21 +113,21 @@ The following table summarizes the globalization support available in this contr
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
-</tr> 
+</tr>
 </table>
 
 ## Related controls
 
-- [Calendar](https://help.syncfusion.com/maui/calendar/overview) for date navigation and selection using calendar UI.  
-- [DataGrid](https://help.syncfusion.com/maui/datagrid/overview) for managing and displaying appointment data in tables.  
-- [Kanban](https://help.syncfusion.com/maui/kanban-board/overview) for workflow-based task management views.  
+- [Calendar](https://help.syncfusion.com/maui/calendar/overview) for date navigation and selection using calendar UI.
+- [DataGrid](https://help.syncfusion.com/maui/datagrid/overview) for managing and displaying appointment data in tables.
+- [Kanban](https://help.syncfusion.com/maui/kanban-board/overview) for workflow-based task management views.
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/scheduler-sdk/maui/schedule/getting-started) shows a step‑by‑step guide to begin using the Scheduler control.  
-- [Day Week Views](https://help.syncfusion.com/scheduler-sdk/maui/schedule/day-week-views) explains how to switch between day and week layouts for flexible scheduling.  
-- [Appointments](https://help.syncfusion.com/scheduler-sdk/maui/schedule/appointments) helps manage appointments and data binding.  
-- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples. 
+- [Getting Started](https://help.syncfusion.com/scheduler-sdk/maui/schedule/getting-started) shows a step‑by‑step guide to begin using the Scheduler control.
+- [Day Week Views](https://help.syncfusion.com/scheduler-sdk/maui/schedule/day-week-views) explains how to switch between day and week layouts for flexible scheduling.
+- [Appointments](https://help.syncfusion.com/scheduler-sdk/maui/schedule/appointments) helps manage appointments and data binding.
+- [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources
 

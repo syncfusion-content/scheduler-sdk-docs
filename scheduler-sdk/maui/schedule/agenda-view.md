@@ -19,7 +19,7 @@ N> When the desktop view width is less than 600, the scheduler will display the 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="4" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <scheduler:SfScheduler x:Name="scheduler" View="Agenda" />
@@ -135,7 +135,7 @@ You can style the date format, height, text style, and background color by using
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="8 9 10" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <scheduler:SfScheduler x:Name="scheduler" View="Agenda">
@@ -189,7 +189,7 @@ You can customize the month header appearance of scheduler by using the [MonthHe
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8 9 10 11 12 13" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <scheduler:SfScheduler x:Name="scheduler" View="Agenda">
@@ -213,7 +213,7 @@ You can customize the month header appearance of scheduler by using the [MonthHe
 
 ![month-header-appearence-template-customization-in-maui-scheduler](images/agenda-view/month-header-appearence-template-customization-in-maui-scheduler.png)
 
-N> 
+N>
 * The default values for `DateFormat` and `Height` are `MMMM yyyy` and `150,` respectively.
 * For desktop UI, The agenda view displays the appointment only.
 
@@ -224,7 +224,7 @@ You can customize the month header appearance by using the [MonthHeaderTemplate]
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="20" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <Grid>
@@ -275,7 +275,7 @@ namespace GettingStarted
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
 
 using Syncfusion.Maui.Scheduler;
@@ -291,7 +291,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %} 
+{% endhighlight %}
 {% endtabs %}
 
 N>
@@ -308,7 +308,7 @@ You can style the date format, height, text style, and background color by using
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="8 9 10" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <scheduler:SfScheduler x:Name="scheduler" View="Agenda">
@@ -356,7 +356,7 @@ public partial class MainPage : ContentPage
 
 ![week-header-appearence-text-style-customization-in-maui-scheduler](images/agenda-view/week-header-appearence-text-style-customization-in-maui-scheduler.png)
 
-N> 
+N>
 * The default value for `DateFormat,` and `Height` are `MMM dd,` and `30` respectively.
 * For desktop UI, The agenda view displays the appointment only.
 
@@ -472,7 +472,7 @@ You can style the day format, day text style, date text style, and background co
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="8 9" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <scheduler:SfScheduler x:Name="scheduler" View="Agenda">
@@ -624,7 +624,7 @@ The appointment text style can be customized by using the [AppointmentTextStyle]
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -675,14 +675,14 @@ public partial class MainPage : ContentPage
 
 ![appointment-text-appearence-customization-in-maui-scheduler](images/agenda-view/appointment-text-appearence-customization-in-maui-scheduler.png)
 
-## Customize "No Events" Text Appearance
+## Customize "No Events" text appearance
 
 The appearance of the "No events" text in the Agenda view can be customized using the [`NoEventsTextStyle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAgendaView.html#Syncfusion_Maui_Scheduler_SchedulerAgendaView_NoEventsTextStyle) property of the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html). This allows modification of font size, color, and other text attributes.
 
 {% tabs %}
 {% highlight XAML hl_lines="10 11 12" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -740,7 +740,7 @@ You can customize the appointment time format of the scheduler by using the [App
 {% highlight XAML hl_lines="6" %}
 
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <scheduler:SfScheduler x:Name="scheduler" View="Agenda">
@@ -773,14 +773,14 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Show or Hide Empty Days 
+## Show or hide empty days
 
 The [HideEmptyDays](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAgendaView.html#Syncfusion_Maui_Scheduler_SchedulerAgendaView_HideEmptyDays) property controls the visibility of days without appointments in the AgendaView. By default, all days are displayed, including those that do not contain any appointments. Setting `HideEmptyDays` to `true` hides empty days and displays only dates that contain scheduled appointments, resulting in a more compact agenda view.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="7" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -811,7 +811,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![Hide-days-without-appointment-in-agenda-view-in-Maui-Scheduler](images/agenda-view/hide-empty-days-in-agenda-view.png)
@@ -823,7 +823,7 @@ The [.NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-schedule
 {% tabs %}
 {% highlight XAML hl_lines="15" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 

@@ -8,56 +8,56 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# About Syncfusion® .NET MAUI Calendar Control
+# About the Syncfusion® .NET MAUI Calendar control
 
-Syncfusion<sup>&reg;</sup> [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) is a calendar control that allows users to select a Single date, Multiple dates, or a Range of dates. It provides various view options such as a Month, Year, Decade, and Century, which allow users to quickly navigate to the desired date. It also supports minimum dates, maximum dates, enable past dates, and disabled dates to restrict the date selection.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) control supports single, multiple, and range date selection. It provides month, year, decade, and century views, along with date restrictions and navigation options.
 
-## Business use cases
+## Use cases
 
 - Booking and reservation applications that require date selection and scheduling workflows.  
 - Business applications that depend on date-based filtering and data analysis.  
 - Event management systems that require navigation across months, years, and custom date ranges.  
 - Form-based applications that need single, multiple, or range date selection inputs.  
 
-## Key features
+## Key capabilities
 
-- **Multiple calendar view modes** allow switching between Month, Year, Decade, and Century views for easy navigation.
+- **Multiple view modes:** Switch between Month, Year, Decade, and Century views.
 
    ![Multiple views in .NET MAUI Calendar.](images/overview/maui-multiple-views.png)
 
-- **Quick navigation** enables moving across different date levels efficiently using hierarchical calendar views.
+- **Quick navigation:** Move across date levels using hierarchical calendar views.
 
-- **Enable and disable built-in view switching** allows enabling or restricting navigation between calendar views based on interaction.
+- **View switching:** Enable or restrict navigation between calendar views.
 
    ![Single selection in .NET MAUI Calendar.](images/overview/maui-single-selection.png)
 
-- **Date selection** support selecting single, multiple, range, or multiple range of dates programmatically or through user interaction.
+- **Date selection:** Select a single date, multiple dates, or date ranges programmatically or through user interaction.
 
    ![Selection Modes in .NET MAUI Calendar.](images/overview/maui-selection-modes.png)
 
-- **Limit date selection** allows limiting selectable dates using minimum and maximum range values.
+- **Date restrictions:** Limit selectable dates with minimum and maximum values.
 
    ![Limit date selection in .NET MAUI Calendar.](images/overview/maui-min-max-date.png)
 
-- **Change first day of week** allows setting the starting day of the week based on regional or application requirements.
+- **First day of week:** Set the starting day based on regional or application requirements.
 
    ![First day of week in .NET MAUI Calendar.](images/overview/maui-first-day-of-week.png)
 
-- **Selectable day predicate** allows disabling specific dates such as weekends or holidays to control user interaction.
+- **Selectable day predicate:** Disable specific dates, such as weekends or holidays.
 
    ![Selectable day predicate in .NET MAUI Calendar.](images/overview/maui-selectable-day-predicate.png)
 
-- **Highlight weekends and special dates** enables highlighting weekends and special dates using custom styles and colors.
+- **Special date styles:** Highlight weekends and other special dates with custom styles and colors.
 
    ![Weekend days highlighted in .NET MAUI Calendar.](images/overview/maui-weekends-dates.png)
 
    ![Special dates highlighted in .NET MAUI Calendar.](images/overview/maui-special-dates.png)
 
-- **Right to left (RTL)** allows adapting the layout for RTL languages such as Arabic and Hebrew.
+- **Right-to-left (RTL):** Adapt the layout for RTL languages such as Arabic and Hebrew.
 
    ![Right-to-left rendering in .NET MAUI Calendar.](images/overview/maui-rtl.png)
 
-- **Globalization** ensure that date and time values are displayed based on regional and cultural settings.
+- **Globalization:** Display date and time values based on regional and cultural settings.
 
    ![Globalization for month view in .NET MAUI Calendar.](images/overview/maui-month-view-globalization.png)
 
@@ -79,7 +79,7 @@ The following table summarizes the globalization support available in this contr
 
 <div class="legend">
 <span style="display: inline-flex; align-items: center; gap: 6px;">
-<img src="../Images/full-support.svg" width="16"> Full Support
+<img src="../Images/full-support.svg" width="16"> Full support
 </span>
 </div>
 
@@ -93,7 +93,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui/calendar/overview" aria-label="Navigate to Calendar overview">Calendar</a>
+<td><a href="/maui/calendar/overview" aria-label="Navigate to Calendar overview">Calendar</a></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
@@ -108,7 +108,7 @@ The following table summarizes the globalization support available in this contr
 - [Scheduler](https://help.syncfusion.com/scheduler-sdk/maui/schedule/overview) for managing appointments and scheduling workflows.  
 - [Date Time Picker](https://help.syncfusion.com/maui/datetimepicker/overview) for selecting combined date and time values.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/calendar/getting-started) shows how to begin using the Calendar control step by step.  
 - [Selection modes](https://help.syncfusion.com/maui/calendar/selections) explain different date selection behaviors.  
@@ -284,7 +284,7 @@ Explore Features
     <h3 class="form-title">Tutorial Videos</h3>
 </div>
     <div class="form-description">
-      Watch step‑by‑step video guides to quickly understand concepts and implementation.
+      Watch step-by-step video guides to quickly understand concepts and implementation.
     </div>
     <a href="https://www.syncfusion.com/tutorial-videos/maui/calendar" class="explore-link">
     Watch now
@@ -302,7 +302,7 @@ Explore Features
     <h3 class="form-title">Knowledge Base</h3>
 </div>
     <div class="form-description">
-       Find practical solutions, troubleshooting tips and how‑to guides for common scenarios.
+       Find practical solutions, troubleshooting tips and how-to guides for common scenarios.
     </div>
     <a href="https://support.syncfusion.com/kb/cross-platforms/section/1219" class="explore-link">
 Search KB's
@@ -320,7 +320,7 @@ Search KB's
     <h3 class="form-title">Blogs</h3>
 </div>
     <div class="form-description">
-      Discover in‑depth articles, use cases and expert insights from our developers.
+      Discover in-depth articles, use cases and expert insights from our developers.
     </div>
     <a href="https://www.syncfusion.com/blogs/category/net-maui" class="explore-link">
 Read Blogs

@@ -8,26 +8,26 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# AI-powered Appointment Booking in .NET MAUI Scheduler
+# AI-powered appointment booking in .NET MAUI Scheduler
 
 This guide walks you through building a smart scheduling interface using [.NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler) ([SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html)) powered by AI via Azure OpenAI. Utilizing the new AI AssistView ([SfAIAssistView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.AIAssistView.SfAIAssistView.html)) control, users can easily book appointments and check resource availability with the help of AI assistance.
 
-## Integrating Azure OpenAI with the .NET MAUI App
+## Integrating Azure OpenAI with the .NET MAUI app
 
-### Step 1: Set Up the .NET MAUI Project
+### Step 1: Set up the .NET MAUI project
 
 - Create a new [.NET MAUI app](https://learn.microsoft.com/en-us/dotnet/maui/get-started/first-app?view=net-maui-9.0&viewFallbackFrom=net-maui-7.0&tabs=vswin&pivots=devices-android) using [Visual Studio](https://visualstudio.microsoft.com/).
 - Add the required [NuGet](https://www.nuget.org/) packages:
 `Syncfusion.Maui.Scheduler`
 `Syncfusion.Maui.AIAssistView` and [`Azure.AI.OpenAI`](https://www.nuget.org/packages/Azure.AI.OpenAI/1.0.0-beta.12)
 
-### Step 2: Set Up Azure OpenAI
+### Step 2: Set up Azure OpenAI
 
 To enable AI functionality in your .NET MAUI Scheduler, first ensure that you have access to [Azure OpenAI](https://azure.microsoft.com/en-in/products/ai-foundry/models/openai/). In the Azure portal, create an Azure OpenAI resource and deploy a model such as GPT-35. Assign a deployment name (for example, GPT35Turbo) that you’ll reference in your application code. Finally, copy the API key and endpoint URL from the resource settings, as these are required for authentication and communication with the OpenAI service.
 
-### Step 3: Connect to the Azure OpenAI.
+### Step 3: Connect to Azure OpenAI
 
-To connect your .NET MAUI app to Azure OpenAI, create a service class that handles communication with the AI model. 
+To connect your .NET MAUI app to Azure OpenAI, create a service class that handles communication with the AI model.
 
 {% tabs %}
 
@@ -43,7 +43,7 @@ public class AzureAIServices : AzureBaseService
     /// </summary>
     public AzureAIServices()
     {
-        
+
     }
 }
 
@@ -67,7 +67,7 @@ In this service, define a method called `GetResultsFromAI`. This method takes a 
         /// </summary>
         public AzureAIServices()
         {
-            
+
         }
 
         /// <summary>
@@ -171,9 +171,9 @@ Within the base service class (AzureBaseService), initialize the OpenAIClient wi
 
 {% endtabs %}
 
-## Implementing AI-powered Smart Appointment Booking in .NET MAUI Scheduler
+## Implementing AI-powered smart appointment booking in .NET MAUI Scheduler
 
-### Step 1: Add the Scheduler and AIAssistView Controls
+### Step 1: Add the Scheduler and AIAssistView controls
 
 To design the scheduling interface, add the Scheduler control to display appointments and the AIAssistView control to collect user input.
 
@@ -242,7 +242,7 @@ xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Mau
     </scheduler:SchedulerResourceView>
   </scheduler:SfScheduler.ResourceView>
 </scheduler:SfScheduler>
- 
+
 {% endhighlight %}
 
 {% endtabs %}
@@ -271,14 +271,14 @@ xmlns:aiassistview="clr-namespace:Syncfusion.Maui.AIAssistView;assembly=Syncfusi
    <Shadow Brush="Black" Offset="0,0" Radius="1" Opacity="0.5" />
  </aiassistview:SfAIAssistView.Shadow>
 </aiassistview:SfAIAssistView>
- 
+
 {% endhighlight %}
 
 {% endtabs %}
 
 Place both controls in your layout to allow users to interact with the scheduler easily and view their scheduled events.
 
-### Step 2: Capture User Requests in SfAIAssistView
+### Step 2: Capture user requests in SfAIAssistView
 
 When the user enters text in the SfAIAssistView chat panel, the request is passed to the AI service. You can capture this input by handling the `Request` event in the AssistViewBehavior.cs file:
 
@@ -305,12 +305,12 @@ private async void OnAssistViewRequest(object? sender, RequestEventArgs e)
         }
     }
 }
- 
+
 {% endhighlight %}
 
 {% endtabs %}
 
-### Step 3: Send User Request to AI
+### Step 3: Send user requests to AI
 
 The SchedulerViewModel contains logic to process the request and fetch AI-generated responses.
 
@@ -330,14 +330,14 @@ public async Task GetAIResults(string query)
     AssistItem botMessage = new AssistItem() { Text = reply, ShowAssistItemFooter = false };
     this.Messages.Add(botMessage);
 }
- 
+
 {% endhighlight %}
 
 {% endtabs %}
 
 Here, the user’s request is sent to Azure OpenAI, and the response is shown in the AIAssistView chat.
 
-### Step 4: Generate Appointment Slots with AI
+### Step 4: Generate appointment slots with AI
 
 The core logic for finding available slots is inside the `GetRecommendation` method. This builds a prompt with constraints like doctor working hours, appointment duration, and JSON output format.
 
@@ -368,14 +368,14 @@ private async Task<string> GetRecommendation(string userInput)
     var jsonObj = JObject.Parse(returnMessage);
     ...
 }
- 
+
 {% endhighlight %}
 
 {% endtabs %}
 
 The AI service responds with structured appointment slot details in JSON format.
 
-### Step 5: Parse AI Response
+### Step 5: Parse the AI response
 
 Once the AI returns JSON, it is parsed into usable Scheduler collections for both doctors.
 
@@ -420,14 +420,14 @@ this.JohnResourceIDCollection = doctorAppointments["Doctor2"].ResourceIds;
 this.SophiaAvailableTimeSlots = GenerateTimeSlots(SophiaStartTimeCollection);
 this.JohnAvailableTimeSlots = GenerateTimeSlots(JohnStartTimeCollection);
 return GenerateFinalTimeSlots(userInput);
- 
+
 {% endhighlight %}
 
 {% endtabs %}
 
 This ensures Doctor1 and Doctor2 get separate collections of appointments.
 
-### Step 6: Display Available Slots
+### Step 6: Display available slots
 
 The parsed results are then shown to the user in natural text format via AssistView:
 
@@ -457,14 +457,14 @@ private string GenerateFinalTimeSlots(string userInput)
         return $"Doctor Sophia available appointment slots are\n {SophiaAvailedTimeSlots}\nDoctor John available appointment slots are\n {johnAvailedTimeSlots}\nEnter the time (hh:mm tt) to book an appointment.";
     }
 }
- 
+
 {% endhighlight %}
 
 {% endtabs %}
 
 The user can then select a specific time slot to confirm an appointment.
 
-### Step 7: Fetch Response from Azure OpenAI
+### Step 7: Fetch the response from Azure OpenAI
 
 The communication with Azure OpenAI is handled in the `GetResultsFromAI` method:
 
@@ -498,14 +498,14 @@ public async Task<string> GetResultsFromAI(string userPrompt)
 
     return string.Empty;
 }
- 
+
 {% endhighlight %}
 
 {% endtabs %}
 
 This ensures the AI always responds with structured, appointment-ready data.
 
-### Step 8: Confirm and Add Appointments
+### Step 8: Confirm and add appointments
 
 Once the user selects or confirms a suggested slot, the AI finalizes the appointment details. The confirmed appointment is then programmatically added to the scheduler’s appointments collection. As a result, the scheduler UI automatically updates to reflect the newly created event.
 
@@ -577,7 +577,7 @@ private async void OnAssistViewRequest(object? sender, RequestEventArgs e)
         }
     }
 }
- 
+
 {% endhighlight %}
 
 {% endtabs %}
@@ -609,7 +609,7 @@ private async void OnAssistViewRequest(object? sender, RequestEventArgs e)
 
      (this.Scheduler!.AppointmentsSource as ObservableCollection<SchedulerAppointment>)?.AddRange(this.SchedulerViewModel?.Appointments!);
  }
- 
+
 {% endhighlight %}
 
 {% endtabs %}

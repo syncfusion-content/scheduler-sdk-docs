@@ -9,11 +9,11 @@ keywords: .net maui scheduler, .net maui scheduler ics export, .net maui schedul
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Import and Export iCalendar (.ICS) Files in .NET MAUI Scheduler
+# Import and export iCalendar (.ICS) files in .NET MAUI Scheduler
 
 The .NET MAUI Scheduler supports importing and exporting appointments using the industry-standard iCalendar (.ics) format. This feature enables smooth data exchange between Syncfusion Scheduler and popular calendar applications such as Microsoft Outlook, Google Calendar, Apple Calendar, and Thunderbird. Appointment information remains intact when exported to an ICS file and imported back into the Scheduler.
 
-## Platform Configuration
+## Platform configuration
 
 Before using ICS import and export functionality, configure the required permissions for your target platform.
 
@@ -30,7 +30,7 @@ Add the following entries to `Info.plist`:
 <true/>
 ```
 
-### macOS (Mac Catalyst)
+### macOS (mac catalyst)
 
 Add the following entry to `Info.plist`:
 
@@ -64,11 +64,11 @@ Add the following permissions to `AndroidManifest.xml`:
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 ```
-## Exporting Appointments to an ICS File
+## Exporting appointments to an ICS file
 
 Use the [ExportToICalendar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ExportToICalendar_System_String_) method to export all appointments in the scheduler to an iCalendar (.ics) file. The method accepts an optional fileName parameter that specifies the name of the exported file. If no file name is provided, a default file name is used. The exported file is saved to a platform-specific location.
 
-### Export with a Custom File Name
+### Export with a custom file name
 
 {% tabs %}
 {% highlight c# tabtitle="C#" hl_lines="5" %}
@@ -83,7 +83,7 @@ await scheduler.ExportToICalendar("MyAppointments");
 
 This creates an ICS file named MyAppointments.ics.
 
-### Export with the Default File Name
+### Export with the default file name
 
 {% tabs %}
 {% highlight c# tabtitle="C#" hl_lines="5" %}
@@ -98,7 +98,7 @@ await scheduler.ExportToICalendar();
 
 This exports the appointments using the default file name.
 
-### Export Location by Platform
+### Export location by platform
 
 The location of the exported ICS file varies depending on the platform:
 
@@ -107,7 +107,7 @@ The location of the exported ICS file varies depending on the platform:
 - **macOS**: The exported file is saved in the `Downloads` folder.
 - **iOS**: The exported file can be accessed from `App Files > Recent` or by navigating to `Files > Browse > App Name > Exported file`.
 
-## Importing Appointments from an ICS File
+## Importing appointments from an ICS file
 
 Use the [ImportICalendar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ImportICalendar) method to select and import appointments from an existing `.ics` file.
 
@@ -124,14 +124,14 @@ await scheduler.ImportICalendar();
 
 The [ImportICalendar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ImportICalendar) method opens the platform file picker for selecting an ICS file. Upon import, the appointments are automatically added to the scheduler data source.
 
-## Supported Appointment Properties
+## Supported appointment properties
 
 The following appointment properties are preserved during ICS import and export:
 
 <table border="1">
     <tr>
         <th>SchedulerAppointment<br/>
-            <br/></th>        
+            <br/></th>
         <th>ICS Property<br/>
             <br/></th>
     </tr>

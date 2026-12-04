@@ -9,7 +9,7 @@ keywords : .net maui scheduler, .net maui timelineview, .net maui timeline day v
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Timeline Views in .NET MAUI Scheduler
+# Timeline views in .NET MAUI Scheduler
 
 The timeline view displays the dates along the horizontal time axis with the desired number of days. See the past or future dates by scrolling to the right or left. The appointments on a specific day will be arranged in the respective timeslots based on their duration.
 
@@ -31,10 +31,10 @@ The [.NET MAUI Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sc
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                             View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
-            <scheduler:SchedulerTimelineView 
+            <scheduler:SchedulerTimelineView
                             NumberOfVisibleDays="3"/>
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>
@@ -72,10 +72,10 @@ The time interval between the time slots in the timeline day, timeline week, and
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                         View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
-            <scheduler:SchedulerTimelineView 
+            <scheduler:SchedulerTimelineView
                         TimeInterval="2:0:0" />
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>
@@ -115,10 +115,10 @@ The Time interval width can be customized for each time slot cell of the timelin
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                             View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
-            <scheduler:SchedulerTimelineView 
+            <scheduler:SchedulerTimelineView
                         TimeIntervalWidth="120" />
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>
@@ -158,10 +158,10 @@ The [NonWorkingDays](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Schedul
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                         View="TimelineWorkWeek">
         <scheduler:SfScheduler.TimelineView>
-            <scheduler:SchedulerTimelineView 
+            <scheduler:SchedulerTimelineView
                         NonWorkingDays="Monday,Wednesday" />
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>
@@ -199,10 +199,10 @@ The [HideNonWorkingDays](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sch
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                         View="TimelineMonth">
         <scheduler:SfScheduler.TimelineView>
-            <scheduler:SchedulerTimelineView 
+            <scheduler:SchedulerTimelineView
                         NonWorkingDays="Monday,Wednesday" HideNonWorkingDays = "True"/>
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>
@@ -243,10 +243,10 @@ The default values for [StartHour](https://help.syncfusion.com/cr/maui/Syncfusio
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                         View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
-                <scheduler:SchedulerTimelineView 
+                <scheduler:SchedulerTimelineView
                         StartHour="9"
                         EndHour="16" />
         </scheduler:SfScheduler.TimelineView>
@@ -285,7 +285,7 @@ N>
 
 N> [View sample in GitHub](https://github.com/SyncfusionExamples/maui-scheduler-examples/tree/main/HighlightWorkingHour)
 
-## Major and minor ticks in Timeline view
+## Major and minor ticks in timeline view
 
 The Scheduler supports displaying minor ticks in `TimelineDay`, `TimelineWeek`, and `TimelineWorkWeek` views to provide a more detailed timescale representation. Minor ticks are displayed between major time slots, making it easier to identify and work with shorter scheduling intervals.
 
@@ -299,11 +299,11 @@ The [TimeSlotCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Schedule
 {% tabs %}
 {% highlight XAML hl_lines="8" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="TimelineDay">
         <scheduler:SfScheduler.TimelineView>
             <scheduler:SchedulerTimelineView TimeSlotCount="2" />
@@ -337,11 +337,11 @@ The [MinorTickTimeFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sc
 {% tabs %}
 {% highlight XAML hl_lines="8" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="TimelineDay">
         <scheduler:SfScheduler.TimelineView>
             <scheduler:SchedulerTimelineView TimeSlotCount="2" MinorTickTimeFormat="H:mm" />
@@ -376,11 +376,11 @@ The appearance of minor tick labels can be customized using the [MinorTickTextSt
 {% tabs %}
 {% highlight xaml hl_lines="9 10 11" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="TimelineDay">
         <scheduler:SfScheduler.TimelineView>
             <scheduler:SchedulerTimelineView TimeSlotCount="2">
@@ -512,7 +512,7 @@ public partial class MainPage : ContentPage
             EnablePointerInteraction = false,
             RecurrenceRule = "FREQ=DAILY;INTERVAL=1",
         };
-        
+
         timeRegions.Add(timeRegion);
         return timeRegions;
     }
@@ -607,7 +607,7 @@ public partial class MainPage : ContentPage
             TextColor = Colors.DarkBlue,
             FontSize = 14,
         };
-        
+
         var timeRegions = new ObservableCollection<SchedulerTimeRegion>();
         var timeRegion = new SchedulerTimeRegion()
         {
@@ -639,7 +639,7 @@ You can customize the time region appearance by using the [TimeRegionTemplate](h
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                             View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
             <scheduler:SchedulerTimelineView>
@@ -681,7 +681,7 @@ public partial class MainPage : ContentPage
             EnablePointerInteraction = false,
             Background = Brush.Orange,
         };
-        
+
         timeRegions.Add(timeRegion);
         return timeRegions;
     }
@@ -716,7 +716,7 @@ You can customize the time region appearance by using the [TimeRegionTemplate](h
             </DataTemplate>
             <local:TimeRegionTemplateSelector x:Key="timeRegionTemplateSelector"  TimeRegionsTemplate="{StaticResource timeRegiontemplate}"  TimeRegionsTemplate1="{StaticResource timeRegiontemplate1}" />
         </Grid.Resources>
-        <scheduler:SfScheduler x:Name="scheduler" 
+        <scheduler:SfScheduler x:Name="scheduler"
                                 View="TimelineWeek">
             <scheduler:SfScheduler.TimelineView>
                 <scheduler:SchedulerTimelineView TimeRegionTemplate = "{StaticResource timeRegionTemplateSelector}"/>
@@ -744,7 +744,7 @@ public class TimeRegionTemplateSelector : DataTemplateSelector
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
 
 using Syncfusion.Maui.Scheduler;
@@ -788,7 +788,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %} 
+{% endhighlight %}
 {% endtabs %}
 
 N>
@@ -843,7 +843,7 @@ public partial class MainPage : ContentPage
             Text = "Holiday",
             EnablePointerInteraction = false,
         };
-        
+
         timeRegions.Add(timeRegion);
         return timeRegions;
     }
@@ -864,10 +864,10 @@ The [.NET MAUI Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sc
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                         View="TimelineDay">
         <scheduler:SfScheduler.TimelineView>
-            <scheduler:SchedulerTimelineView 
+            <scheduler:SchedulerTimelineView
                         TimeIntervalWidth="-1" />
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>
@@ -905,10 +905,10 @@ You can show or hide the current time indicator in timeline day, timeline week, 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                             View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
-            <scheduler:SchedulerTimelineView 
+            <scheduler:SchedulerTimelineView
                         ShowCurrentTimeIndicator="False"/>
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>
@@ -944,10 +944,10 @@ The current time indicator can be customized by using the [CurrentTimeIndicatorB
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                         View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
-                <scheduler:SchedulerTimelineView 
+                <scheduler:SchedulerTimelineView
                         CurrentTimeIndicatorBrush="Green" />
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>
@@ -991,11 +991,11 @@ The current time can be displayed as a label in the time ruler by setting the `S
 {% tabs %}
 {% highlight XAML hl_lines="7" %}
 
-<ContentPage 
+<ContentPage
  . . .
  xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
- <scheduler:SfScheduler x:Name="scheduler" 
+ <scheduler:SfScheduler x:Name="scheduler"
  View="TimelineWeek">
  <scheduler:SfScheduler.CurrentTimeIndicatorSettings>
  <scheduler:SchedulerCurrentTimeIndicator ShowTime="True" />
@@ -1036,11 +1036,11 @@ The current time indicator can be extended as a dashed line over the earlier vis
 {% tabs %}
 {% highlight XAML hl_lines="7" %}
 
-<ContentPage 
+<ContentPage
  . . .
  xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
- <scheduler:SfScheduler x:Name="scheduler" 
+ <scheduler:SfScheduler x:Name="scheduler"
  View="TimelineWeek">
  <scheduler:SfScheduler.CurrentTimeIndicatorSettings>
  <scheduler:SchedulerCurrentTimeIndicator ShowPreviousDates="True" />
@@ -1081,11 +1081,11 @@ The current time indicator can be drawn below the appointments by setting the `O
 {% tabs %}
 {% highlight XAML hl_lines="7" %}
 
-<ContentPage 
+<ContentPage
  . . .
  xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
- <scheduler:SfScheduler x:Name="scheduler" 
+ <scheduler:SfScheduler x:Name="scheduler"
  View="TimelineWeek">
  <scheduler:SfScheduler.CurrentTimeIndicatorSettings>
  <scheduler:SchedulerCurrentTimeIndicator OnTop="False" />
@@ -1129,10 +1129,10 @@ The [TimeRulerHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Schedu
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                         View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
-            <scheduler:SchedulerTimelineView 
+            <scheduler:SchedulerTimelineView
                         TimeRulerHeight="100" />
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>
@@ -1170,10 +1170,10 @@ The [MinimumAppointmentDuration](https://help.syncfusion.com/cr/maui/Syncfusion.
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                         View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
-                <scheduler:SchedulerTimelineView 
+                <scheduler:SchedulerTimelineView
                         MinimumAppointmentDuration="0:30:0" />
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>
@@ -1306,12 +1306,12 @@ The date and day format of SfScheduler view header can be customized by using th
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                             View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
             <scheduler:SchedulerTimelineView>
                 <scheduler:SchedulerTimelineView.ViewHeaderSettings>
-                    <scheduler:SchedulerViewHeaderSettings DayFormat="dddd" 
+                    <scheduler:SchedulerViewHeaderSettings DayFormat="dddd"
                                                         DateFormat="MMMM dd"/>
                 </scheduler:SchedulerTimelineView.ViewHeaderSettings>
             </scheduler:SchedulerTimelineView>
@@ -1352,7 +1352,7 @@ The height of the ViewHeader can be customized by setting the `Height` property 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                             View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
             <scheduler:SchedulerTimelineView>
@@ -1400,7 +1400,7 @@ The background color and text style for the labels mentioning the time can be cu
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                             View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
             <scheduler:SchedulerTimelineView>
@@ -1449,13 +1449,13 @@ public partial class MainPage : ContentPage
 
 You can customize the view header appearance by using the [ViewHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimeSlotView.html#Syncfusion_Maui_Scheduler_SchedulerTimeSlotView_ViewHeaderTemplate) property of [TimelineView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html) in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html).
 
-{% tabs %}  
-{% highlight xaml tabtitle="MainPage.xaml" %}    
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                             View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
             <scheduler:SchedulerTimelineView>
@@ -1534,7 +1534,7 @@ You can customize the view header appearance by using the [ViewHeaderTemplate](h
             </DataTemplate>
             <local:ViewHeaderTemplateSelector x:Key="viewHeaderTemplateSelector" TodayDateTemplate="{StaticResource todayDateTemplate}" NormalDateTemplate="{StaticResource normalDateTemplate}"/>
         </Grid.Resources>
-        <scheduler:SfScheduler x:Name="scheduler" 
+        <scheduler:SfScheduler x:Name="scheduler"
                             View="TimelineWeek" >
             <scheduler:SfScheduler.TimelineView>
                 <scheduler:SchedulerTimelineView ViewHeaderTemplate="{StaticResource viewHeaderTemplateSelector}" />
@@ -1563,7 +1563,7 @@ public class ViewHeaderTemplateSelector : DataTemplateSelector
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
 
 using Syncfusion.Maui.Scheduler;
@@ -1578,7 +1578,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %} 
+{% endhighlight %}
 {% endtabs %}
 
 N>
@@ -1673,10 +1673,10 @@ The format for the labels mentioning the time can be customized by setting the [
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                             View="TimelineWeek">
         <scheduler:SfScheduler.TimelineView>
-            <scheduler:SchedulerTimelineView 
+            <scheduler:SchedulerTimelineView
                             TimeFormat="hh:mm" />
         </scheduler:SfScheduler.TimelineView>
     </scheduler:SfScheduler>

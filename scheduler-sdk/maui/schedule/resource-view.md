@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Resource View in .NET MAUI Scheduler
+# Resource view in .NET MAUI Scheduler
 
 The [.NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler) control allows you to group appointments based on the resources associated with them in the day, week, workweek, month, timeline day, timeline week, timeline workweek, and timeline month views, with complete business object binding, multi-resource appointment sharing, and UI customization features.
 
@@ -103,7 +103,7 @@ public partial class MainPage : ContentPage
 
         var appointment = new ObservableCollection<SchedulerAppointment>();
 
-        //Adding scheduler appointment in the scheduler appointment collection. 
+        //Adding scheduler appointment in the scheduler appointment collection.
         appointment.Add(new SchedulerAppointment()
         {
             StartTime = DateTime.Today.AddHours(9),
@@ -152,7 +152,7 @@ public partial class MainPage : ContentPage
         InitializeComponent();
         var appointment = new ObservableCollection<SchedulerAppointment>();
 
-        //Adding scheduler appointment in the scheduler appointment collection. 
+        //Adding scheduler appointment in the scheduler appointment collection.
         appointment.Add(new SchedulerAppointment()
         {
             StartTime = DateTime.Today.AddHours(9),
@@ -173,11 +173,11 @@ public partial class MainPage : ContentPage
 
 ![Resource sharing in .NET MAUI Scheduler.](images/resource-view/resource-view-sharing-in-net-maui-scheduler.png)
 
-## Horizontal resource grouping - Desktop
- 
-In the Day, Week, WorkWeek, and Month views, you can control whether dates are grouped under resources or resources are grouped under dates by using the [`ResourceGroupType`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_ResourceGroupType) property of the [`SchedulerResourceView`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_Resources) class. 
+## Horizontal resource grouping - desktop
 
-### Grouping by Resource
+In the Day, Week, WorkWeek, and Month views, you can control whether dates are grouped under resources or resources are grouped under dates by using the [`ResourceGroupType`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_ResourceGroupType) property of the [`SchedulerResourceView`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_Resources) class.
+
+### Grouping by resource
 
 #### Days view
 
@@ -272,9 +272,9 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 ![Resource Grouping By Resource in Month View in .NET MAUI Scheduler.](images/resource-view/horizontal-resource-grouping-in-month-view.png)
- 
-### Grouping by Date
- 
+
+### Grouping by date
+
 When the [`ResourceGroupType`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_ResourceGroupType) is set to [`Date`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceGroupType.html#Syncfusion_Maui_Scheduler_SchedulerResourceGroupType_Date), the scheduler arranges the resources under each date.
 
 {% tabs %}
@@ -636,7 +636,7 @@ The adaptive header appearance customization can be achieved by using the [Adapt
                                 </Label>
                                 <Label Text="{Binding Resource.Name}"
                                        FontAttributes="Bold"
-                                       FontSize="14" 
+                                       FontSize="14"
                                        TextColor="DarkViolet" />
                             </HorizontalStackLayout>
                         </Grid>
@@ -700,7 +700,7 @@ public partial class MainPage : ContentPage
                 FontSize = 14,
                 TextColor = Colors.DarkViolet
             };
-            
+
             nameLabel.SetBinding(Label.TextProperty, "Resource.Name");
             stack.Add(menuLabel);
             stack.Add(nameLabel);
@@ -723,7 +723,7 @@ public partial class MainPage : ContentPage
 
 ![customize-adapter-header-template-in-maui-scheduler](images/resource-view/customize-adapter-header-template-in-maui-scheduler.png)
 
-N> 
+N>
 * The BindingContext of the [AdaptiveHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_AdaptiveHeaderTemplate) is the [SchedulerAdaptiveResource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAdaptiveResource.html).
 * The [ToggleResourceDrawerView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAdaptiveResource.html#Syncfusion_Maui_Scheduler_SchedulerAdaptiveResource_ToggleResourceDrawerView) method should be called on the [SchedulerAdaptiveResource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAdaptiveResource.html) instance obtained from the control’s BindingContext. It toggles the visibility of the drawer resource view. It is used only when the [AdaptiveHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_AdaptiveHeaderTemplate) is applied.
 
@@ -1146,11 +1146,11 @@ public partial class MainPage : ContentPage
 
 ![Assign special time regions to hierarchical resources in .NET MAUI Scheduler](images/resource-view/assign-special-time-regions-to-hierarchical-resources.png)
 
-### Horizontal Resource Grouping
+### Horizontal resource grouping
 
 When hierarchical resources are enabled, resources are displayed horizontally in the `Day`, `Week`, `WorkWeek`, and `Month` views on `desktop` platforms (`Windows` and `macOS`).
 
-In this layout, parent resources are displayed at the top level, with their child resources arranged beneath them. The corresponding dates or time slot cells are rendered below each child resource. 
+In this layout, parent resources are displayed at the top level, with their child resources arranged beneath them. The corresponding dates or time slot cells are rendered below each child resource.
 
 For hierarchical resources, only `ResourceGroupType="Resource"` is supported. In this mode, dates and time slots are displayed under each resource. `ResourceGroupType="Date"` is not supported when hierarchical resource grouping is enabled.
 
@@ -1161,7 +1161,7 @@ For hierarchical resources, only `ResourceGroupType="Resource"` is supported. In
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="Scheduler" 
+    <scheduler:SfScheduler x:Name="Scheduler"
                            View="Week"
                            AllowedViews="Day,Week,WorkWeek,Month"/>
 </ContentPage>
@@ -1216,11 +1216,11 @@ In the following images, Team A is displayed as the parent resource, while Sophi
 
 N> Horizontal resource grouping is supported only on `desktop` platforms (`Windows` and `macOS`) in the `Day`, `Week`, `WorkWeek`, and `Month` views.
 
-### Vertical Resource Grouping
+### Vertical resource grouping
 
 The Scheduler supports vertical resource grouping for hierarchical resources in `TimelineDay`, `TimelineWeek`, `TimelineWorkWeek`, and `TimelineMonth` views on both `desktop` (`Windows` and `macOS`) and `mobile` (`Android` and `iOS`) platforms.
 
-In this layout, resources are displayed vertically along the left side of the Scheduler, with the corresponding date and time slot cells displayed beside each resource row. Parent resources can be expanded or collapsed to show or hide their child resources. 
+In this layout, resources are displayed vertically along the left side of the Scheduler, with the corresponding date and time slot cells displayed beside each resource row. Parent resources can be expanded or collapsed to show or hide their child resources.
 
 As shown in the following image, Team A, Team B, and Team C are displayed as parent resources, with their respective child resources listed beneath them. The scheduling area for each resource is aligned with the corresponding dates, providing a clear view of appointments and availability across the entire resource hierarchy.
 
@@ -1231,7 +1231,7 @@ As shown in the following image, Team A, Team B, and Team C are displayed as par
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="Scheduler" 
+    <scheduler:SfScheduler x:Name="Scheduler"
                            View="TimelineMonth"
                            AllowedViews="TimelineDay,TimelineWeek,TimelineWorkWeek,TimelineMonth"/>
 </ContentPage>
@@ -1280,11 +1280,11 @@ public partial class MainPage : ContentPage
 
 ![Vertical resource grouping for hierarchical resources in timeline views in .NET MAUI Scheduler](images/resource-view/vertical-resource-grouping-for-hierarchical-resources-in-timeline-view.png)
 
-### Adaptive Resource Header
+### Adaptive resource header
 
 On `mobile` platforms (`Android` and `iOS`), resources are displayed through an adaptive resource header in `Day`, `Week`, `WorkWeek`, and `Month` views.
 
-When resources are enabled, a hamburger menu icon is shown in the adaptive header. Tapping the icon opens a navigation drawer that displays all resources in a hierarchical structure. Parent resources can be expanded or collapsed to view their child resources. 
+When resources are enabled, a hamburger menu icon is shown in the adaptive header. Tapping the icon opens a navigation drawer that displays all resources in a hierarchical structure. Parent resources can be expanded or collapsed to view their child resources.
 
 As shown in the following image, Team A, Team B, and Team C are expanded, displaying all child resources in the hierarchy. Selecting a child resource displays the schedule associated with that resource, and the selected resource name is shown in the adaptive header for easy identification.
 
@@ -1293,11 +1293,11 @@ As shown in the following image, Team A, Team B, and Team C are expanded, displa
 
 ![Adaptive header for hierarchical resources in day view in .NET MAUI Scheduler](images/resource-view/adaptive-header-for-hierarchical-resources-in-day-view.jpg)
 
-## Visible Resource Count
- 
+## Visible resource count
+
 The number of resources shown in the day, week, work week, month, timelineday, timelineweek, timelineworkweek views can be controlled using the [`VisibleResourceCount`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_VisibleResourceCount) property of the [`SchedulerResourceView`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_Resources) class. This lets you define how many resources are visible at a time.
 
-### Days View 
+### Days view
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
@@ -1349,7 +1349,7 @@ public partial class MainPage : ContentPage
 
 ![Visible Resource Count in Days View in .NET MAUI Scheduler.](images/resource-view/visible-resource-count-for-resources-in-days-view-in-.net-maui-scheduler.png)
 
-### Month View
+### Month view
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
@@ -1394,7 +1394,7 @@ public partial class MainPage : ContentPage
 
 ![Visible Resource Count in Month View in .NET MAUI Scheduler.](images/resource-view/visible-resource-count-for-resources-in-month-view-in-.net-maui-scheduler.png)
 
-### Timeline View 
+### Timeline view
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
@@ -1442,12 +1442,12 @@ public partial class MainPage : ContentPage
 
 ![VisibleResourceCount in .NET MAUI Scheduler.](images/resource-view/visible-resource-count-net-maui-scheduler.png)
 
-N> 
+N>
 * When [`VisibleResourceCount`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_VisibleResourceCount) is set to 0, the resource view layout is removed, and only the plain Scheduler view is shown.
 * [`VisibleResourceCount`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_VisibleResourceCount) applies to the horizontal resource view on Windows and macOS, and to the timeline resource view on all platforms. When the value is -1 (default), the horizontal resource view displays three resources. In timeline resource views, the number of visible resource rows is determined by the minimum row height, and the auto row height.
 
-## Resource Header Height in Horizontal Resource Views
- 
+## Resource header height in horizontal resource views
+
 In the day, week, work week, and month views, resources are arranged horizontally. The height of the resource headers can be customized using the [`ResourceHeaderHeight`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_ResourceHeaderHeight) property of the [`SchedulerResourceView`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_Resources) class.
 
 {% tabs %}
@@ -1457,7 +1457,7 @@ In the day, week, work week, and month views, resources are arranged horizontall
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Day"
                            AllowedViews="Day,Week,WorkWeek,Month" >
         <scheduler:SfScheduler.ResourceView>
@@ -1497,8 +1497,8 @@ public partial class MainPage : ContentPage
 
 ![Resource Header Height in Month View in .NET MAUI Scheduler.](images/resource-view/resource-header-height-for-resources-in-month-view-in-.net-maui-scheduler.png)
 
-## Resource Header Width in Vertical Resource Views
- 
+## Resource header width in vertical resource views
+
 In the timeline day, timeline week, and timeline work week views, resources are arranged vertically. The width of the resource headers can be customized using the [ResourceHeaderWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_ResourceHeaderWidth) property of the [`SchedulerResourceView`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_Resources) class.
 
 {% tabs %}
@@ -1586,7 +1586,7 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 N>
-* By default, if the viewport height is greater than 400 then each resource height will be calculated by viewport size divided by the minimum value of scheduler resources count and 4 (default resource count). 
+* By default, if the viewport height is greater than 400 then each resource height will be calculated by viewport size divided by the minimum value of scheduler resources count and 4 (default resource count).
 * If the viewport height is lesser than 400 then each resource height will be calculated by default viewport size(4 (default resource*100)) divided by the minimum value of scheduler resources count and 4 (default resource count).
 * If the MinimumRowHeight is less than the default row height then the default row height will be used.
 
@@ -2093,13 +2093,13 @@ public partial class MainPage : ContentPage
 
 ### Assign the resource objects to appointment business object
 
-Associate the `ResourceView` [SchedulerResourceMapping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceMapping.html#properties) to the custom appointment by mapping resource [Id](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceMapping.html#Syncfusion_Maui_Scheduler_SchedulerResourceMapping_Id) in the [ResourceIds](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRegionBase.html#Syncfusion_Maui_Scheduler_SchedulerRegionBase_ResourceIds) property of [SchedulerAppointmentMapping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentMapping.html). 
+Associate the `ResourceView` [SchedulerResourceMapping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceMapping.html#properties) to the custom appointment by mapping resource [Id](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceMapping.html#Syncfusion_Maui_Scheduler_SchedulerResourceMapping_Id) in the [ResourceIds](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRegionBase.html#Syncfusion_Maui_Scheduler_SchedulerRegionBase_ResourceIds) property of [SchedulerAppointmentMapping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentMapping.html).
 
 {% tabs %}
 {% highlight c# tabtitle="Meeting.cs" %}
-/// <summary>   
-/// Represents the custom data properties.   
-/// </summary> 
+/// <summary>
+/// Represents the custom data properties.
+/// </summary>
 public class Meeting
 {
 	public string EventName {get; set;}
@@ -2199,7 +2199,7 @@ The resource appearance customization can be achieved by using the [HeaderTempla
 
 ### Customize resource appearance using text style
 The resource header text style can be customized by using the [TextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_TextStyle) property of the [SchedulerResourceView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html).
-	
+
 ### Customize resource appearance using HeaderTemplate
 The resource appearance customization can be achieved by using the [HeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTemplate) property of the [SchedulerResourceView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html).
 
@@ -2213,7 +2213,7 @@ The resource appearance customization can be achieved by using the [HeaderTempla
     <ContentPage.Behaviors>
         <local:ResourceViewBehavior/>
     </ContentPage.Behaviors>
-        
+
     <Grid>
         <scheduler:SfScheduler x:Name="scheduler"  View="TimelineMonth"
                                AppointmentsSource="{Binding Events}"
@@ -2238,7 +2238,7 @@ The resource appearance customization can be achieved by using the [HeaderTempla
                                     <Image WidthRequest="{OnIdiom Desktop = 55, Phone = 50}"
                                            HeightRequest="{OnIdiom Desktop = 55, Phone = 50}"
                                            HorizontalOptions="Center"
-                                           Source="{Binding DataItem.ImageName,Converter={StaticResource imageConverter}}" 
+                                           Source="{Binding DataItem.ImageName,Converter={StaticResource imageConverter}}"
                                            VerticalOptions="Center"
                                            Aspect="Fill"/>
                                 </Border>
@@ -2290,7 +2290,7 @@ The resource appearance customization can be achieved by using the [HeaderTempla
 public class SfImageSourceConverter : IValueConverter
 {
     /// <summary>
-    /// 
+    ///
     /// </summary>
     /// <param name="value"></param>
     /// <param name="targetType"></param>
@@ -2307,7 +2307,7 @@ public class SfImageSourceConverter : IValueConverter
     }
 
     /// <summary>
-    /// 
+    ///
     /// </summary>
     /// <param name="value"></param>
     /// <param name="targetType"></param>
@@ -2327,7 +2327,7 @@ public class SfImageSourceConverter : IValueConverter
 public class ResourceViewViewModel : INotifyPropertyChanged
 {
     /// <summary>
-    /// current day meetings 
+    /// current day meetings
     /// </summary>
     private List<string> currentDayMeetings;
 

@@ -12,7 +12,7 @@ appliesto: UI Component Suite, Scheduler SDK
 
 The [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker) header, column header, footer, and selection views can be customized.
 
-## Header Customization
+## Header customization
 
 Customize the time picker header by using the `HeaderView` property of the `SfTimePicker`.
 
@@ -143,7 +143,7 @@ this.Content = timePicker;
 
 ![Custom header in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-header.png)
 
-### Custom Header Appearance using DataTemplate
+### Custom header appearance using DataTemplate
 
 You can customize the time picker header appearance by using the [HeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_HeaderTemplate) property in the [SfTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html).
 
@@ -182,7 +182,7 @@ SfTimePicker timePicker = new SfTimePicker();
 
 N> If a template is applied to the header in the [PickerHeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerHeaderView.html), the remaining header properties will not have any effect, except for the [DividerColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerHeaderView.html#Syncfusion_Maui_Picker_PickerHeaderView_DividerColor) Property.
 
-### Custom Header appearance using DataTemplateSelector
+### Custom header appearance using DataTemplateSelector
 
 You can customize the time picker header appearance by using the [HeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_HeaderTemplate) property in the [SfTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html). The DataTemplateSelector allows you to choose a DataTemplate at runtime based on the value bound to the time picker header. This lets you apply a custom data template to the header and customize its appearance based on specific conditions.
 
@@ -240,7 +240,7 @@ public class TimeTemplateSelector : DataTemplateSelector
 
 {% endtabs %}
 
-## Column Header Customization
+## Column header customization
 
 Customize the time picker column header by using the `ColumnHeaderView` property of the `SfTimePicker`.
 
@@ -378,7 +378,7 @@ this.Content = timePicker;
 
 ![Custom column header in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-column-header.png)
 
-### Custom Column Header Appearance using DataTemplate
+### Custom column header appearance using DataTemplate
 
 You can customize the time picker column header appearance by using the [ColumnHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_ColumnHeaderTemplate) property in the [SfTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html).
 
@@ -415,7 +415,7 @@ You can customize the time picker column header appearance by using the [ColumnH
 
 N> If a template is applied to the column header in the [TimePickerColumnHeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.TimePickerColumnHeaderView.html), the remaining column header properties will not have any effect, except for the [DividerColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Picker_TimePickerColumnHeaderView_DividerColor).
 
-### Custom Column Header appearance using DataTemplateSelector
+### Custom column header appearance using DataTemplateSelector
 
 You can customize the time picker column header appearance by using the [ColumnHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_ColumnHeaderTemplate) property in the [SfTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html). The DataTemplateSelector allows you to choose a DataTemplate at runtime based on the value bound to the time picker column header. This lets you apply a custom data template to the column header and customize its appearance based on specific conditions.
 
@@ -487,7 +487,7 @@ public class TimeTemplateSelector : DataTemplateSelector
 
 {% endtabs %}
 
-## Footer Customization
+## Footer customization
 
 Customize the time picker footer view by using the `FooterView` property of the`SfTimePicker`.
 
@@ -621,7 +621,7 @@ this.Content = timePicker;
 
 ![Custom footer in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-footer.png)
 
-### Custom Footer Appearance using DataTemplate
+### Custom footer appearance using DataTemplate
 
 You can customize the time picker footer appearance by using the [FooterTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_FooterTemplate) property in the [SfTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html).
 
@@ -656,7 +656,7 @@ You can customize the time picker footer appearance by using the [FooterTemplate
 
 N> If a template is applied to the footer in the [PickerFooterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerFooterView.html), the remaining footer properties will not have any effect, except for the [DividerColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerFooterView.html#Syncfusion_Maui_Picker_PickerFooterView_DividerColor) Property.
 
-### Custom Footer appearance using DataTemplateSelector
+### Custom footer appearance using DataTemplateSelector
 
 You can customize the time picker footer appearance by using the [FooterTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_FooterTemplate) property in the [SfTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html). The DataTemplateSelector allows you to choose a DataTemplate at runtime based on the value bound to the time picker footer. This lets you apply a custom data template to the footer and customize its appearance based on specific conditions.
 
@@ -724,7 +724,7 @@ public class TimeTemplateSelector : DataTemplateSelector
 
 {% endtabs %}
 
-## Set height and width to the Time Picker
+## Set height and width for the Time Picker
 
 The `SfTimePicker` control allows you to change the height and width by using the `HeightRequest` and `WidthRequest` properties on the [SfTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html).
 
@@ -759,7 +759,7 @@ this.Content = timePicker;
 
 ![Set height and width in .NET MAUI Time Picker.](images/getting-started/maui-time-picker-set-height-and-width.png)
 
-## Selection View Customization
+## Selection view customization
 
 Customize the time picker selection view by using the `SelectionView` property of the `SfTimePicker`.
 
@@ -877,7 +877,7 @@ this.Content = timePicker;
 
 ## CloseButtonIcon
 
-### Show Close Button
+### Show close button
 
 You can enable or disable the close button in the [SfTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html) header by setting the [ShowCloseButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_ShowCloseButton) property. The default value is `false`.
 
@@ -922,7 +922,7 @@ private void Button_Clicked(object sender, EventArgs e)
 
 N> For the CloseButton to render properly, the header view must be present; otherwise, it will not function.
 
-### Close Button Icon
+### Close button icon
 
 You can customize the close button icon in the [SfTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html) header by setting the [CloseButtonIcon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_CloseButtonIcon) property.
 
@@ -967,7 +967,7 @@ private void Button_Clicked(object sender, EventArgs e)
 
 N> The `ShowCloseButton` property must be set to `true` for the close button icon to be displayed.
 
-## Column Customization
+## Column customization
 
 ### Customization of the hour column text style
 

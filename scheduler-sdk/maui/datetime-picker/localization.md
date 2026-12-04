@@ -22,7 +22,7 @@ Localization is the process of translating the application resources into differ
    * `OK`
    * `Cancel`
 
-## Setting CurrentUICulture to the application
+## Setting CurrentUICulture for the application
 
 Application culture can be changed by setting `CurrentUICulture.` in `App.xaml.cs` file.
 

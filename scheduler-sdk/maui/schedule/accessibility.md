@@ -18,7 +18,7 @@ The `SfScheduler` supports selecting the scheduler date time, appointments, and 
 
 N> The [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SelectionChanged) event is triggered when the cell selection changes.
 
-### Day, Week and WorkWeek views
+### Day, week, and work week views
 
 <table>
 <tr>
@@ -116,7 +116,7 @@ Tab<br/><br/></td><td>Moves selection to the next (LTR) or previous (RTL) appoin
 <tr>
 <td>
 Shift + Tab<br/><br/></td><td>
-Moves selection to the previous (LTR) or next (RTL) appointment of the currently selected appointment. 
+Moves selection to the previous (LTR) or next (RTL) appointment of the currently selected appointment.
 <br/><br/></td></tr>
 <tr>
 <td>
@@ -172,7 +172,7 @@ Moves the view to Agenda view.<br/><br/></td></tr>
 
 N> There is a framework issue preventing the removal or modification of the default visual focus style on tab press on the Windows platform. For more information, refer to the framework issue in this report [link](https://github.com/dotnet/maui/issues/10193).
 
-#### MAC and iOS
+#### macOS and iOS
 
 <table>
 <tr>

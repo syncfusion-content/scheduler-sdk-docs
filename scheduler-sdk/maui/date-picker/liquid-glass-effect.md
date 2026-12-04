@@ -8,9 +8,9 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Liquid Glass Effect in .NET MAUI Date Picker control
+# Liquid glass effect in .NET MAUI Date Picker control
 
-The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction, creating a sleek, glass like user experience that remains clear and accessible. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Date Picker (SfDatePicker) control.
+The Liquid Glass Effect introduces a modern, translucent design with adaptive color tinting and light refraction. This section explains how to enable and customize the effect in the Syncfusion® .NET MAUI Date Picker (`SfDatePicker`) control.
 
 ## Apply liquid glass effect
 
@@ -28,7 +28,7 @@ Set the [EnableLiquidGlassEffect](https://help.syncfusion.com/cr/maui/Syncfusion
 
 ### Step 3: Customize the background
 
-To achieve a glass like background in the Date Picker, set the `Background` property to `Transparent`. The background will then be applied as a tinted color, ensuring a consistent glass effect across the controls.
+To use a glass-like background in the Date Picker, set the `Background` property to `Transparent`. The background is then applied as a tinted color, ensuring a consistent glass effect across the controls.
 
 The following code snippet demonstrates how to apply the Liquid Glass Effect to the [SfDatePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDatePicker.html) control:
 

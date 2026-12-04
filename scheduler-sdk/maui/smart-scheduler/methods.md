@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Methods in .NET MAUI AI-Powered Scheduler (SfSmartScheduler)
+# Methods in .NET MAUI AI-Powered Scheduler (`SfSmartScheduler`)
 
 The [SfSmartScheduler](https://www.syncfusion.com/scheduler-sdk/maui-smart-scheduler) control provides three methods for programmatically managing the AI assistant view:
 
@@ -18,14 +18,14 @@ The [SfSmartScheduler](https://www.syncfusion.com/scheduler-sdk/maui-smart-sched
 
 All methods are synchronous and do not require parameters or throw exceptions under normal conditions.
 
-## Reset AI Assistant View
+## Reset AI assistant view
 
 The `ResetAssistView` method clears the AI assistant view and resets it to its initial state. Use this to start a new conversation or clear previous assistant interactions.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
 
@@ -53,14 +53,14 @@ private void OnResetClicked(object sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## Close AI Assistant View
+## Close AI assistant view
 
 The `CloseAssistView` method hides the AI assistant panel while preserving its state. The assistant view can be reopened later without losing the current conversation.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <Grid>
@@ -87,14 +87,14 @@ private void OnCloseClicked(object sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-## Open AI Assistant View
+## Open AI assistant view
 
 The `OpenAssistView` method displays the AI assistant panel. Use this after calling `CloseAssistView` to reopen the assistant, or to programmatically trigger the assistant display in response to user actions.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <Grid>

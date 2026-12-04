@@ -8,54 +8,54 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# About Syncfusion® .NET MAUI Date Picker Control
+# About the Syncfusion® .NET MAUI Date Picker control
 
-Syncfusion<sup>&reg;</sup> [.NET MAUI Date Picker](https://www.syncfusion.com/maui-controls/maui-datepicker) control allows you to select a date and visualize its items inside a popup or a drop-down UI element. The Date Picker also enables you to set date ranges and formats and customize its dialog appearance by configuring its header, footer, and more.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Date Picker](https://www.syncfusion.com/maui-controls/maui-datepicker) control allows users to select a date in a popup or drop-down UI element. It supports date ranges, formatting, and customization of the header, footer, and dialog appearance.
 
-## Business use cases
+## Use cases
 
 - Booking and reservation applications that require date selection with validation and range restrictions.  
 - Form-based applications that need user-friendly date input for registration, scheduling, or data entry.  
 - Business applications that use date-based filtering and reporting workflows.  
 - Mobile and desktop apps that require consistent and customizable date selection UI across platforms. 
 
-## Key features
+## Key capabilities
 
-- **Header view support** allows displaying and customizing header text to provide context in the date picker dialog.  
+- **Header view:** Display and customize header text in the Date Picker dialog.
 
    ![Header view in .NET MAUI Date picker.](images/overview/maui-header-view.png)
 
-- **Column header view support** allows showing predefined or custom column headers for better readability of date elements. 
+- **Column header view:** Show predefined or custom column headers for date elements.
 
    ![Column header view in .NET MAUI Date picker.](images/overview/maui-column-header-view.png)
 
-- **Footer view support** provides OK and Cancel buttons with customizable text and appearance.  
+- **Footer view:** Provide OK and Cancel buttons with customizable text and appearance.
 
    ![Footer view in .NET MAUI Date picker.](images/overview/maui-date-picker-footer-view.png)
 
-- **Selection view support** allows displaying the currently selected date in a dedicated customizable section.
+- **Selection view:** Display the selected date in a customizable section.
 
    ![Selection view in .NET MAUI Date picker.](images/overview/maui-selection-view.png)
 
-- **Date format support** allows representing selected dates using predefined string formats.  
+- **Date formatting:** Represent selected dates by using predefined string formats.
 
    ![.NET MAUI Date Picker with format yyyy_MM_dd.](images/overview/maui-date-picker-format_yyyy_MM_dd.png)
 
-- **Picker mode options** allow displaying the picker in popup or dialog mode with flexible positioning. 
+- **Picker modes:** Display the picker in popup or dialog mode with flexible positioning.
 
    ![Dialog mode in .NET MAUI Date picker.](images/overview/maui-date-picker-dialog-mode.gif)
 
-- **Date restriction support** allows limiting selection within minimum and maximum date ranges.  
+- **Date restrictions:** Limit selection to minimum and maximum date ranges.
 
    ![Minimum date in .NET MAUI Date picker.](images/overview/maui-date-picker-minimum-date.png)
 
    ![Maximum date in .NET MAUI Date picker.](images/overview/maui-date-picker-maximum-date.png)
 
-- **Interval support** allows configuring values for days, months, and years using defined intervals.
+- **Intervals:** Configure day, month, and year intervals.
 
    ![Intervals in .NET MAUI Date picker.](images/overview/maui-date-picker-intervals.gif)
 
-- **User interaction support** allows selecting dates through intuitive tap and scroll gestures.
+- **User interactions:** Select dates through tap and scroll gestures.
 
    ![Picker interactions in .NET MAUI Date picker.](images/overview/maui-date-picker-interactions.gif)   
 
@@ -77,7 +77,7 @@ The following table summarizes the globalization support available in this contr
 
 <div class="legend">
 <span style="display: inline-flex; align-items: center; gap: 6px;">
-<img src="../Images/full-support.svg" width="16"> Full Support
+<img src="../Images/full-support.svg" width="16"> Full support
 </span>
 </div>
 
@@ -106,9 +106,9 @@ The following table summarizes the globalization support available in this contr
 - [Calendar](https://help.syncfusion.com/maui/calendar/overview) for navigating and selecting dates using full calendar views.  
 - [DataForm](https://help.syncfusion.com/maui/dataform/overview) for integrating date picker inputs within forms.  
 
-## See Also
+## See also
 
-- [Getting Started](https://help.syncfusion.com/maui/datepicker/getting-started) shows a step‑by‑step guide to begin using the Date Picker control.  
+- [Getting started](https://help.syncfusion.com/maui/datepicker/getting-started) provides setup instructions for the Date Picker control.
 - [Formatting](https://help.syncfusion.com/maui/datepicker/formatting) explains how to configure how date values are displayed.  
 - [Customization](https://help.syncfusion.com/maui/datepicker/customizations) helps modify appearance and interaction behavior.  
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.

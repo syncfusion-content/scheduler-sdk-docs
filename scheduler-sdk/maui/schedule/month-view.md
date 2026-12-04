@@ -9,7 +9,7 @@ keywords : .net maui scheduler, .net maui month view, .net maui month cell, .net
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Month View in .NET MAUI Scheduler
+# Month view in .NET MAUI Scheduler
 
 By default, the Month view displays the entire days of a particular month and current month initially. The current date color is differentiated from other dates of the current month, and also the color differentiation for dates will be applicable for the previous and next month dates.
 
@@ -29,17 +29,17 @@ You can set the month view appointments display as follows.
 * [Indicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthAppointmentDisplayMode.html#Syncfusion_Maui_Scheduler_SchedulerMonthAppointmentDisplayMode_Indicator):  Appointment will be denoted as the circle.
 * [Text](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthAppointmentDisplayMode.html#Syncfusion_Maui_Scheduler_SchedulerMonthAppointmentDisplayMode_Text):  Appointment subject will be displayed in the month cell.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="9" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
-            <scheduler:SchedulerMonthView 
+            <scheduler:SchedulerMonthView
                            AppointmentDisplayMode="Indicator"/>
         </scheduler:SfScheduler.MonthView>
     </scheduler:SfScheduler>
@@ -63,7 +63,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![change-appointment-display-mode-in-maui-scheduler](images/month-view/change-appointment-display-mode-in-maui-scheduler.png)
@@ -76,7 +76,7 @@ N>
 
 The scheduler month view appointment indicator count allows you to customize the count of the appointment indicator by using the [AppointmentIndicatorCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AppointmentIndicatorCount) property of the [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html). By default, the [AppointmentIndicatorCount](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AppointmentIndicatorCount) is set to 5.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="9" %}
 
 <ContentPage
@@ -86,7 +86,7 @@ The scheduler month view appointment indicator count allows you to customize the
     <scheduler:SfScheduler x:Name="scheduler"
                            View="Month" >
         <scheduler:SfScheduler.MonthView>
-            <scheduler:SchedulerMonthView AppointmentDisplayMode="Indicator" 
+            <scheduler:SchedulerMonthView AppointmentDisplayMode="Indicator"
                                          AppointmentIndicatorCount="2"/>
         </scheduler:SfScheduler.MonthView>
     </scheduler:SfScheduler>
@@ -109,7 +109,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![change-appointment-indicator-count-in-maui-scheduler](images/month-view/change-appointment-indicator-count-in-maui-scheduler.jpeg)
@@ -118,7 +118,7 @@ public partial class MainPage : ContentPage
 
 The scheduler month view allows you to customize the size of the appointment indicator by using the [AppointmentIndicatorSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AppointmentIndicatorSize) property of the [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html). By default, the [AppointmentIndicatorSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AppointmentIndicatorSize) is set to 6d.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="8" %}
 
 <ContentPage
@@ -150,7 +150,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![change-appointment-indicator-size-in-maui-scheduler](images/month-view/appointment-indicator-size-maui-scheduler.png){:width="325" height="600" loading="lazy" .lazy .shadow-effect .section-padding .img-padding}
@@ -159,7 +159,7 @@ public partial class MainPage : ContentPage
 
 The scheduler month view allows you to customize the appointment indicator rendering mode by using the [AppointmentIndicatorRenderMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AppointmentIndicatorRenderMode) property of the [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html). The [AppointmentIndicatorRenderMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AppointmentIndicatorRenderMode) property supports three different types: [Fill](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.AppointmentIndicatorRenderMode.html#Syncfusion_Maui_Scheduler_AppointmentIndicatorRenderMode_Fill), [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.AppointmentIndicatorRenderMode.html#Syncfusion_Maui_Scheduler_AppointmentIndicatorRenderMode_Stroke) and [FillAndStroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.AppointmentIndicatorRenderMode.html#Syncfusion_Maui_Scheduler_AppointmentIndicatorRenderMode_FillAndStroke). By default, the [AppointmentIndicatorRenderMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AppointmentIndicatorRenderMode) is set to Fill.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="8" %}
 
 <ContentPage
@@ -193,7 +193,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![appointment-renderer-mode-stroke-maui-scheduler](images/month-view/appointment-renderer-mode-stroke-maui-scheduler.png){:width="325" height="600" loading="lazy" .lazy .shadow-effect .section-padding .img-padding}
@@ -202,7 +202,7 @@ public partial class MainPage : ContentPage
 
 The scheduler month view allows you to customize the appointment indicator stroke thickness by using the [AppointmentIndicatorStrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AppointmentIndicatorStrokeThickness) property of the [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html). By default, the [AppointmentIndicatorStrokeThickness](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AppointmentIndicatorStrokeThickness) is set to 1d.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="8" %}
 
 <ContentPage
@@ -236,23 +236,23 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![appointment-indicator-stroke-thickness-maui-scheduler](images/month-view/appointment-indicator-stroke-thickness-maui-scheduler.png){:width="325" height="600" loading="lazy" .lazy .shadow-effect .section-padding .img-padding}
 
-## Customize appointment height in Month view
+## Customize appointment height in month view
 
 Use the `AppointmentHeight` property to specify the height of appointments displayed in the Month View. The default value of `AppointmentHeight` is `-1`, which automatically calculates the appointment height as 1.5 times the appointment font size. When a custom value is specified, appointments are rendered using the configured height, and the number of visible appointments in a month cell is determined based on the appointment height and the available cell space.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML tabtitle="XAML" hl_lines="8" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
             <scheduler:SchedulerMonthView AppointmentHeight="40"/>
@@ -278,7 +278,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![Customize-appointment-height-in-Month-view-in-.NET MAUI SfScheduler ](images/month-view/customize-appointment-height-in-month-view.png)
@@ -290,11 +290,11 @@ Appointments in the month view can be positioned and sized based on their start 
 {% tabs %}
 {% highlight XAML hl_lines="9 10" %}
 
-<ContentPage 
+<ContentPage
  . . .
  xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
- <scheduler:SfScheduler x:Name="scheduler" 
+ <scheduler:SfScheduler x:Name="scheduler"
  View="Month">
  <scheduler:SfScheduler.MonthView>
  <scheduler:SchedulerMonthView
@@ -325,11 +325,11 @@ public partial class MainPage : ContentPage
 }
 
 {% endhighlight %}
-{% endtabs %}   
+{% endtabs %}
 
 ![render-appointment-based-on-actual-start-and-end-time-in- .NET MAUI SfScheduler ](images/month-view/month-view-time-based-rendering.png)
 
-## Adaptive row height in Month view
+## Adaptive row height in month view
 
 The [AutoRowHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AutoRowHeight) property of [SchedulerMonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) automatically adjusts the height of month rows based on the number of appointments. This provides more space for appointments in cells with higher appointment counts and helps reduce appointment truncation. Set `AutoRowHeight` to `true` to enable adaptive row heights.
 
@@ -375,17 +375,17 @@ public partial class MainPage : ContentPage
 
 The previous and next month dates from a Scheduler month view can be hidden by using the [ShowLeadingAndTrailingDates](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_ShowLeadingAndTrailingDates) property in the [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html). The `ShowLeadingAndTrailingDates` property defaults to `true.`
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="9" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
-            <scheduler:SchedulerMonthView  
+            <scheduler:SchedulerMonthView
                            ShowLeadingAndTrailingDates="False"/>
         </scheduler:SfScheduler.MonthView>
     </scheduler:SfScheduler>
@@ -409,23 +409,23 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![show-or-hide-leading-and-trailing-days-appearence-customization-in-maui-scheduler](images/month-view/show-or-hide-leading-and-trailing-days-appearence-customization-in-maui-scheduler.png)
 
-## Date text positioning in Month view
+## Date text positioning in month view
 
 The [DateHorizontalAlignment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_DateHorizontalAlignment) property specifies how the date text is aligned horizontally within each cell of the scheduler’s [Month](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) view. Its default value is `Center`, but you can set it to `Left`, `Right` or `Justified` to adjust the placement of the date numbers.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML tabtitle="XAML" hl_lines="8" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
             <scheduler:SchedulerMonthView DateHorizontalAlignment="Left"/>
@@ -451,7 +451,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![Horizontal-date-text-alignment-in-month-view](images/month-view/horizontal-date-text-alignment-in-month-view.png)
@@ -501,19 +501,19 @@ N> When the formatted today text exceeds the today highlight circle bounds, the 
 
 ## Number of weeks visible in the month view
 
-The number of week visible in the month view can be changed by setting the [NumberOfVisibleWeeks](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_NumberOfVisibleWeeks) property in the [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html). 
+The number of week visible in the month view can be changed by setting the [NumberOfVisibleWeeks](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_NumberOfVisibleWeeks) property in the [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html).
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="9" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
-            <scheduler:SchedulerMonthView  
+            <scheduler:SchedulerMonthView
                            NumberOfVisibleWeeks="2"/>
         </scheduler:SfScheduler.MonthView>
     </scheduler:SfScheduler>
@@ -537,7 +537,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![visible-weeks-count-in-maui-scheduler-month-view](images/month-view/weeks-visible-in-maui-scheduler.png)
@@ -546,14 +546,14 @@ public partial class MainPage : ContentPage
 
 The scheduler allows you to define non-working days in the Month view using the [NonWorkingDays](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_NonWorkingDays) property. This helps highlight weekends or specific days of the week as non-working, making it easier to distinguish them from working days. By default, no days are marked as non-working. The default value of `NonWorkingDays` property is [SchedulerMonthWeekDays.None](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthWeekDays.html#Syncfusion_Maui_Scheduler_SchedulerMonthWeekDays_None). You can configure this property to include one or more days of the week.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML tabtitle="xaml" hl_lines="8" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
             <scheduler:SchedulerMonthView NonWorkingDays="Saturday,Sunday"/>
@@ -579,21 +579,21 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
-### Show or Hide non working days in Month View
+### Show or hide non working days in month view
 
 The [HideNonWorkingDays](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_HideNonWorkingDays) property is used to control the visibility of non-working days in the Month view. When `HideNonWorkingDays` is `false` (default), the specified non-working days are displayed in the MonthView. When `HideNonWorkingDays` is `true`, the specified non-working days are hidden from the MonthView.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML tabtitle="xaml" hl_lines="8" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
             <scheduler:SchedulerMonthView NonWorkingDays="Saturday,Sunday" HideNonWorkingDays="True"/>
@@ -620,16 +620,16 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![Hide-non-working-days-in-month-view](images/month-view/hide-non-working-days-in-month-view.png)
 
-### Customize Non-Working Days in Month View
+### Customize Non-Working days in month view
 
 Non-working days in the MonthView can be customized using the [NonWorkingDaysBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html#Syncfusion_Maui_Scheduler_SchedulerMonthCellStyle_NonWorkingDaysBackground) and [NonWorkingDaysTextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html#Syncfusion_Maui_Scheduler_SchedulerMonthCellStyle_NonWorkingDaysTextStyle) properties of the [SchedulerMonthCellStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html). These properties allow you to visually differentiate non-working days with custom background and text styles.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML tabtitle="xaml" hl_lines="8 10 11 12 13" %}
 
 <ContentPage
@@ -684,23 +684,23 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![Non-working-days-customization-in-month-view](images/month-view/customize-non-working-days-in-month-view.png)
 
-## Inline Appointments in Month View
+## Inline appointments in month view
 
 Appointments can be displayed inline within the [Month](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) view using the [ShowAppointmentsInline](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_ShowAppointmentsInline) property. When `ShowAppointmentsInline` is `false` (default), appointments are not shown inline in the MonthView. When `ShowAppointmentsInline` is `true`, tapping a date cell displays all appointments for that date inline below the tapped row. This provides a quick way to view daily schedules without switching to another view. Inline appointments are rendered in a collection view, allowing customization of styles such as background, text color, and layout.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML tabtitle="xaml" hl_lines="8" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
             <scheduler:SchedulerMonthView ShowAppointmentsInline="True"/>
@@ -726,16 +726,16 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![Inline-appointments-in-month-view](images/month-view/inline-appointments-in-month-view.png)
 
 ### Appointment time format in inline view
 
-The [TimeTextFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthInlineViewStyle.html#Syncfusion_Maui_Scheduler_MonthInlineViewStyle_TimeTextFormat) property in [MonthInlineViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthInlineViewStyle.html) defines the string format used to display appointment time value in the inline view of the scheduler’s [Month](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) view. By default, appointment time is shown in the "hh:mm tt" format (12‑hour clock with AM/PM). 
+The [TimeTextFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthInlineViewStyle.html#Syncfusion_Maui_Scheduler_MonthInlineViewStyle_TimeTextFormat) property in [MonthInlineViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthInlineViewStyle.html) defines the string format used to display appointment time value in the inline view of the scheduler’s [Month](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) view. By default, appointment time is shown in the "hh:mm tt" format (12‑hour clock with AM/PM).
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML tabtitle="XAML" hl_lines="8 10" %}
 
 <ContentPage
@@ -775,7 +775,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}   
+{% endhighlight %}
 {% endtabs %}
 
 ![Appointment-time-format-for-inline-appointments-in-month-view](images/month-view/customize-appointment-time-format-in-inline-view.png)
@@ -784,7 +784,7 @@ public partial class MainPage : ContentPage
 
 The [ItemHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthInlineViewStyle.html#Syncfusion_Maui_Scheduler_MonthInlineViewStyle_ItemHeight) property in [MonthInlineViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthInlineViewStyle.html) specifies the vertical height of each appointment item displayed in the inline view of the scheduler’s [Month](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) view. By default, each appointment item has a height of 50 units. You can increase or decrease this value to adjust how compact or spacious the inline appointment list appears.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML tabtitle="XAML" hl_lines="10" %}
 
 <ContentPage
@@ -824,7 +824,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}   
+{% endhighlight %}
 {% endtabs %}
 
 ![Item-height-customization-for-inline-appointments-in-month-view](images/month-view/customize-item-height-in-inline-view.png)
@@ -835,7 +835,7 @@ public partial class MainPage : ContentPage
 
 The [MonthInlineViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_MonthInlineViewStyle) property allows you to customize the appearance of inline view in the scheduler’s [Month](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) view using the [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthInlineViewStyle.html#Syncfusion_Maui_Scheduler_MonthInlineViewStyle_Background) and [TextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthInlineViewStyle.html#Syncfusion_Maui_Scheduler_MonthInlineViewStyle_TextStyle) properties.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML tabtitle="XAML" hl_lines="9 10 11 12 13 14 15" %}
 
 <ContentPage
@@ -886,7 +886,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}   
+{% endhighlight %}
 {% endtabs %}
 
 ![Inline-appointments-customization-in-month-view-using-text-style](images/month-view/customize-inline-appointment-view-using-text-style.png)
@@ -895,7 +895,7 @@ public partial class MainPage : ContentPage
 
 The [MonthInlineViewItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_MonthInlineViewItemTemplate) property allows you to define a custom DataTemplate to customize the appearance of appointment items displayed in the inline view of the scheduler’s [Month](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) view.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="9 25" %}
 
 <ContentPage
@@ -929,7 +929,7 @@ The [MonthInlineViewItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion
     </scheduler:SfScheduler>
 </ContentPage>
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![Inline-appointments-customization-in-month-view-using-date-template](images/month-view/customize-inline-appointment-view-using-data-template.png)
@@ -953,8 +953,8 @@ This event provides details about the tapped appointment and the selected date t
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
-                           View="Month" 
+    <scheduler:SfScheduler x:Name="scheduler"
+                           View="Month"
                            MonthInlineAppointmentTapped="Scheduler_MonthInlineAppointmentTapped" >
     </scheduler:SfScheduler>
 </ContentPage>
@@ -991,14 +991,14 @@ You can customize the default appearance of view header in a month view by setti
 
 Customize the day format of Scheduler view header by using the [DayFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewHeaderSettings.html#Syncfusion_Maui_Scheduler_SchedulerViewHeaderSettings_DayFormat) property of [ViewHeaderSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_ViewHeaderSettings) in [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html).
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="10" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
             <scheduler:SchedulerMonthView>
@@ -1028,7 +1028,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![change-day-text-format-of-month-view-header-in-maui-scheduler](images/month-view/change-day-text-format-of-month-view-header-in-maui-scheduler.png)
@@ -1044,7 +1044,7 @@ The height of the ViewHeader can be customized by setting the [Height](https://h
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
             <scheduler:SchedulerMonthView>
@@ -1086,14 +1086,14 @@ The view header appearance customization can be achieved by using the `TextStyle
 
 Customize the month view header day text style, day format and background color by using the [DayTextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewHeaderSettings.html#Syncfusion_Maui_Scheduler_SchedulerViewHeaderSettings_DayTextStyle), [DayFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewHeaderSettings.html#Syncfusion_Maui_Scheduler_SchedulerViewHeaderSettings_DayFormat) and [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerHeaderSettingsBase.html#Syncfusion_Maui_Scheduler_SchedulerHeaderSettingsBase_Background) of [ViewHeaderSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_ViewHeaderSettings) properties of [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) respectively.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="10 11" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
             <scheduler:SchedulerMonthView>
@@ -1125,7 +1125,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![customize-day-text-format-appearence-of-month-view-header-in-maui-scheduler](images/month-view/customize-day-text-format-appearence-of-month-view-header-in-maui-scheduler.png)
@@ -1134,14 +1134,14 @@ public partial class MainPage : ContentPage
 
 You can customize the view header appearance by using the [ViewHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_ViewHeaderTemplate) property of [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html).
 
-{% tabs %}  
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="5 6 7 8 9 10 11" %}    
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="5 6 7 8 9 10 11" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
             <scheduler:SchedulerMonthView>
@@ -1187,7 +1187,7 @@ You can customize the view header appearance by using the [ViewHeaderTemplate](h
             </DataTemplate>
             <local:MonthViewHeaderTemplateSelector x:Key="monthViewHeaderTemplateSelector"  TodayDatesTemplate="{StaticResource todayDatesTemplate}"  NormaldatesTemplate="{StaticResource normaldatesTemplate}" />
         </Grid.Resources>
-        <scheduler:SfScheduler x:Name="scheduler" 
+        <scheduler:SfScheduler x:Name="scheduler"
                                View="Month">
             <scheduler:SfScheduler.MonthView>
                 <scheduler:SchedulerMonthView ViewHeaderTemplate = "{StaticResource monthViewHeaderTemplateSelector}"/>
@@ -1215,13 +1215,13 @@ public class MonthViewHeaderTemplateSelector : DataTemplateSelector
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 N>
 * When using data template selector, performance issues occur as the conversion template views take time within the framework.
 
-## Month Navigation direction
+## Month navigation direction
 
 The [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) of [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) can be navigated in both horizontal and vertical directions. You can change the direction of navigation through the [NavigationDirection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_NavigationDirection) property of [MonthViewSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) in `SfScheduler` . By default, the navigation direction is `Horizontal`.
 
@@ -1235,7 +1235,7 @@ The [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.Sc
     <scheduler:SfScheduler x:Name="schedule" View="Month">
         <scheduler:SfScheduler.MonthView >
             <scheduler:SchedulerMonthView NavigationDirection="Vertical"/>
-        </scheduler:SfScheduler.MonthView> 
+        </scheduler:SfScheduler.MonthView>
     </scheduler:SfScheduler>
 </ContentPage>
 
@@ -1254,7 +1254,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![Vertical Swiping MonthView](images\month-view\Swipe.gif){:width="325" height="600" loading="lazy" .lazy .shadow-effect .section-padding .img-padding}
@@ -1267,14 +1267,14 @@ The month cell appearance can be customized by using the  [CellStyle](https://he
 
 By using the [CellStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_CellStyle) property of [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html), the month properties such as [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html#Syncfusion_Maui_Scheduler_SchedulerMonthCellStyle_Background), [TodayBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html#Syncfusion_Maui_Scheduler_SchedulerMonthCellStyle_TodayBackground), [TrailingMonthBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html#Syncfusion_Maui_Scheduler_SchedulerMonthCellStyle_TrailingMonthBackground), [LeadingMonthBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html#Syncfusion_Maui_Scheduler_SchedulerMonthCellStyle_LeadingMonthBackground), [TextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html#Syncfusion_Maui_Scheduler_SchedulerMonthCellStyle_TextStyle), [TrailingMonthTextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html#Syncfusion_Maui_Scheduler_SchedulerMonthCellStyle_TrailingMonthTextStyle), and [LeadingMonthTextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html#Syncfusion_Maui_Scheduler_SchedulerMonthCellStyle_LeadingMonthTextStyle) can be customized.
 
-{% tabs %}  
+{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
     </scheduler:SfScheduler>
 </ContentPage>
@@ -1324,7 +1324,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![customize-month-cell-appearance-in-maui-scheduler](images/month-view/customize-month-cell-appearance-in-maui-scheduler.png)
@@ -1340,7 +1340,7 @@ You can customize the month cell appearance by using the [CellTemplate](https://
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Month">
         <scheduler:SfScheduler.MonthView>
             <scheduler:SchedulerMonthView>
@@ -1389,7 +1389,7 @@ You can customize the month cell appearance by using the [CellTemplate](https://
             </DataTemplate>
             <local:MonthCellTemplateSelector x:Key="monthCellTemplateSelector" TodayDateTemplate="{StaticResource todayDateTemplate}" NormalDateTemplate="{StaticResource normalDateTemplate}"/>
         </Grid.Resources>
-        <scheduler:SfScheduler x:Name="scheduler" 
+        <scheduler:SfScheduler x:Name="scheduler"
                                View="Month" >
             <scheduler:SfScheduler.MonthView>
                 <scheduler:SchedulerMonthView CellTemplate="{StaticResource monthCellTemplateSelector}" />
@@ -1432,14 +1432,14 @@ public partial class MainPage : ContentPage
         this.scheduler.View = SchedulerView.Month;
     }
 }
-{% endhighlight %} 
+{% endhighlight %}
 {% endtabs %}
 
 N>
 * The BindingContext of the `CellTemplate` is the `SchedulerMonthCellDetails.`
 * When using data template selector, performance issues occur as the conversion template views take time within the framework.
 
-## Month Agenda View
+## Month agenda view
 
 The Month Agenda View panel displays the appointments of the selected date in a split layout beneath the [Month](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) view, with an auto-sized date header column on the left and the agenda list on the right. Enable the panel by setting the [ShowAgendaView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_ShowAgendaView) property of [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) to `true`. By default, `ShowAgendaView` is `false`.
 
@@ -1474,7 +1474,7 @@ public partial class MainPage : ContentPage
 
 ![month-agenda-view-in-maui-scheduler](images/month-view/month-agenda-view-in-maui-scheduler.png)
 
-## Agenda View Height
+## Agenda view height
 
 The height of the Month Agenda View panel can be customized by setting the [AgendaViewHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AgendaViewHeight) property of [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html). The default value is `-1d`, which automatically calculates the agenda view height as 30% of the total scheduler height. When set to a value greater than or equal to 0, the agenda view uses the specified pixel height.
 
@@ -1510,7 +1510,7 @@ public partial class MainPage : ContentPage
 
 ![agenda-view-height-in-month-view-in-maui-scheduler](images/month-view/agenda-view-height-in-month-view-in-maui-scheduler.png)
 
-## Agenda View Style
+## Agenda view style
 
 The styling configuration of the Month Agenda View panel can be customized using the [AgendaViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AgendaViewStyle) property of [MonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html). The `AgendaViewStyle` is of type [MonthAgendaViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html) and provides properties such as `Background`, `ItemHeight`, `TimeTextFormat`, `TextStyle`, `NoEventsTextStyle`, `DateTextStyle`, and `ItemTemplate` for customizing the appearance and behavior of the agenda panel.
 
@@ -1555,11 +1555,11 @@ public partial class MainPage : ContentPage
 
 The [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html#Syncfusion_Maui_Scheduler_MonthAgendaViewStyle_Background) property of [MonthAgendaViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html) gets or sets the background brush for the inline appointment collection view. The default value is `SolidColorBrush(Color.FromArgb("#F7F2FB"))`. Setting this property to a color brush fills the agenda view with that color.
 
-### Item Height
+### Item height
 
 The [ItemHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html#Syncfusion_Maui_Scheduler_MonthAgendaViewStyle_ItemHeight) property of [MonthAgendaViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html) gets or sets the height of each appointment item in the inline view. The default value is `50.0`. This property determines the uniform height of each appointment row in the inline collection view; smaller values compact the view, while larger values provide more spacing.
 
-### Time Text Format
+### Time text format
 
 The [TimeTextFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html#Syncfusion_Maui_Scheduler_MonthAgendaViewStyle_TimeTextFormat) property of [MonthAgendaViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html) gets or sets the time format string for appointment times displayed in the inline view. The default value is `"hh:mm tt"`. When the value is empty or null, the current culture's short time format is used.
 
@@ -1569,19 +1569,19 @@ Common format strings:
 - `"HH:mm"` — 24-hour format (for example, `14:30`)
 - `"h:mm"` — 12-hour format without leading zero (for example, `2:30`)
 
-### Text Style
+### Text style
 
 The [TextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html#Syncfusion_Maui_Scheduler_MonthAgendaViewStyle_TextStyle) property of [MonthAgendaViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html) gets or sets the text style for appointment items in the inline view. The default value is `new SchedulerTextStyle() { FontSize = 14, TextColor = Colors.Transparent }`. This style applies to both the appointment subject and start or end times displayed in each item, and lets you customize the font family, size, text color, and font attributes such as `Bold` and `Italic`.
 
-### No Events Text Style
+### No events text style
 
 The [NoEventsTextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html#Syncfusion_Maui_Scheduler_MonthAgendaViewStyle_NoEventsTextStyle) property of [MonthAgendaViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html) gets or sets the text style for the "No Events" message displayed when a date has no appointments. The default value is `new SchedulerTextStyle() { FontSize = 14, TextColor = Color.FromArgb("#49454F") }`.
 
-### Date Text Style
+### Date text style
 
 The [DateTextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html#Syncfusion_Maui_Scheduler_MonthAgendaViewStyle_DateTextStyle) property of [MonthAgendaViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html) gets or sets the text style applied to the date column header displayed at the top of the agenda panel. The default value is `new SchedulerTextStyle() { FontSize = 14, TextColor = Color.FromArgb("#1F1F1F") }`.
 
-### Item Template
+### Item template
 
 The [ItemTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html#Syncfusion_Maui_Scheduler_MonthAgendaViewStyle_ItemTemplate) property of [MonthAgendaViewStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MonthAgendaViewStyle.html) gets or sets the custom data template for appointment items displayed in the month agenda view. The default value is `null`. When a template is provided, it replaces the default appointment item layout with developer-defined content.
 

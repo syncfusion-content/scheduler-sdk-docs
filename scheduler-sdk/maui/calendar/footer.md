@@ -142,7 +142,7 @@ this.calendar.FooterView.Height = 70;
 
 ![Set Divider Color in .NET MAUI Calendar.](images/footer/calendar-divider-color.png)
 
-## Customization of the footer 
+## Customization of the footer
 
 You can customize the footer text style and background color of the Calendar footer view using the [TextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Calendar.CalendarFooterView.html#Syncfusion_Maui_Calendar_CalendarFooterView_TextStyle) and [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Calendar.CalendarFooterView.html#Syncfusion_Maui_Calendar_CalendarFooterView_Background) properties of the [CalendarFooterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Calendar.CalendarFooterView.html).
 

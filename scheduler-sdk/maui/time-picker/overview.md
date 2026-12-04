@@ -8,48 +8,48 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# About Syncfusion® .NET MAUI Time Picker Control
+# About the Syncfusion® .NET MAUI Time Picker control
 
-Syncfusion<sup>&reg;</sup> .NET MAUI Time Picker ([SfTimePicker](https://www.syncfusion.com/maui-controls/maui-timepicker)) control allows you to select the time and visualize its items inside a popup or a drop-down UI element. The Time Picker also enables you to set time formats and customize its dialog appearance by configuring its header, footer, and more.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker) control allows users to select a time in a popup or drop-down UI element. It supports time formats and customization of the header, footer, and dialog appearance.
 
-## Business use cases
+## Use cases
 
 - Scheduling applications that require time selection for appointments, meetings, or reminders.  
 - Booking systems that allow users to choose available time slots efficiently.  
 - Form-based applications that collect time inputs such as start and end times.  
 - Business applications that require customizable time selection UI with validation and formatting. 
 
-## Key features
+## Key capabilities
 
-- **Header view** allows adding and customizing header text for contextual information.
+- **Header view:** Add and customize header text.
 
    ![Header view in .NET MAUI Time picker.](images/overview/maui-time-picker-header-view.png)
 
-- **Column header** allows displaying and customizing labels for hours, minutes, and seconds.
+- **Column header:** Display and customize labels for hours, minutes, and seconds.
 
    ![Column header view in .NET MAUI Time picker.](images/overview/maui-time-picker-column-header-view.png)
 
-- **Footer view** allows providing confirmation actions such as OK and Cancel with customizable appearance. 
+- **Footer view:** Provide OK and Cancel actions with customizable appearance.
 
    ![Footer view in .NET MAUI Time picker.](images/overview/maui-time-picker-footer-view.png)
 
-- **Selection view** allows displaying the selected time clearly with configurable UI.  
+- **Selection view:** Display the selected time with configurable UI.
 
    ![Selection view in .NET MAUI Time picker.](images/overview/maui-time-picker-selection-view.png)
 
-- **Time format** allows presenting values in predefined formats for better readability.  
+- **Time formatting:** Present values using predefined formats.
 
    ![.NET MAUI Time Picker with format h_mm_ss_tt.](images/overview/maui-time-picker-format_h_mm_ss_tt.png)
 
-- **Picker mode** allows displaying the control in popup or dialog modes with flexible positioning. 
+- **Picker modes:** Display the control in popup or dialog mode with flexible positioning.
 
    ![Picker mode in .NET MAUI Time picker.](images/overview/maui-time-picker-mode.gif)
 
-- **Interval** allows defining custom intervals for hours, minutes, and seconds.
+- **Intervals:** Define custom intervals for hours, minutes, and seconds.
 
    ![Intervals in .NET MAUI Time picker.](images/overview/maui-time-picker-intervals.gif)
 
-- **User interaction** allows selecting time values through tap and scroll gestures. 
+- **User interactions:** Select time values through tap and scroll gestures.
 
    ![Interactions in .NET MAUI Time picker.](images/overview/maui-time-picker-interactions.gif)
  
@@ -72,7 +72,7 @@ The following table summarizes the globalization support available in this contr
 
 <div class="legend">
 <span style="display: inline-flex; align-items: center; gap: 6px;">
-<img src="../Images/full-support.svg" width="16"> Full Support
+<img src="../Images/full-support.svg" width="16"> Full support
 </span>
 </div>
 
@@ -101,7 +101,7 @@ The following table summarizes the globalization support available in this contr
 - [Date Time Picker](https://help.syncfusion.com/maui/datetimepicker/overview) for selecting combined date and time values.  
 - [Picker](https://help.syncfusion.com/maui/picker/overview) for general-purpose item selection.  
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui/timepicker/getting-started) shows a step‑by‑step guide to begin using the Time Picker control.  
 - [Customization](https://help.syncfusion.com/maui/timepicker/customizations) explains how to customize layout and appearance.  

@@ -6,13 +6,13 @@ description: Migrate from Xamarin Schedule to .NET MAUI Scheduler with API mappi
 control: SfScheduler
 documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
----  
+---
 
-# Migrate from Xamarin Schedule to .NET MAUI Scheduler 
+# Migrate from Xamarin Schedule to .NET MAUI Scheduler
 
 To make migrating from the Xamarin [Xamarin Schedule](https://www.syncfusion.com/xamarin-ui-controls/xamarin-scheduler) to the [.NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler) easier, most of the APIs from the Xamarin Schedule were kept in the .NET MAUI Scheduler. However, to maintain consistency in API naming in the .NET MAUI Scheduler, some of the APIs have been renamed. The following topics describe these differences.
 
-## Namespaces 
+## Namespaces
 
 <table>
 <tr>
@@ -86,7 +86,7 @@ this.Content = scheduler;
 </td></tr>
 </table>
 
-## Classes 
+## Classes
 
 <table>
 <tr>
@@ -98,10 +98,10 @@ this.Content = scheduler;
 <td>{{'[SchedulerTextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html)'| markdownify }}</td>
 <td> Gets or sets properties which allows to customize the scheduler text style of the SfScheduler.</td></tr>
 
-<tr> 
+<tr>
 <td>{{'[CellStyle](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.CellStyle.html)'| markdownify }}</td>
 <td>{{'[SchedulerMonthCellStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html)'| markdownify }}</td>
-<td> Gets or sets properties which allows to customize the month cell in month view style of the SfScheduler.</td></tr> 
+<td> Gets or sets properties which allows to customize the month cell in month view style of the SfScheduler.</td></tr>
 <tr>
 
 <td>{{'[CellTappedEventArgs](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.CellTappedEventArgs.html)'| markdownify}}</td>
@@ -116,8 +116,8 @@ this.Content = scheduler;
 
 <td>{{'[HeaderStyle](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.HeaderStyle.html)'| markdownify }}</td>
 <td>{{'[SchedulerHeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerHeaderView.html)'| markdownify }}</td>
-<td> Represents a class which is used to customize all the properties of header settings of the SfScheduler.</td></tr> 
-<tr> 
+<td> Represents a class which is used to customize all the properties of header settings of the SfScheduler.</td></tr>
+<tr>
 
 <td>{{'[MonthViewCellStyle](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.MonthViewCellStyle.html)'| markdownify }}</td>
 <td>{{'[SchedulerMonthCellStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellStyle.html)'| markdownify }}</td>
@@ -263,7 +263,7 @@ this.Content = scheduler;
 <td>{{'[DragDropSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.DragDropSettings.html)'| markdownify }}</td>
 <td>Represent drag-and-drop settings to customize the drag-and-drop operations of appointments in scheduler.</td></tr>
 
-</table> 
+</table>
 
 ## Properties
 
@@ -281,7 +281,7 @@ The following code example, explains how to initialize the properties of the Xam
 
 {% highlight xaml %}
 
-<schedule:SfSchedule ScheduleView="DayView" 
+<schedule:SfSchedule ScheduleView="DayView"
                      FirstDayOfWeek="3"/>
 
 {% endhighlight %}
@@ -320,7 +320,7 @@ this.Content = scheduler;
 </td></tr>
 </table>
 
-<table> 
+<table>
 <tr>
 <th>Xamarin SfSchedule</th>
 <th>.NET MAUI SfScheduler</th>
@@ -515,9 +515,9 @@ this.Content = scheduler;
 <td>Get or set the drag and drop settings to customize the appointment position, dragging indicator style, navigation, and time indicator format.</td></tr>
 
 
-</table> 
+</table>
 
-### Scheduler Resource 
+### Scheduler resource
 
 The following code example explains how to add the scheduler resource in the Xamarin Schedule and .NET MAUI Scheduler.
 
@@ -533,12 +533,12 @@ The following code example explains how to add the scheduler resource in the Xam
 
 <syncfusion:SfSchedule
           x:Name="schedule"
-          ScheduleView="WeekView" 
+          ScheduleView="WeekView"
           ShowResourceView="True">
           <syncfusion:SfSchedule.ScheduleResources>
-               <syncfusion:ScheduleResource 
-                    Name="Brooklyn" 
-                    Id="5601" 
+               <syncfusion:ScheduleResource
+                    Name="Brooklyn"
+                    Id="5601"
                     Color="#FF3399" />
           </syncfusion:SfSchedule.ScheduleResources>
 </syncfusion:SfSchedule>
@@ -546,24 +546,24 @@ The following code example explains how to add the scheduler resource in the Xam
 {% endhighlight %}
 
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
-	
+
 // Creating an instance for the schedule resource collection.
 ObservableCollection<object> resources = new ObservableCollection<object>();
 
 // Adding the schedule resource in the schedule resource collection.
-resources.Add(new ScheduleResource() 
-{ 
-     Name = "Brooklyn", 
-     Id = 5601, 
-     Color = Color.FromHex("#FF3399") 
+resources.Add(new ScheduleResource()
+{
+     Name = "Brooklyn",
+     Id = 5601,
+     Color = Color.FromHex("#FF3399")
 });
-	
+
 // Adding the schedule resource collection to the schedule resources of the SfSchedule.
 schedule.ScheduleResources = resources;
-	
+
 //Creating an instance for the schedule appointment collection.
 ScheduleAppointmentCollection scheduleAppointmentCollection = new ScheduleAppointmentCollection();
-//Adding schedule appointment in the schedule appointment collection.  
+//Adding schedule appointment in the schedule appointment collection.
 scheduleAppointmentCollection.Add(new ScheduleAppointment()
 {
      StartTime = new DateTime(2019, 05, 08, 10, 0, 0),
@@ -601,7 +601,7 @@ SfScheduler scheduler = new SfScheduler();
 //Creating an instance for the scheduler appointment collection.
 this.Appointments = new ObservableCollection<SchedulerAppointment>();
 
-//Adding scheduler appointment in the schedule appointment collection.  
+//Adding scheduler appointment in the schedule appointment collection.
 Appointments.Add(new SchedulerAppointment()
 {
     StartTime = DateTime.Today.AddHours(9),
@@ -609,11 +609,11 @@ Appointments.Add(new SchedulerAppointment()
     Subject = "Client Meeting",
     Background = Brush.LightSkyBlue,
 });
-	
+
 //Adding the scheduler appointment collection to the AppointmentsSource of the [.NET MAUI Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-scheduler).
 scheduler.AppointmentsSource = Appointments;
-this.Content = scheduler;	
-	
+this.Content = scheduler;
+
 //Adding schedule resource in the scheduler resource collection.
 var Resources = new ObservableCollection<SchedulerResource>()
 {
@@ -645,7 +645,7 @@ this.scheduler.ResourceView.Resources = Resources;
 
 <schedule:SfSchedule ScheduleView="WeekView" ShowResourceView="True">
      <schedule:SfSchedule.ResourceMapping>
-        <schedule:ResourceMapping 
+        <schedule:ResourceMapping
             Name="Name"
             Id="Id"
             Color="Color"
@@ -679,9 +679,9 @@ meeting.Color = Color.Green;
 //Setting resources for an event.
 meeting.Resources = new ObservableCollection<object> () {5601, 5604};
 
-/// <summary>   
-/// Represents custom data properties.   
-/// </summary> 
+/// <summary>
+/// Represents custom data properties.
+/// </summary>
 public class Employee
 {
      public string Name { get; set; }
@@ -693,7 +693,7 @@ public class Employee
 //Creating an instance for the resource mapping.
 ResourceMapping resourceMapping = new ResourceMapping();
 
-//Mapping the custom data fields.  
+//Mapping the custom data fields.
 resourceMapping.Name = "Name";
 resourceMapping.Id = "Id";
 resourceMapping.Color = "Color";
@@ -726,7 +726,7 @@ schedule.ScheduleResources = Employees;
 {% tabs %}
 
 {% highlight xaml tabtitle="MainPage.xaml" %}
-<schedule:SfScheduler x:Name="scheduler"  View="TimelineWeek" 
+<schedule:SfScheduler x:Name="scheduler"  View="TimelineWeek"
                             AppointmentsSource="{Binding Meetings}"
                             AllowedViews="TimelineDay,TimelineMonth,TimelineWeek,TimelineWorkWeek" >
 <schedule:SfScheduler.ResourceView>
@@ -738,7 +738,7 @@ schedule.ScheduleResources = Employees;
                                     Foreground="Foreground"/>
     </schedule:SchedulerResourceView.Mapping>
   </schedule:SchedulerResourceView>
-</schedule:SfScheduler.ResourceView>    
+</schedule:SfScheduler.ResourceView>
 </schedule:SfScheduler>
 {% endhighlight %}
 
@@ -765,9 +765,9 @@ var Meetings = new ObservableCollection<Meeting>();
 Meetings.Add(meeting);
 this.scheduler.AppointmentsSource = Meetings;
 
-/// <summary>   
-/// Represents custom data properties.   
-/// </summary> 
+/// <summary>
+/// Represents custom data properties.
+/// </summary>
 public class Employee
 {
      public string Name { get; set; }
@@ -820,16 +820,16 @@ public ScheduleAppointmentCollection Appointments { get; set; }
 
 SfSchedule schedule = new SfSchedule();
 // Creating an instance for the schedule appointment collection.
-this.Appointments = new ScheduleAppointmentCollection();   
+this.Appointments = new ScheduleAppointmentCollection();
 
-// Creating new event   
-ScheduleAppointment clientMeeting = new ScheduleAppointment();   
-clientMeeting.StartTime = DateTime.Today.AddHours(9);   
-clientMeeting.EndTime = DateTime.Today.AddHours(11);   
-clientMeeting.Color = Color.Blue;   
-clientMeeting.Subject = "ClientMeeting";   
-Appointments.Add(clientMeeting);  
- 
+// Creating new event
+ScheduleAppointment clientMeeting = new ScheduleAppointment();
+clientMeeting.StartTime = DateTime.Today.AddHours(9);
+clientMeeting.EndTime = DateTime.Today.AddHours(11);
+clientMeeting.Color = Color.Blue;
+clientMeeting.Subject = "ClientMeeting";
+Appointments.Add(clientMeeting);
+
 // Adding the schedule appointment collection to the DataSource of Xamarin Schedule.
 schedule.DataSource = Appointments;
 this.Content = schedule;
@@ -855,7 +855,7 @@ SfScheduler scheduler = new SfScheduler();
 // Creating an instance for the scheduler appointment collection.
 this.Appointments = new ObservableCollection<SchedulerAppointment>();
 
-// Adding scheduler appointment in the schedule appointment collection. 
+// Adding scheduler appointment in the schedule appointment collection.
 Appointments.Add(new SchedulerAppointment()
 {
     StartTime = DateTime.Today.AddHours(9),
@@ -975,7 +975,7 @@ this.Content = scheduler;
 <td>{{'[ResourceIds]()'| markdownify }}</td>
 <td>Gets or sets the resource ids property for the schedule appointment to allocate the corresponding resource to the appointment.</td></tr>
 
-</table> 
+</table>
 
 ### SchedulerAppointmentMapping
 
@@ -1006,9 +1006,9 @@ The following code example explains how to map the custom appointments data in X
 
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
 
-/// <summary>   
-/// Represents custom data properties.   
-/// </summary>   
+/// <summary>
+/// Represents custom data properties.
+/// </summary>
 public class Meeting
 {
     public string EventName { get; set; }
@@ -1019,10 +1019,10 @@ public class Meeting
 }
 
 SfSchedule schedule = new SfSchedule();
-// Creates meetings and stores in a collection.  
+// Creates meetings and stores in a collection.
 public ObservableCollection<Meeting> Meetings = new ObservableCollection<Meeting>();
 Meeting meeting = new Meeting();
-meeting.From = DateTime.Today.AddHours(9);   
+meeting.From = DateTime.Today.AddHours(9);
 meeting.To = (meeting.From.AddHours(1));
 meeting.EventName = "Meeting";
 meeting.color = Color.Red;
@@ -1031,11 +1031,11 @@ Meetings.Add(meeting);
 // Adding the custom schedule appointment collection to the DataSource of Xamarin Schedule.
 schedule.DataSource = Meetings;
 
-ScheduleAppointmentMapping dataMapping = new ScheduleAppointmentMapping(); 
+ScheduleAppointmentMapping dataMapping = new ScheduleAppointmentMapping();
 dataMapping.SubjectMapping = "EventName";
-dataMapping.StartTimeMapping = "From"; 
+dataMapping.StartTimeMapping = "From";
 dataMapping.EndTimeMapping = "To";
-dataMapping.ColorMapping = "color";  
+dataMapping.ColorMapping = "color";
 dataMapping.IsAllDayMapping = "AllDay";
 schedule.AppointmentMapping = dataMapping;
 this.Content = schedule;
@@ -1064,9 +1064,9 @@ this.Content = schedule;
 
 {% highlight c# tabtitle="MainPage.xaml.cs" %}
 
-/// <summary>    
-/// Represents the custom data properties.    
-/// </summary>    
+/// <summary>
+/// Represents the custom data properties.
+/// </summary>
 public class Meeting
 {
     public string EventName { get; set; }
@@ -1077,10 +1077,10 @@ public class Meeting
 }
 
 SfScheduler scheduler = new SfScheduler();
-// Creates meetings and stores in a collection.  
+// Creates meetings and stores in a collection.
 public ObservableCollection<Meeting> Meetings = new ObservableCollection<Meeting>();
 Meeting meeting = new Meeting();
-meeting.From = DateTime.Today.AddHours(9);   
+meeting.From = DateTime.Today.AddHours(9);
 meeting.To = (meeting.From.AddHours(1));
 meeting.EventName = "Meeting";
 meeting.Background = Brush.Blue;
@@ -1195,7 +1195,7 @@ this.Content = scheduler;
 <td>{{'[TextColorMapping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentMapping.html#Syncfusion_Maui_Scheduler_SchedulerAppointmentMapping_TextColorMapping)'| markdownify}}</td>
 <td>Gets or sets the TextColor Mapping to map the custom appointment property with the scheduled appointment's text color property.</td></tr>
 
- </table> 
+ </table>
 
 ### MonthView
 
@@ -1237,11 +1237,11 @@ this.Content = schedule;
 
 {% highlight xaml %}
 
-<scheduler:SfScheduler View="Month" 
-                       ShowWeekNumber="false">			
+<scheduler:SfScheduler View="Month"
+                       ShowWeekNumber="false">
     <scheduler:SfScheduler.MonthView>
         <scheduler:SchedulerMonthView AppointmentDisplayMode="Indicator"/>
-    </scheduler:SfScheduler.MonthView>						
+    </scheduler:SfScheduler.MonthView>
 </scheduler:SfScheduler>
 
 {% endhighlight %}
@@ -1331,7 +1331,7 @@ this.Content = scheduler;
 <td>Nil</td>
 <td>The appointment will be rendered based on the cell size..</td></tr>
 
- </table> 
+ </table>
 
 <table>
 <tr>
@@ -1348,8 +1348,8 @@ this.Content = scheduler;
 <td>{{'[DayFormat](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.MonthLabelSettings.html#Syncfusion_SfSchedule_XForms_MonthLabelSettings_DayFormat)'| markdownify }}</td>
 <td>{{'[DayFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewHeaderSettings.html#Syncfusion_Maui_Scheduler_SchedulerViewHeaderSettings_DayFormat)'| markdownify }} (From ViewHeaderSettings of MonthView class) </td>
 <td>Gets or sets a view header day format of the SfScheduler.</td></tr>
- </table> 
- 
+ </table>
+
 ### DayView
 
 The following code example explains how to configure the day view settings in Xamarin Schedule and .NET MAUI Scheduler.
@@ -1366,7 +1366,7 @@ The following code example explains how to configure the day view settings in Xa
 
 <schedule:SfSchedule ScheduleView="DayView" ShowCurrentTimeIndicator="false">
  <schedule:SfSchedule.DayViewSettings>
-        <schedule:DayViewSettings 
+        <schedule:DayViewSettings
             StartHour="9"
             EndHour="16">
         </schedule:DayViewSettings>
@@ -1395,11 +1395,11 @@ this.Content = schedule;
 
 <scheduler:SfScheduler View="Day">
     <scheduler:SfScheduler.DaysView>
-        <scheduler:SchedulerDaysView       
+        <scheduler:SchedulerDaysView
                        StartHour="9"
                        EndHour="16"
 					   ShowCurrentTimeIndicator="False"/>
-    </scheduler:SfScheduler.DaysView>					
+    </scheduler:SfScheduler.DaysView>
 </scheduler:SfScheduler>
 
 {% endhighlight %}
@@ -1485,7 +1485,7 @@ this.Content = scheduler;
 <td>{{'[NumberOfVisibleDays](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimeSlotView.html#Syncfusion_Maui_Scheduler_SchedulerTimeSlotView_NumberOfVisibleDays)' | markdownify }}</td>
 <td>Gets or sets a value to display the number of days of Day, Week, WorkWeek in the SfScheduler</td></tr>
 
- </table> 
+ </table>
 
 <table>
 <tr>
@@ -1518,7 +1518,7 @@ this.Content = scheduler;
 <td>{{'[DayFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewHeaderSettings.html#Syncfusion_Maui_Scheduler_SchedulerViewHeaderSettings_DayFormat)'| markdownify }} (From ViewHeaderSettings of DayView class) </td>
 <td>Gets or sets a view header day format of the SfScheduler.</td></tr>
 
- </table> 
+ </table>
 
 ### TimelineView
 
@@ -1565,11 +1565,11 @@ this.Content = schedule;
 
 <scheduler:SfScheduler View="TimelineWeek">
     <scheduler:SfScheduler.TimelineView>
-        <scheduler:SchedulerTimelineView       
+        <scheduler:SchedulerTimelineView
                        StartHour="9"
                        EndHour="16"
 					   ShowCurrentTimeIndicator="False"/>
-    </scheduler:SfScheduler.TimelineView>					
+    </scheduler:SfScheduler.TimelineView>
 </scheduler:SfScheduler>
 
 {% endhighlight %}
@@ -1587,7 +1587,7 @@ this.Content = scheduler;
 
 {% endtabs %}
 </td></tr>
-</table> 
+</table>
 
 <table>
 <tr>
@@ -1645,7 +1645,7 @@ this.Content = scheduler;
 <td>{{'[NumberOfVisibleDays](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimeSlotView.html#Syncfusion_Maui_Scheduler_SchedulerTimeSlotView_NumberOfVisibleDays)' | markdownify }}</td>
 <td>Gets or sets a value to display the number of days of TimelineDay, TimelineWeek, TimelineWorkWeek in the SfScheduler</td></tr>
 
- </table> 
+ </table>
 
 <table>
 <tr>
@@ -1672,8 +1672,8 @@ this.Content = scheduler;
 <td>{{'[DateFormat](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.TimelineLabelSettings.html#Syncfusion_SfSchedule_XForms_TimelineLabelSettings_DateFormat)'| markdownify }}</td>
 <td>{{'[DateFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewHeaderSettings.html#Syncfusion_Maui_Scheduler_SchedulerViewHeaderSettings_DateFormat)'| markdownify }} (From ViewHeaderSettings of TimelineView class)  </td>
 <td>Gets or sets a view header date format of the SfScheduler.</td></tr>
- </table> 
- 
+ </table>
+
 ### SchedulerTimeRegion
 
 The following code example, explains how to configure the special time regions in Xamarin Schedule and .NET MAUI Scheduler.
@@ -1690,9 +1690,9 @@ The following code example, explains how to configure the special time regions i
 
 <schedule:SfSchedule ScheduleView="TimelineView">
     <schedule:SfSchedule.SpecialTimeRegions>
-        <schedule:TimeRegionSettings 
-            StartHour="12" 
-            EndHour="13" 
+        <schedule:TimeRegionSettings
+            StartHour="12"
+            EndHour="13"
             Text="Lunch"
             CanEdit="False"
             Color="#EAEAEA"
@@ -1730,7 +1730,7 @@ this.Content = schedule;
     <scheduler:SfScheduler.DaysView>
         <scheduler:SchedulerDaysView>
             <scheduler:SchedulerDaysView.TimeRegions>
-                <scheduler:SchedulerTimeRegion 
+                <scheduler:SchedulerTimeRegion
                     StartTime="{Binding StartTime}"
                     EndTime="{Binding EndTime}"
                     Text="Lunch"
@@ -1772,13 +1772,13 @@ this.Content = scheduler;
 
 {% endtabs %}
 </td></tr>
-</table> 
+</table>
 
 <table>
 <tr>
 <th>Xamarin SfSchedule <br/> (TimeRegionSettings)</th>
 <th>.NET MAUI SfScheduler <br/> (SchedulerTimeRegion)</th>
-<th>Description</th></tr> 
+<th>Description</th></tr>
 
 <tr>
 <td>{{'[StartHour](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.TimeRegionSettings.html#Syncfusion_SfSchedule_XForms_TimeRegionSettings_StartHour)'| markdownify }}</td>
@@ -1816,7 +1816,7 @@ this.Content = scheduler;
 <td>Gets or sets the resource id for an appointment or the scheduler time region in the SfScheduler.</td></tr>
 
 
-</table> 
+</table>
 
 ### HeaderView
 
@@ -1834,7 +1834,7 @@ The following code example explains how to customize the appearance of the heade
 
 <schedule:SfSchedule>
     <schedule:SfSchedule.HeaderStyle>
-        <schedule:HeaderStyle 
+        <schedule:HeaderStyle
                         Background="Orange">
         </schedule:HeaderStyle>
     </schedule:SfSchedule.HeaderStyle>
@@ -1863,7 +1863,7 @@ this.Content = schedule;
 
 <scheduler:SfScheduler View="Week">
     <scheduler:SfScheduler.HeaderView>
-        <scheduler:SchedulerHeaderView 
+        <scheduler:SchedulerHeaderView
                         Background="LightGreen">
         </scheduler:SchedulerHeaderView>
     </scheduler:SfScheduler.HeaderView>
@@ -1894,7 +1894,7 @@ this.Content = scheduler;
 <tr>
 <th>Xamarin SfSchedule <br/> (HeaderStyle)</th>
 <th>.NET MAUI SfScheduler <br/> (HeaderView)</th>
-<th>Description</th></tr> 
+<th>Description</th></tr>
 
 <tr>
 <td>{{'[BackgroundColor](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.HeaderStyle.html#Syncfusion_SfSchedule_XForms_HeaderStyle_BackgroundColor)'| markdownify }}</td>
@@ -1921,7 +1921,7 @@ this.Content = scheduler;
 <td>{{'[FontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html#Syncfusion_Maui_Scheduler_SchedulerTextStyle_FontAttributes)'| markdownify }} </td>
 <td>Gets or sets the FontAttributes of the SfScheduler.</td></tr>
 
-</table> 
+</table>
 
 ### ViewHeaderSettings
 
@@ -2012,7 +2012,7 @@ this.Content = scheduler;
 <tr>
 <th>Xamarin SfSchedule <br/> (ViewHeaderStyle)</th>
 <th>.NET MAUI SfScheduler <br/> (ViewHeaderSettings)</th>
-<th>Description</th></tr> 
+<th>Description</th></tr>
 
 <tr>
 <td>{{'[CurrentDayTextColor](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.ViewHeaderStyle.html#Syncfusion_SfSchedule_XForms_ViewHeaderStyle_CurrentDayTextColor)'| markdownify }}, <br/> {{'[CurrentDateTextColor]()'| markdownify }}</td>
@@ -2064,7 +2064,7 @@ this.Content = scheduler;
 <td>{{'[FontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html#Syncfusion_Maui_Scheduler_SchedulerTextStyle_FontAttributes)'| markdownify }} (From DateTextStyle) </td>
 <td>Gets or sets the FontAttributes of the SfScheduler.</td></tr>
 
-</table> 
+</table>
 
 
 ### AppointmentTextStyle
@@ -2175,7 +2175,7 @@ this.Content = scheduler;
 <tr>
 <th>Xamarin SfSchedule <br/> (AppointmentStyle)</th>
 <th>.NET MAUI SfScheduler <br/> (AppointmentTextStyle)</th>
-<th>Description</th></tr> 
+<th>Description</th></tr>
 
 <tr>
 <td>{{'[TextColor](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.AppointmentStyle.html#Syncfusion_SfSchedule_XForms_AppointmentStyle_TextColor)'| markdownify }}</td>
@@ -2222,7 +2222,7 @@ this.Content = scheduler;
 <td>{{'[AppointmentTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimeSlotView.html?tabs=tabid-9%2Ctabid-3%2Ctabid-5%2Ctabid-7%2Ctabid-1#Syncfusion_Maui_Scheduler_SchedulerTimeSlotView_AppointmentTemplate)'| markdownify }} (From DaysView, TimelineView, and MonthView)</td>
 <td>Gets or sets the appointment template to customize the default UI.</td></tr>
 
-</table> 
+</table>
 
 ### CellStyle
 
@@ -2238,7 +2238,7 @@ The following code example explains how to customize the appearance of the month
 
 {% highlight xaml %}
 
-<schedule:SfSchedule 
+<schedule:SfSchedule
                   ScheduleView="MonthView">
 <schedule:SfSchedule.MonthCellStyle>
     <schedule:MonthViewCellStyle
@@ -2276,7 +2276,7 @@ this.Content = schedule;
     <schedule:SfScheduler.MonthView>
         <schedule:SchedulerMonthView>
             <schedule:SchedulerMonthView.CellStyle>
-                <schedule:SchedulerMonthCellStyle 
+                <schedule:SchedulerMonthCellStyle
                     TodayBackground="LightBlue"
                     Background="Orange"
                     LeadingMonthBackground="Brown"
@@ -2311,7 +2311,7 @@ this.Content = scheduler;
 <tr>
 <th>Xamarin SfSchedule <br/> (MonthCellStyle, MonthViewCellStyle)</th>
 <th>.NET MAUI SfScheduler <br/> (CellStyle)</th>
-<th>Description</th></tr> 
+<th>Description</th></tr>
 
 <tr>
 <td>{{'[TextColor](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.MonthViewCellStyle.html#Syncfusion_SfSchedule_XForms_MonthViewCellStyle_TextColor)'| markdownify }}</td>
@@ -2368,7 +2368,7 @@ this.Content = scheduler;
 <td>{{'[TextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html#Syncfusion_Maui_Scheduler_SchedulerTextStyle_TextColor)'| markdownify }} (From TrailingMonthTextStyle)</td>
 <td>Gets or sets the text color for the scheduler.</td></tr>
 
-</table> 
+</table>
 
 ### WeekNumberStyle
 
@@ -2422,7 +2422,7 @@ this.Content = schedule;
         ShowWeekNumber="True"
         View="Month">
     <schedule:SfScheduler.WeekNumberStyle>
-        <schedule:SchedulerWeekNumberStyle 
+        <schedule:SchedulerWeekNumberStyle
                                 Background="Red"/>
     </schedule:SfScheduler.WeekNumberStyle>
 </schedule:SfScheduler>
@@ -2451,7 +2451,7 @@ this.Content = scheduler;
 <tr>
 <th>Xamarin SfSchedule <br/> (WeekNumberStyle)</th>
 <th>.NET MAUI SfScheduler <br/> (WeekNumberStyle)</th>
-<th>Description</th></tr> 
+<th>Description</th></tr>
 
 <tr>
 <td>{{'[TextColor](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.WeekNumberStyle.html#Syncfusion_SfSchedule_XForms_WeekNumberStyle_TextColor)'| markdownify }}</td>
@@ -2473,7 +2473,7 @@ this.Content = scheduler;
 <td>{{'[FontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html#Syncfusion_Maui_Scheduler_SchedulerTextStyle_FontAttributes)'| markdownify }} </td>
 <td>Gets or sets the FontAttributes of the SfScheduler.</td></tr>
 
-</table> 
+</table>
 
 ### DragDropSettings
 
@@ -2513,7 +2513,7 @@ this.Content = schedule;
 
 {% highlight xaml %}
 
-<scheduler:SfScheduler x:Name="scheduler" View="Week" 
+<scheduler:SfScheduler x:Name="scheduler" View="Week"
                         AllowAppointmentDrag="True" >
     <scheduler:SfScheduler.DragDropSettings>
         <scheduler:DragDropSettings AllowNavigation="False" />
@@ -2539,7 +2539,7 @@ this.Content = scheduler;
 <tr>
 <th>Xamarin SfSchedule <br/> (DragDropSettings)</th>
 <th>.NET MAUI SfScheduler <br/> (DragDropSettings)</th>
-<th>Description</th></tr> 
+<th>Description</th></tr>
 
 <tr>
 <td>{{'[AllowNavigate](https://help.syncfusion.com/cr/xamarin/Syncfusion.SfSchedule.XForms.DragDropSettings.html#Syncfusion_SfSchedule_XForms_DragDropSettings_AllowNavigate)'| markdownify }}</td>
@@ -2571,7 +2571,7 @@ this.Content = scheduler;
 <td>{{'[TimeIndicatorTextFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.DragDropSettings.html#Syncfusion_Maui_Scheduler_DragDropSettings_TimeIndicatorTextFormat)'| markdownify }}</td>
 <td>Get or set the display format for the time indicator that appears when an appointment is dragged and dropped within the scheduler control's day, week, workweek, timeline day, timeline week, and timeline workweek views.</td></tr>
 
-</table> 
+</table>
 
 ## Enums
 
@@ -2611,7 +2611,7 @@ this.Content = scheduler;
 <td>Nil.</td>
 <td>Not Supported.</td></tr>
 
-</table> 
+</table>
 
 ## Events
 
@@ -2690,7 +2690,7 @@ this.Content = scheduler;
 <td>{{'[AppointmentDrop](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentDrop)'| markdownify }}</td>
 <td>Occur when the user drops an appointment.</td></tr>
 
-</table> 
+</table>
 
 ## Methods
 
@@ -2735,9 +2735,9 @@ this.Content = scheduler;
 <td>{{'[ParseRRule](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRecurrenceManager.html#Syncfusion_Maui_Scheduler_SchedulerRecurrenceManager_ParseRRule_System_String_System_DateTime_)'| markdownify }}</td>
 <td>Returns the recurrence properties based on the given recurrence rule and the recurrence start date.</td></tr>
 
-</table> 
+</table>
 
-## Known issues in .NET MAUI Scheduler 
+## Known issues in .NET MAUI Scheduler
 
 * [Windows] Scheduler view swiping using the touch screen is not working.
 * [Android] - Scheduler view swiping using the touch screen is not working in all timeline views.

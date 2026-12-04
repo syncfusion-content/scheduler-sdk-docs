@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Looping Support in .NET MAUI Time Picker
+# Looping support in .NET MAUI Time Picker
 
 The [EnableLooping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_EnableLooping) property allows you to enable looping support in the Time Picker control. With looping enabled, the control seamlessly navigates from the last item to the first item and back again, iterating in both forward and backward directions.
 

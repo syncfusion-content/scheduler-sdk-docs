@@ -8,11 +8,11 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Events in .NET MAUI AI-Powered Scheduler (SfSmartScheduler)
+# Events in .NET MAUI AI-Powered Scheduler (`SfSmartScheduler`)
 
 The [SfSmartScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.html) supports the [AssistAppointmentResponseCompleted](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SfSmartScheduler.html#events) event to interact with .NET MAUI smart Scheduler.
 
-## AssistAppointmentResponseCompleted Event
+## AssistAppointmentResponseCompleted event
 
 The [SfSmartScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.html) control raises the [AssistAppointmentResponseCompleted](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SfSmartScheduler.html#events) event when an appointment is created or modified through AI assistance. The appointment, assistant response, handled state, and action are passed through the [AssistAppointmentResponseCompletedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.AssistAppointmentResponseCompletedEventArgs.html). This argument provides the following details:
 
@@ -26,7 +26,7 @@ The following example demonstrates how to handle the [AssistAppointmentResponseC
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="5" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler x:Name="smartScheduler"

@@ -8,11 +8,11 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Getting Started with .NET MAUI Date Picker
+# Getting started with .NET MAUI Date Picker
 
 This section explains how to add the [.NET MAUI Date Picker](https://www.syncfusion.com/maui-controls/maui-datepicker) control. It covers only the basic features needed to get started with the Syncfusion<sup>&reg;</sup> Date Picker. Follow the steps below to add a .NET MAUI Date Picker control to your project.
 
-To get start quickly with our .NET MAUI Date Picker, you can check the below video.
+To get started quickly with the .NET MAUI Date Picker, watch the following video.
 
 <style>#MAUIDatePickerVideoTutorial{width : 90% !important; height: 400px !important }</style> <iframe id='MAUIDatePickerVideoTutorial' src='https://www.youtube.com/embed/PeQf-5pPCWo'></iframe>
 
@@ -36,7 +36,7 @@ Before proceeding, ensure the following are set up:
 
 1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for [Syncfusion.Maui.Picker](https://www.nuget.org/packages/Syncfusion.Maui.Picker/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly and the project is restored.
+3. Ensure the necessary dependencies are installed and the project is restored.
 
 {% endtabcontent %}
 {% tabcontent Visual Studio Code %}
@@ -51,7 +51,7 @@ Before proceeding, ensure the following are set up:
 
 ## Step 1: Create a new .NET MAUI project
 
-1. Open the command palette by pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> and type **.NET: New Project**, and then press <kbd>Enter</kbd>.
+1. Open the command palette by pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>, type **.NET: New Project**, and press <kbd>Enter</kbd>.
 2. Choose the **.NET MAUI App** template.
 3. Select the project location, type the project name, and press <kbd>Enter</kbd>.
 4. Choose **Create project**.
@@ -84,7 +84,7 @@ Before proceeding, ensure the following are set up:
 
 1. In **Solution Explorer**, right-click the project and choose **Manage NuGet Packages**.
 2. Search for [Syncfusion.Maui.Picker](https://www.nuget.org/packages/Syncfusion.Maui.Picker/) and install the latest version.
-3. Ensure the necessary dependencies are installed correctly and the project is restored. If not, open the Terminal in Rider and manually run `dotnet restore`.
+3. Ensure the necessary dependencies are installed and the project is restored. If not, open the Terminal in Rider and run `dotnet restore`.
 
 {% endtabcontent %}
 {% endtabcontents %}

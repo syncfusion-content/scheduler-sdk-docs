@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Date Restriction in .NET MAUI Date Time Picker control
+# Date restriction in .NET MAUI Date Time Picker control
 
 Restrict which dates and times a user can select using the following options: `MinimumDate` and `MaximumDate` define an allowed range, and `BlackoutDateTimes` disables specific dates or time slots within that range.
 
@@ -84,7 +84,7 @@ public partial class MainPage : ContentPage
 
    ![Maximum date in .NET MAUI Date Time picker.](images/date-restriction/maui-date-time-picker-maximum-date.png)
 
-## Blackout Date times
+## Blackout date and time values
 
 The [Blackout Date times](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html#Syncfusion_Maui_Picker_SfDateTimePicker_BlackoutDateTimes) property in the [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html) component allows you to block the selection of specific dates and times. The property accepts an `ObservableCollection<DateTime?>`; each entry can represent an entire day (time component is midnight) or a specific time slot within a day. This feature is useful for enforcing availability rules, such as restricting specific days or hours.
 

@@ -7,7 +7,7 @@ control: SfSmartScheduler
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Smart Scheduler
+# API reference for .NET MAUI Smart Scheduler
 
 ## Properties
 

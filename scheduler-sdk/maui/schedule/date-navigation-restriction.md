@@ -8,18 +8,18 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Date Navigation and Restriction in .NET MAUI Scheduler
+# Date navigation and restriction in .NET MAUI Scheduler
 
 ## Date navigation
 
-The [.NET MAUI Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) control allows to navigate through dates either programmatically or by using the [forward](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_Forward) and [backward](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_Backward) buttons, and it is applicable to all the Scheduler views.
+The [.NET MAUI Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) control allows users to navigate through dates programmatically or by using the [Forward](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_Forward) and [Backward](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_Backward) buttons. Navigation is available in all Scheduler views.
 
-N> 
-Touch gesture is not working, as the framework is facing an [issue](https://github.com/dotnet/maui/issues/3561) 
+N>
+Touch gestures are unavailable because of an issue in the [.NET MAUI framework](https://github.com/dotnet/maui/issues/3561).
 
 ### Programmatic date navigation
 
-The [DisplayDate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_DisplayDate) property of [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) programmatically navigates the dates in scheduler.
+The [DisplayDate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_DisplayDate) property of [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) navigates to a date programmatically.
 
 {% tabs %}
 {% highlight XAML %}
@@ -52,7 +52,7 @@ When navigating before a minimum date, the date will be reset to the scheduler m
 
 ### Programmatic date selection
 
-You can programmatically select the dates in scheduler by using the [SelectedDate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SelectedDate) property of [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html).
+Use the [SelectedDate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SelectedDate) property of [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) to select a date programmatically.
 
 {% tabs %}
 {% highlight XAML %}
@@ -88,7 +88,7 @@ The next and previous views can be accessed through swiping the control from rig
 
 #### Forward
 
-The [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) allows to view the next immediate date using the [Forward](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_Forward) method. If the scheduler view is month, it moves to the next month, similarly for week and day views it moves to the next day.
+Use the [Forward](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_Forward) method to navigate to the next date. In Month view, it moves to the next month; in Week and Day views, it moves to the next day.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -133,7 +133,7 @@ public partial class MainPage : ContentPage
 
 #### Backward
 
-The [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) allows to view the previous immediate date using the [Backward](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_Backward) method. If the scheduler view is month, it moves to the previous month, similarly for week and day views it moves to the previous day.
+Use the [Backward](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_Backward) method to navigate to the previous date. In Month view, it moves to the previous month; in Week and Day views, it moves to the previous day.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -335,7 +335,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Customize Allowed Views Order
+### Customize allowed views order
 
 By default, Scheduler displays the allowed view buttons in the order defined by the [SchedulerViews](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViews.html) enumeration. Use the `AllowedViewOrder` property to customize the order of views displayed in the header and allowed views dropdown menu.
 
@@ -386,7 +386,7 @@ N>
 
 ![Customize-Allowed-Views-Order-In-.NET-MAUI-SfScheduler](images/date-navigation-restriction/customize-allowed-view-order-in-.net-maui-scheduler.png)
 
-### Enable or disable swipe navigation 
+### Enable or disable swipe navigation
 
 The [EnableSwipeNavigation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_EnableSwipeNavigation) property determines whether users can navigate between dates using the scheduler's built-in navigation interactions. By default, `EnableSwipeNavigation` is set to `true`, allowing users to navigate using swipe gestures and the navigation buttons in the scheduler header. Setting `EnableSwipeNavigation` to `false` disables these navigation interactions.
 
@@ -420,11 +420,11 @@ public partial class MainPage : ContentPage
 
 ## Date restriction
 
-In [.NET MAUI Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html), you can restrict the available dates to a range of dates using the properties [MinimumDateTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_MinimumDateTime), [MaximumDateTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_MaximumDateTime) and [SelectableDayPredicate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SelectableDayPredicate). It is applicable to all the Scheduler views.
+In [.NET MAUI Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html), use [MinimumDateTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_MinimumDateTime), [MaximumDateTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_MaximumDateTime), and [SelectableDayPredicate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SelectableDayPredicate) to restrict the available dates. Date restrictions apply to all Scheduler views.
 
 ### Change minimum display date and time
 
-The minimum date time will restrict backward navigation of date selections as well as the ability to swipe the views beyond the minimum date range. Any dates that appear before the minimum date will be disabled. The default value of [MinimumDateTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_MinimumDateTime) is `DateTime.MinValue.`
+The minimum date and time restrict backward navigation and prevent users from swiping beyond the minimum date range. Dates before the minimum date are disabled. The default value of [MinimumDateTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_MinimumDateTime) is `DateTime.MinValue`.
 
 {% tabs %}
 {% highlight XAML %}
@@ -453,7 +453,7 @@ public partial class MainPage : ContentPage
 
 ### Change maximum display date and time
 
-The maximum date time will restrict forward navigation of date selections as well as the ability to swipe the views beyond the maximum date range. Any dates that appear after the maximum date will be disabled. The default value of [MaximumDateTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_MaximumDateTime) is `DateTime.MaxValue .`
+The maximum date and time restrict forward navigation and prevent users from swiping beyond the maximum date range. Dates after the maximum date are disabled. The default value of [MaximumDateTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_MaximumDateTime) is `DateTime.MaxValue`.
 
 {% tabs %}
 {% highlight XAML %}
@@ -482,7 +482,7 @@ public partial class MainPage : ContentPage
 
 ### Selectable day predicate (Blackout dates)
 
-The [SelectableDayPredicate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SelectableDayPredicate) functions allows certain days for selection. Only the days that `SelectableDayPredicate` returns true will be selectable in the Scheduler.
+The [SelectableDayPredicate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SelectableDayPredicate) function determines whether a day is selectable. A day is selectable only when the predicate returns `true`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -550,5 +550,5 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 N>
-* The `DisabledDateTextStyle` and `DisabledDateBackground` properties will be applicable for the following properties such as `MinimumDateTime,` `MaximumDateTime,` and `SelectableDayPredicate` of the `SfScheduler.`
+* The `DisabledDateTextStyle` and `DisabledDateBackground` properties apply to dates restricted by `MinimumDateTime`, `MaximumDateTime`, and `SelectableDayPredicate`.
 * The `DisabledDateBackground` property is not applicable for month cells and view header cells.

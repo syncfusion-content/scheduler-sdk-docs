@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Scheduler SDK
 
 # Events in .NET MAUI Scheduler
 
-The Scheduler supports the `Tapped,` `DoubleTapped,` `LongPressed,` `SelectionChanged,` and `ViewChanged` events to interact with [.NET MAUI Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html). 
+The Scheduler supports the `Tapped,` `DoubleTapped,` `LongPressed,` `SelectionChanged,` and `ViewChanged` events to interact with [.NET MAUI Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html).
 
 ## Tapped
 
@@ -29,7 +29,7 @@ A [Tapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfSched
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
-<scheduler:SfScheduler x:Name="scheduler" 
+<scheduler:SfScheduler x:Name="scheduler"
                        Tapped="OnSchedulerTapped" >
 </scheduler:SfScheduler>
 
@@ -55,7 +55,7 @@ N>
 
 ## RightTapped
 
-The [RightTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_RightTapped) event occurs when a user performs a right-click action on scheduler elements in desktop platforms such as **Windows** or **macOS**. 
+The [RightTapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_RightTapped) event occurs when a user performs a right-click action on scheduler elements in desktop platforms such as **Windows** or **macOS**.
 
 * `sender`: The SfScheduler object where the right-click occurred
 
@@ -73,7 +73,7 @@ The [SchedulerRightTappedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusi
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
-<scheduler:SfScheduler x:Name="scheduler" 
+<scheduler:SfScheduler x:Name="scheduler"
                        RightTapped="Scheduler_RightTapped" >
 </scheduler:SfScheduler>
 {% endhighlight %}
@@ -108,7 +108,7 @@ Whenever the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.S
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
-<scheduler:SfScheduler x:Name="scheduler" 
+<scheduler:SfScheduler x:Name="scheduler"
                        DoubleTapped="OnSchedulerDoubleTapped" >
 </scheduler:SfScheduler>
 
@@ -149,7 +149,7 @@ Whenever the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.S
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
-<scheduler:SfScheduler x:Name="scheduler" 
+<scheduler:SfScheduler x:Name="scheduler"
                        LongPressed="OnSchedulerLongPressed" >
 </scheduler:SfScheduler>
 
@@ -187,7 +187,7 @@ The [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sched
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
-<scheduler:SfScheduler x:Name="scheduler" 
+<scheduler:SfScheduler x:Name="scheduler"
                        SelectionChanged="OnSchedulerSelectionChanged" >
 </scheduler:SfScheduler>
 
@@ -218,13 +218,13 @@ The [ViewChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.
 
     * [NewVisibleDates](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewChangedEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerViewChangedEventArgs_NewVisibleDates): Returns the new visible date range of the view.
     * [OldVisibleDates](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewChangedEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerViewChangedEventArgs_OldVisibleDates) : Returns the old visible date range of the view.
-    * [NewView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewChangedEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerViewChangedEventArgs_NewView): Returns the new scheduler view. 
+    * [NewView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewChangedEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerViewChangedEventArgs_NewView): Returns the new scheduler view.
     * [OldView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewChangedEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerViewChangedEventArgs_OldView) : Returns the old scheduler view.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
 
-<scheduler:SfScheduler x:Name="scheduler" 
+<scheduler:SfScheduler x:Name="scheduler"
                        ViewChanged="OnSchedulerViewChanged" >
 </scheduler:SfScheduler>
 
@@ -257,7 +257,7 @@ The `AppointmentDeleting` event is raised when an appointment is being deleted t
 
 {% tabs %}
 {% highlight xaml hl_lines="7" %}
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <scheduler:SfScheduler x:Name="scheduler"
@@ -292,9 +292,9 @@ public partial class MainPage : ContentPage
 
 ## Commands
 
-Scheduler commands allow to map Tapped event, Double tapped event, Long Pressed event and View Changed event to Commands which supports the MVVM (Model-View-ViewModel) pattern. 
+Scheduler commands allow to map Tapped event, Double tapped event, Long Pressed event and View Changed event to Commands which supports the MVVM (Model-View-ViewModel) pattern.
 
-### TappedCommand 
+### TappedCommand
 
 The [TappedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_TappedCommand) will be triggered when you tap the scheduler view and passes the [SchedulerTappedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTappedEventArgs.html) as a parameter.
 
@@ -329,7 +329,7 @@ public class SchedulerInteractionViewModel
 
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ### RightTappedCommand
@@ -371,10 +371,10 @@ public class SchedulerInteractionViewModel
         var weekNumber = obj.WeekNumber;
     }
 }
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
-### DoubleTappedCommand 
+### DoubleTappedCommand
 
 The [DoubleTappedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_DoubleTappedCommand) will be triggered when you double-tap the scheduler view and passes the [SchedulerDoubleTappedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDoubleTappedEventArgs.html) as a parameter.
 
@@ -385,7 +385,7 @@ The [DoubleTappedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sc
                        View="Month"
                        AllowedViews="Day,Month,TimelineDay,TimelineMonth,TimelineWeek,TimelineWorkWeek,Agenda"
                        DoubleTappedCommand="{Binding SchedulerDoubleTappedCommand}">
-                       
+
                        <scheduler:SfScheduler.BindingContext>
                             <local:SchedulerInteractionViewModel />
                        </scheduler:SfScheduler.BindingContext>
@@ -410,10 +410,10 @@ public class SchedulerInteractionViewModel
 
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
-### LongPressedCommand 
+### LongPressedCommand
 
 The [LongPressedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_LongPressedCommand) will be triggered when you long-press the scheduler view and passes the [SchedulerLongPressedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerLongPressedEventArgs.html) as a parameter.
 
@@ -435,7 +435,7 @@ The [LongPressedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sch
 
 public class SchedulerInteractionViewModel
 {
-    public ICommand SchedulerLongPressedCommand { get; set; }   
+    public ICommand SchedulerLongPressedCommand { get; set; }
 
     public SchedulerInteractionViewModel()
     {
@@ -448,10 +448,10 @@ public class SchedulerInteractionViewModel
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
-### ViewChangedCommand 
+### ViewChangedCommand
 
 The [ViewChangedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ViewChangedCommand) will be triggered when the scheduler view is changed and passes the [SchedulerViewChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViewChangedEventArgs.html) as a parameter.
 
@@ -489,10 +489,10 @@ public class SchedulerInteractionViewModel
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
-### SelectionChangedCommand 
+### SelectionChangedCommand
 
 The [SelectionChangedCommand](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SelectionChangedCommand) will be triggered when the cell selection is changed in the scheduler and passes the [SchedulerSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerSelectionChangedEventArgs.html) as a parameter.
 
@@ -527,5 +527,5 @@ public class SchedulerInteractionViewModel
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}

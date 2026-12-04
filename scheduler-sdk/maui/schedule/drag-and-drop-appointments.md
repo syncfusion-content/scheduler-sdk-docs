@@ -8,19 +8,19 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Appointment Drag and Drop in .NET MAUI Scheduler
+# Appointment drag and drop in .NET MAUI Scheduler
 Appointments can be rescheduled using the drag-and-drop operation. To perform drag-and-drop operations within the scheduler, enable the [AllowAppointmentDrag](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AllowAppointmentDrag) property of `SfScheduler`. You can disable appointment drag and drop by assigning `false` to the `AllowAppointmentDrag` property. The default value is `true`.
 
 {% tabs %}
 {% highlight xaml %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
     <scheduler:SfScheduler x:Name="scheduler"
-                           View="Week" 
-                           AllowAppointmentDrag="false">        
+                           View="Week"
+                           AllowAppointmentDrag="false">
     </scheduler:SfScheduler>
 </ContentPage>
 
@@ -211,7 +211,7 @@ You can change the appointment of drag and drop settings in Scheduler by using t
 {% tabs %}
 {% highlight xaml %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -222,8 +222,8 @@ You can change the appointment of drag and drop settings in Scheduler by using t
                            DisplayDate="{Binding DisplayDate}"
                            AllowedViews="Day,Week,WorkWeek,Month">
         <scheduler:SfScheduler.DragDropSettings>
-            <scheduler:DragDropSettings AllowNavigation="true" 
-                                       AllowScroll="true" 
+            <scheduler:DragDropSettings AllowNavigation="true"
+                                       AllowScroll="true"
                                        ShowTimeIndicator="true"/>
         </scheduler:SfScheduler.DragDropSettings>
     </scheduler:SfScheduler>
@@ -240,7 +240,7 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
-        scheduler.DragDropSettings = new DragDropSettings 
+        scheduler.DragDropSettings = new DragDropSettings
         {
             AllowNavigation = true,
             AllowScroll = true,
@@ -258,7 +258,7 @@ Using the [AllowNavigation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.
 {% tabs %}
 {% highlight xaml %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -318,7 +318,7 @@ Using the [AllowScroll](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sche
 {% tabs %}
 {% highlight xaml %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -362,7 +362,7 @@ You can handle whether the drag and drop indicator should be displayed within th
 {% tabs %}
 {% highlight xaml %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -397,23 +397,23 @@ public partial class MainPage : ContentPage
 N>
 * The drag time indicator is applicable only when the [TimeRulerWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDaysView.html#Syncfusion_Maui_Scheduler_SchedulerDaysView_TimeRulerWidth) property is greater than zero in Day, Week, and WorkWeek views and the [TimeRulerHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html#Syncfusion_Maui_Scheduler_SchedulerTimelineView_TimeRulerHeight) property is greater than zero in TimeLineDay, TimeLineWeek, TimeLineWorkWeek views.
 * The drag time indicator is not applicable for Month and Timeline Month views.
- 
+
 #### Change drag time indicator text style
 You can change the drag time indicator style by using the [TimeIndicatorStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.DragDropSettings.html#Syncfusion_Maui_Scheduler_DragDropSettings_TimeIndicatorStyle) property of [DragDropSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.DragDropSettings.html).
 
 {% tabs %}
 {% highlight xaml %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            ShowBusyIndicator="True"
                            AppointmentsSource="{Binding DragEvents}"
                            View="Week">
         <scheduler:SfScheduler.DragDropSettings>
-            <scheduler:DragDropSettings 
+            <scheduler:DragDropSettings
                 TimeIndicatorStyle="{scheduler:SchedulerTextStyle TextColor=Green}"/>
         </scheduler:SfScheduler.DragDropSettings>
     </scheduler:SfScheduler>

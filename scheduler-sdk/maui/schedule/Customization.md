@@ -18,7 +18,7 @@ The [.NET MAUI Scheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sc
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -53,10 +53,10 @@ The scheduler allows customization on the first day of the week with the [FirstD
 
 The following code shows the Scheduler with `Tuesday` as the first day of the week.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -80,7 +80,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![change-first-day-of-week-in-maui-scheduler](images/getting-started/change-first-day-of-week-in-maui-scheduler.png)
@@ -90,10 +90,10 @@ public partial class MainPage : ContentPage
 
 The today highlight brush of the Scheduler can be customized by using the [TodayHighlightBrush](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_TodayHighlightBrush) property in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html), which highlights the today's circle and text in the Scheduler view header and month cell.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -117,7 +117,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![change-today-highlight-brush-in-maui-scheduler](images/getting-started/change-today-highlight-brush-in-maui-scheduler.png)
@@ -126,10 +126,10 @@ public partial class MainPage : ContentPage
 
 The vertical and horizontal line color of the Scheduler can be customized by using the [CellBorderBrush](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_CellBorderBrush) property in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html).
 
-{% tabs %}  
+{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -153,7 +153,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![change-cell-border-brush-in-maui-scheduler](images/getting-started/change-cell-border-brush-in-maui-scheduler.png)
@@ -162,10 +162,10 @@ public partial class MainPage : ContentPage
 
 The Scheduler background color can be customized by using the `BackgroundColor` property in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html).
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -189,17 +189,17 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ## Show navigation arrows
 
 By using the [ShowNavigationArrows](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ShowNavigationArrows) property of the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html), you can navigate to the previous or next views of the Scheduler. By default, the value `ShowNavigationArrows` is `true,` which displays the navigation icons and `Today` button in the header view. It allows to quickly navigate to today and previous or next views.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -223,7 +223,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![show-or-hide-navigation-arrow-in-maui-scheduler](images/getting-started/show-or-hide-navigation-arrow-in-maui-scheduler.png)
@@ -232,10 +232,10 @@ public partial class MainPage : ContentPage
 
 Display the week number of the year in all Scheduler views of the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) by setting the [ShowWeekNumber](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ShowWeekNumber) property to `true`. By default, it is `false.` The week numbers will be displayed based on the ISO standard.
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -259,7 +259,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![show-week-number-in-maui-scheduler](images/getting-started/show-week-number-in-maui-scheduler.png)
@@ -270,10 +270,10 @@ public partial class MainPage : ContentPage
 
 The Week number text style of the Scheduler can be customized by using the [WeekNumberStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_WeekNumberStyle) property, which allows you to customize the [TextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerWeekNumberStyle.html#Syncfusion_Maui_Scheduler_SchedulerWeekNumberStyle_TextStyle) and the [Background](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerWeekNumberStyle.html#Syncfusion_Maui_Scheduler_SchedulerWeekNumberStyle_Background) color in the Week number of the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html).
 
-{% tabs %}  
+{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -357,7 +357,7 @@ public partial class MainPage : ContentPage
 
 ![show-floating-action-button-in-maui-scheduler](images/getting-started/show-floating-action-button-in-maui-scheduler.png)
 
-N> 
+N>
 * The [ShowFloatingActionButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ShowFloatingActionButton) property has no effect on the SmartScheduler (AI-assisted) variant — the FAB is suppressed there so it doesn't compete with the SmartScheduler's own command surface.
 * Tapping the FAB opens the appointment editor only when the editor is enabled through the [AppointmentEditorMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentEditorMode) property (with the `Add` flag set).
 

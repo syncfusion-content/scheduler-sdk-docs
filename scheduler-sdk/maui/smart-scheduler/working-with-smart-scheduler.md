@@ -11,7 +11,7 @@ appliesto: UI Component Suite, Scheduler SDK
 
 # Working with .NET MAUI AI-Powered Scheduler (SfSmartScheduler)
 
-## Assist Button
+## Assist button
 
 The assist button interaction and the default appearance of assist button can be customized by setting the [EnableAssistButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SfSmartScheduler.html#Syncfusion_Maui_SmartScheduler_SfSmartScheduler_EnableAssistButton) and [AssistButtonTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SfSmartScheduler.html#Syncfusion_Maui_SmartScheduler_SfSmartScheduler_AssistButtonTemplate) properties of [SfSmartScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.html) control.
 
@@ -21,10 +21,10 @@ The assist button interaction can be enabled or disabled by setting the [EnableA
 
 {% tabs %}
 {% highlight XAML hl_lines="5" %}
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
-    <smartScheduler:SfSmartScheduler x:Name="smartScheduler" 
+    <smartScheduler:SfSmartScheduler x:Name="smartScheduler"
                                      EnableAssistButton="False"/>
 </ContentPage>
 
@@ -48,7 +48,7 @@ The assist button appearance can be customized by using the [AssistButtonTemplat
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="5 6 7 8 9 10 11 12 13 14 15" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler x:Name="Scheduler">
@@ -99,7 +99,7 @@ this.Content = smartScheduler;
 
 ![Assist button template in .NET MAUI AI-Powered Scheduler.](images/working-with-smart-scheduler/maui-smart-scheduler-assist-button-template.png)
 
-## Assist View
+## Assist view
 
 The default appearance of the assist view can be customized by setting the [AssistViewHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_AssistViewHeight), [AssistViewWidth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_AssistViewWidth), [AssistViewHeaderText](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_AssistViewHeaderText), [Placeholder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_Placeholder), [Prompt](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_Prompt), [SuggestedPrompts](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_SuggestedPrompts) and [ShowAssistViewBanner](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_ShowAssistViewBanner) properties of [SfSmartScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.html) control.
 
@@ -110,7 +110,7 @@ The assist view height can be customized by using the [AssistViewHeight](https:/
 {% tabs %}
 {% highlight XAML hl_lines="6" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler  x:Name="smartScheduler">
@@ -142,7 +142,7 @@ The assist view width can be customized by using the [AssistViewWidth](https://h
 {% tabs %}
 {% highlight XAML hl_lines="6" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler  x:Name="smartScheduler">
@@ -174,7 +174,7 @@ The assist view header text can be customized by using the [AssistViewHeaderText
 {% tabs %}
 {% highlight XAML hl_lines="6" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler  x:Name="smartScheduler">
@@ -206,7 +206,7 @@ The assist view placeholder text can be customized by using the [Placeholder](ht
 {% tabs %}
 {% highlight XAML hl_lines="6" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler  x:Name="smartScheduler">
@@ -238,7 +238,7 @@ The assist view prompt text can be customized by using the [Prompt](https://help
 {% tabs %}
 {% highlight XAML hl_lines="6" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler  x:Name="smartScheduler">
@@ -263,14 +263,14 @@ this.Content = smartScheduler;
 
 ![Assist view prompt in .NET MAUI AI-Powered Scheduler.](images/working-with-smart-scheduler/maui-smart-scheduler-assist-view-prompt.png)
 
-### Suggested Prompts
+### Suggested prompts
 
 The assist view suggested prompts can be customized by using the [SuggestedPrompts](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_SuggestedPrompts) property of the [AssistViewSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html). By default, the [SuggestedPrompts](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_SuggestedPrompts) property is set to null.
 
 {% tabs %}
 {% highlight XAML hl_lines="10" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <ContentPage.BindingContext>
@@ -306,7 +306,7 @@ using Syncfusion.Maui.SmartScheduler;
 public class ViewModel
 {
     private List<string> suggestedPrompts;
-    
+
     public List<string> SuggestedPrompts
     {
         get { return suggestedPrompts; }
@@ -329,14 +329,14 @@ public class ViewModel
 
 ![Assist view suggested prompts in .NET MAUI AI-Powered Scheduler.](images/working-with-smart-scheduler/maui-smart-scheduler-assist-view-suggested-prompts.png)
 
-### Show Assist View Banner
+### Show assist view banner
 
 The assist view banner is a promotional message displayed when the assist view opens. Control its visibility using the [ShowAssistViewBanner](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_ShowAssistViewBanner) property of the [AssistViewSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html). By default, this property is set to `false`.
 
 {% tabs %}
 {% highlight XAML tabtitle="MainPage.xaml" hl_lines="6" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler  x:Name="smartScheduler">
@@ -366,7 +366,7 @@ The voice input functionality can be enabled by using the [EnableVoiceInput](htt
 {% tabs %}
 {% highlight XAML tabtitle="MainPage.xaml" hl_lines="6" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler  x:Name="smartScheduler">
@@ -416,7 +416,7 @@ public class Meeting
 {% endhighlight %}
 {% highlight XAML tabtitle="MainPage.xaml" hl_lines="8 9 10 11 12 13 14 15 16 17" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler"
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
@@ -476,7 +476,7 @@ public class Employee
 {% endhighlight %}
 {% highlight XAML tabtitle="MainPage.xaml" hl_lines="6 7 8 9 10 11 12 13 14 15" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler"
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
@@ -516,7 +516,7 @@ this.smartScheduler.ResourceView = new SchedulerResourceView
 {% endhighlight %}
 {% endtabs %}
 
-## Template Customization
+## Template customization
 
 The [SfSmartScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.html) facilitates the customization of both header and banner templates according to specific requirements. This feature enhances flexibility and provides a higher degree of control over the display of assist view.
 
@@ -527,7 +527,7 @@ The assist view header appearance can be customized by using the [AssistViewHead
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler x:Name="smartScheduler">
@@ -645,7 +645,7 @@ The assist view banner appearance can be customized by using the [AssistViewBann
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler x:Name="smartScheduler">
@@ -702,7 +702,7 @@ smartScheduler.AssistViewSettings.AssistViewBannerTemplate = new DataTemplate(()
         Padding = new Thickness(10),
         FontAttributes = FontAttributes.None
     };
-    
+
     grid.Children.Add(label);
     return grid;
 });

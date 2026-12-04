@@ -8,21 +8,21 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Styles in .NET MAUI AI-Powered Scheduler (SfSmartScheduler)
+# Styles in .NET MAUI AI-Powered Scheduler (`SfSmartScheduler`)
 
 You can style the elements of the [.NET MAUI Smart Scheduler](https://www.syncfusion.com/scheduler-sdk/maui-smart-scheduler) assist view using the [PlaceholderColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SmartSchedulerAssistStyle.html#Syncfusion_Maui_SmartScheduler_SmartSchedulerAssistStyle_PlaceholderColor), [AssistViewHeaderTextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SmartSchedulerAssistStyle.html#Syncfusion_Maui_SmartScheduler_SmartSchedulerAssistStyle_AssistViewHeaderTextColor), [AssistViewHeaderBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SmartSchedulerAssistStyle.html#Syncfusion_Maui_SmartScheduler_SmartSchedulerAssistStyle_AssistViewHeaderBackground), [AssistViewHeaderFontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SmartSchedulerAssistStyle.html#Syncfusion_Maui_SmartScheduler_SmartSchedulerAssistStyle_AssistViewHeaderFontSize), [AssistViewHeaderFontFamily](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SmartSchedulerAssistStyle.html#Syncfusion_Maui_SmartScheduler_SmartSchedulerAssistStyle_AssistViewHeaderFontFamily), [AssistViewHeaderFontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SmartSchedulerAssistStyle.html#Syncfusion_Maui_SmartScheduler_SmartSchedulerAssistStyle_AssistViewHeaderFontAttributes) and [AssistViewHeaderFontAutoScalingEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SmartSchedulerAssistStyle.html#Syncfusion_Maui_SmartScheduler_SmartSchedulerAssistStyle_AssistViewHeaderFontAutoScalingEnabled) properties of the [AssistStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SchedulerAssistViewSettings.html#Syncfusion_Maui_SmartScheduler_SchedulerAssistViewSettings_AssistStyle).
 
 {% tabs %}
 {% highlight XAML hl_lines="7 8 9 10 11 12 13 14 15" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:smartScheduler="clr-namespace:Syncfusion.Maui.SmartScheduler;assembly=Syncfusion.Maui.SmartScheduler">
     <smartScheduler:SfSmartScheduler x:Name="smartScheduler">
         <smartScheduler:SfSmartScheduler.AssistViewSettings>
             <smartScheduler:SchedulerAssistViewSettings>
                 <smartScheduler:SchedulerAssistViewSettings.AssistStyle>
-                    <smartScheduler:SmartSchedulerAssistStyle PlaceholderColor="#6750A4" 
+                    <smartScheduler:SmartSchedulerAssistStyle PlaceholderColor="#6750A4"
                                                             AssistViewHeaderBackground="#6750A4"
                                                             AssistViewHeaderTextColor="#FFFFFF"
                                                             AssistViewHeaderFontSize="24"

@@ -12,13 +12,13 @@ appliesto: UI Component Suite, Scheduler SDK
 
 The [.NET MAUI Date Time Picker](https://www.syncfusion.com/maui-controls/maui-datetimepicker) header, column header, footer, and selection views can be customized.
 
-## Header Customization
+## Header customization
 
 Customize the Date Time Picker header by using the `HeaderView` property of the `SfDateTimePicker`.
 
 ### Date Time Picker header
 
-The Date Time Picker provide pre-defined header text. By default it shows the current date and time. If you want to change the header text using the [DateFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html#Syncfusion_Maui_Picker_SfDateTimePicker_DateFormat) and [TimeFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html#Syncfusion_Maui_Picker_SfDateTimePicker_TimeFormat) properties in [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html).
+The Date Time Picker provides predefined header text that displays the current date and time by default. Change the header text by using the [DateFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html#Syncfusion_Maui_Picker_SfDateTimePicker_DateFormat) and [TimeFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html#Syncfusion_Maui_Picker_SfDateTimePicker_TimeFormat) properties.
 
 ### Set the divider color
 
@@ -63,7 +63,7 @@ public partial class MainPage : ContentPage
 
    ![Set header divider color in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-set-header-divider-color.png)
 
-### Custom Header Appearance using Datatemplate
+### Custom header appearance using DataTemplate
 
 You can customize the datetime picker header appearance by using the [HeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_HeaderTemplate) property in the [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html).
 
@@ -95,7 +95,7 @@ N>
 * If a template is applied to the header in the [DateTimePickerHeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.DateTimePickerHeaderView.html) will not work except [DividerColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.DateTimePickerHeaderView.html#Syncfusion_Maui_Picker_DateTimePickerHeaderView_DividerColor) Property.
 * When a template is applied to the DateTimePicker Header, the built-in time selection switch becomes non-functional.
 
-### Custom Header appearance using DataTemplateSelector
+### Custom header appearance using DataTemplateSelector
 
 You can customize the datetime picker header appearance by using the [HeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_HeaderTemplate) property in the [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html). The DataTemplateSelector allows you to choose a DataTemplate at runtime based on the value bound to the datetime picker header. This lets you apply a custom data template to the header and customize its appearance based on specific conditions.
 
@@ -205,7 +205,7 @@ public partial class MainPage : ContentPage
 
    ![Custom header in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-custom-header.png)
 
-## Column Header Customization
+## Column header customization
 
 Customize the Date Time Picker column header by using the `ColumnHeaderView` property of the `SfDateTimePicker`.
 
@@ -359,7 +359,7 @@ public partial class MainPage : ContentPage
 
    ![Column header customization in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-column-header-customization.png)
 
-### Custom Column Header Appearance using Datatemplate
+### Custom column header appearance using DataTemplate
 
 You can customize the datetime picker column header appearance by using the [ColumnHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_ColumnHeaderTemplate) property in the [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html).
 
@@ -396,7 +396,7 @@ You can customize the datetime picker column header appearance by using the [Col
 
 N> If a template is applied to the column header in the [DateTimePickerColumnHeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.DateTimePickerColumnHeaderView.html), the remaining column header properties will not have any effect, except for the [DividerColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Picker_DateTimePickerColumnHeaderView_DividerColor) Property.
 
-### Custom Column Header appearance using DataTemplateSelector
+### Custom column header appearance using DataTemplateSelector
 
 You can customize the datetime picker column header appearance by using the [ColumnHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_ColumnHeaderTemplate) property in the [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html). The DataTemplateSelector allows you to choose a DataTemplate at runtime based on the value bound to the datetime picker column header. This lets you apply a custom data template to the column header and customize its appearance based on specific conditions.
 
@@ -468,7 +468,7 @@ public class DateTimeTemplateSelector : DataTemplateSelector
 
 {% endtabs %}
 
-## Footer Customization
+## Footer customization
 
 Customize the Date Time Picker footer view by using the `FooterView` property of the `SfDateTimePicker`.
 
@@ -613,7 +613,7 @@ public partial class MainPage : ContentPage
 
    ![Footer customization in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-footer-customization.png)
 
-### Custom Footer Header Appearance using Datatemplate
+### Custom footer header appearance using DataTemplate
 
 You can customize the datetime picker footer appearance by using the [FooterTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_FooterTemplate) property in the [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html).
 
@@ -648,7 +648,7 @@ You can customize the datetime picker footer appearance by using the [FooterTemp
 
 N> If a template is applied to the footer in the [PickerFooterView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerFooterView.html), the remaining footer properties will not have any effect, except for the [DividerColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerFooterView.html#Syncfusion_Maui_Picker_PickerFooterView_DividerColor) Property.
 
-### Custom Footer appearance using DataTemplateSelector
+### Custom footer appearance using DataTemplateSelector
 
 You can customize the datetime picker footer appearance by using the [FooterTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_FooterTemplate) property in the [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html). The DataTemplateSelector allows you to choose a DataTemplate at runtime based on the value bound to the datetime picker footer. This lets you apply a custom data template to the footer and customize its appearance based on specific conditions.
 
@@ -716,7 +716,7 @@ public class DateTimeTemplateSelector : DataTemplateSelector
 
 {% endtabs %}
 
-## Selection View Customization
+## Selection view customization
 
 Customize the Date Time Picker selection view by using the `SelectionView` property of the `SfDateTimePicker`.
 
@@ -852,7 +852,7 @@ public partial class MainPage : ContentPage
 
 ## CloseButtonIcon
 
-### Show Close Button
+### Show close button
 
 You can enable or disable the close button in the [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html), above the header by setting the [ShowCloseButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_ShowCloseButton) property. The default value is `false`.
 
@@ -905,7 +905,7 @@ public partial class MainPage : ContentPage
 
 N>For the CloseButton to render properly, the header view must be present; otherwise, it will not function.
 
-### Close Button Icon
+### Close button icon
 
 You can customize the close button icon in the [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html), above the header by setting the [CloseButtonIcon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_CloseButtonIcon) property.
 
@@ -958,9 +958,9 @@ public partial class MainPage : ContentPage
 
 N>The ShowCloseButton property must be set to true for the close button icon to be displayed.
 
-## Customization of Active View
+## Active view customization
 
-### Active View
+### Active view
 
 You can control the initial active tab (Date or Time) in the [SfDateTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html) by setting the [ActiveView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDateTimePicker.html#Syncfusion_Maui_Picker_SfDateTimePicker_ActiveView) property. The [DateTimePickerView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_DateTimePickerView) enumeration has two values: `Date` (default) and `Time`.
 
@@ -999,7 +999,7 @@ public partial class MainPage : ContentPage
 
 ![Active View in the .NET MAUI Date Time Picker](images/customizations/maui-date-time-picker-active-view.gif){:width="260" height="260"}
 
-## Column Customization
+## Column customization
 
 ### Customization of the day column text style
 

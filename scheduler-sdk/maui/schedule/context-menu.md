@@ -9,34 +9,34 @@ keywords : .net maui scheduler, .net maui scheduler context menu, .net maui sche
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Context Menu in .NET MAUI Scheduler
+# Context menu in .NET MAUI Scheduler
 
 The .NET MAUI Scheduler supports context menus for timeslot cells, month cells, all-day panels, and appointments. These context menus provide quick access to common actions such as creating, editing, or deleting appointments. The Scheduler provides built-in commands that can be assigned to context menu items.
 
 The Scheduler displays context menus through the following interactions:
- 
+
 * **Long press** on touch devices (Android and iOS)
 * **Right-click** on desktop platforms (Windows and macOS)
- 
+
 When a context menu is configured, the Scheduler automatically displays the menu at the interaction location.
 
-## Built-in Scheduler Commands to use in context menu
- 
+## Built-in Scheduler commands to use in context menu
+
 The Scheduler includes built-in commands that can be used directly in context menus.
 
 * [Add](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerCommands.html#Syncfusion_Maui_Scheduler_SchedulerCommands_Add) - Creates a new appointment for the selected cell.
 * [Edit](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerCommands.html#Syncfusion_Maui_Scheduler_SchedulerCommands_Edit) - Opens the selected appointment for editing.
 * [Delete](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerCommands.html#Syncfusion_Maui_Scheduler_SchedulerCommands_Delete) - Deletes the selected appointment.
- 
+
 N> Built-in `Add` and `Edit` commands work only when the [AppointmentEditorMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentEditorMode) property includes the corresponding `Add` or `Edit` option.
 
-## Context Menu for Timeslot Cells
+## Context menu for timeslot cells
 
 The [CellContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_CellContextMenu) property of the Scheduler allows users to define a set of context menu items that appear when the user performs a right tap or long press on a timeslot cell, month cell, or the all-day panel.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="6 8 9 10 11 12 13 14 15 16 17 18 19" %}
-<ContentPage   
+<ContentPage
     . . .
     xmlns:schedule="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -92,13 +92,13 @@ public partial class MainPage : ContentPage
 
 ![Context-menu-for-timeslot-cells-in-maui-scheduler](images/context-menu/context-menu-for-timeslot-cell.png)
 
-## Context Menu for Appointments
+## Context menu for appointments
 
 The [AppointmentContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentContextMenu) property of the Scheduler enables users to define a set of context menu items that appear when the user performs a right tap or long press on an appointment.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="6 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31" %}
-<ContentPage   
+<ContentPage
     . . .
     xmlns:schedule="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -113,7 +113,7 @@ The [AppointmentContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
                     <schedule:MenuItem.Icon>
                         <FontImageSource Glyph="&#xE710;"
                                          FontFamily="MauiMaterialAssets"
-                                         Color="Blue" 
+                                         Color="Blue"
                                          Size="16"/>
                     </schedule:MenuItem.Icon>
                 </schedule:MenuItem>
@@ -123,7 +123,7 @@ The [AppointmentContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
                     <schedule:MenuItem.Icon>
                         <FontImageSource Glyph="&#xE70F;"
                                          FontFamily="MauiMaterialAssets"
-                                         Color="Blue" 
+                                         Color="Blue"
                                          Size="16"/>
                     </schedule:MenuItem.Icon>
                 </schedule:MenuItem>
@@ -172,7 +172,7 @@ public partial class MainPage : ContentPage
                     Glyph = "&#xE70F;",
                     Color = Colors.Blue,
                     Size = 16
-                    
+
                 }
             },
         };
@@ -191,7 +191,7 @@ You can modify the background and text appearance of the context menu displayed 
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="6 8 9 10 11" %}
-<ContentPage   
+<ContentPage
     . . .
     xmlns:schedule="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -230,7 +230,7 @@ public partial class MainPage : ContentPage
 
 ![Context-menu-customization-in-maui-scheduler](images/context-menu/customize-context-menu-using-textstyle.png)
 
-## Handle Context Menu Opening
+## Handle context menu opening
 
 The Scheduler raises the [ContextMenuOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ContextMenuOpening) event when a context menu is about to be displayed. This event provides access to the menu information and can be used to cancel the menu opening operation.
 
@@ -247,7 +247,7 @@ The [SchedulerContextMenuOpeningEventArgs](https://help.syncfusion.com/cr/maui/S
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="6" %}
-<ContentPage   
+<ContentPage
     . . .
     xmlns:schedule="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <schedule:SfScheduler x:Name="scheduler"
@@ -289,7 +289,7 @@ The [ContextMenuOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sch
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="7" %}
-<ContentPage   
+<ContentPage
     . . .
     xmlns:schedule="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -329,17 +329,17 @@ The clipboard functionality works as follows:
 * **Cut** - The cut command stores a copy of the selected appointment and marks the original appointment for removal.
 * **Paste** - The paste command creates a new appointment at the selected scheduler cell while preserving the original appointment duration. When a cut operation is pasted the original appointment is removed and the appointment is moved to the new timeslot.
 
-### Adding Context Menu Items
+### Adding context menu items
 
 The [AppointmentContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentContextMenu) can be used to display Copy and Cut actions for appointments, while the [CellContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_CellContextMenu) can be used to display the paste action for scheduler cells.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
-<ContentPage   
+<ContentPage
     . . .
     xmlns:schedule="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <schedule:SfScheduler x:Name="scheduler" 
+    <schedule:SfScheduler x:Name="scheduler"
                           x:DataType="local:SchedulerClipboardViewModel"
                           AppointmentsSource="{Binding Events}"
                           AppointmentEditorMode="Add,Edit"
@@ -385,7 +385,7 @@ The [AppointmentContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
 {% endhighlight %}
 {% endtabs %}
 
-### Custom Command Implementation
+### Custom command implementation
 
 The clipboard operations are implemented using custom commands that implement the ICommand interface.
 

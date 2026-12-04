@@ -36,11 +36,11 @@ This [QueryAppointments](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sch
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Week"
                            QueryAppointments="OnSchedulerQueryAppointments">
     </scheduler:SfScheduler>
@@ -154,11 +154,11 @@ The [ShowBusyIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sche
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8 9" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Week"
                            AppointmentsSource="{Binding Events}"
                            ShowBusyIndicator="{Binding ShowBusyIndicator}"
@@ -297,11 +297,11 @@ The `Scheduler` supports to show the busy indicator view by using the [ShowBusyI
 {% tabs %}
 {% highlight XAML hl_lines="7" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Week"
                            ShowBusyIndicator="True">
     </scheduler:SfScheduler>
@@ -328,7 +328,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-N>  
+N>
 * When using the `QueryAppointments` or `QueryAppointmentsCommand,` you can start and stop the animation before and after the appointments load.
 * When `QueryAppointments` or `QueryAppointmentsCommand` are not used, and show busy indicator is enabled, the busy indicator will be stopped once the appointment is rendered.
 
@@ -339,11 +339,11 @@ You can customize the busy indicator appearance by using the [BusyIndicatorTempl
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="7 8 9 10 11 12 13 14" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Week"
                            ShowBusyIndicator="True">
         <scheduler:SfScheduler.BusyIndicatorTemplate>

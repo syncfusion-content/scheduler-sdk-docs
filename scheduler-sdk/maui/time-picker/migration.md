@@ -8,9 +8,9 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---  
 
-# Migrate from Xamarin Time Picker to .NET MAUI Time Picker 
+# Migrate from Xamarin Time Picker to .NET MAUI Time Picker
 
-To make the migration from the [Xamarin Time Picker](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Pickers.SfTimePicker.html) to [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker) easier, most of the APIs from the Xamarin Time Picker are kept in the .NET MAUI Time Picker. However, to maintain the consistency of API naming in the .NET MAUI Time Picker, some of the APIs have been renamed. Please find the difference in the following topics.
+To make migration from the [Xamarin Time Picker](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Pickers.SfTimePicker.html) to [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker) easier, most Xamarin Time Picker APIs are also available in the .NET MAUI Time Picker. Some APIs were renamed to maintain consistent naming conventions. The following topics show the differences.
 
 ## Namespaces 
 
@@ -97,12 +97,12 @@ this.Content = timePicker;
 <tr>
 <td>{{'[PickerBase](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Pickers.SfTimePicker.html)'| markdownify }}</td>
 <td>{{'[PickerBase](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html)'| markdownify }}</td>
-<td>Represents a base used to achieve the time picker custom view.</td>
+<td>Represents the base class used to configure custom views for the Time Picker.</td>
 </tr>
 <tr>
 <td>{{'[TimeChangedEventArgs](https://help.syncfusion.com/cr/xamarin/Syncfusion.XForms.Pickers.TimeChangedEventArgs.html)' | markdownify }}</td>
 <td>{{'[TimePickerSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.TimePickerSelectionChangedEventArgs.html)' | markdownify }}</td>
-<td>Represents a class which is used to hold the selection changed event details.</td>
+<td>Contains the details for the selection changed event.</td>
 </tr> 
 </table>
 
@@ -110,7 +110,7 @@ this.Content = timePicker;
 
 ### SfTimePicker
 
-The following code example, explains how to initialize the properties of the `Xamarin Time Picker` and `.NET MAUI Time Picker` class.
+The following code examples show how to initialize properties in the `Xamarin Time Picker` and `.NET MAUI Time Picker` classes.
 
 <table>
 <tr>

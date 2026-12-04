@@ -8,7 +8,7 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Time Interval in .NET MAUI Time Picker
+# Time interval in .NET MAUI Time Picker
 
 The `SfTimePicker` provides four intervals in [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker).
 
@@ -122,7 +122,7 @@ this.Content = timePicker;
 
 ![Second interval in .NET MAUI Time picker.](images/intervals/maui-time-picker-second-interval.png)
 
-## MilliSecond interval
+## Millisecond interval
 
 Time Picker provides an option to give an interval between milliseconds using the [MilliSecondInterval](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html#Syncfusion_Maui_Picker_SfTimePicker_MilliSecondInterval) property of [SfTimePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfTimePicker.html).
 

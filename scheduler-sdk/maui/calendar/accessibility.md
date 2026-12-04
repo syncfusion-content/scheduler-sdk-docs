@@ -10,9 +10,9 @@ appliesto: UI Component Suite, Scheduler SDK
 
 # Accessibility in .NET MAUI Calendar control
 
-Enhance .NET MAUI Calendar's accessibility with a user-friendly design, ensuring inclusive features for seamless navigation and usability for all users. Please find the table of elements along with their formats and examples.
+The .NET MAUI Calendar provides accessible navigation and user interactions for all users. The following table shows the supported elements, formats, and examples.
 
-## Month View
+## Month view
 
 <table>
 <tr>
@@ -26,7 +26,7 @@ Enhance .NET MAUI Calendar's accessibility with a user-friendly design, ensuring
 <td>May 2023</td>
 </tr>
 <tr>
-<td>Header – More than one month in view while number week lesser than 6</td>
+<td>Header – More than one month in view while fewer than six weeks are visible</td>
 <td>MMMM – MMMM yyyy</td>
 <td>November – December 2023</td>
 </tr>
@@ -89,7 +89,7 @@ Enhance .NET MAUI Calendar's accessibility with a user-friendly design, ensuring
 
 ![Month view accessibility in .NET MAUI Calendar.](images/accessibility/maui-month-view-accessibility.png)
 
-## Year View
+## Year view
 
 <table>
 <tr>
@@ -116,7 +116,7 @@ Enhance .NET MAUI Calendar's accessibility with a user-friendly design, ensuring
 
 ![Year view accessibility in .NET MAUI Calendar.](images/accessibility/maui-year-view-accessibility.png)
 
-## Decade View
+## Decade view
 
 <table>
 <tr>
@@ -143,7 +143,7 @@ Enhance .NET MAUI Calendar's accessibility with a user-friendly design, ensuring
 
 ![Decade view accessibility in .NET MAUI Calendar.](images/accessibility/maui-decade-view-accessibility.png)
 
-## Century View
+## Century view
 
 <table>
 <tr>

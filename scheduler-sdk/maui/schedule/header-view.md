@@ -16,17 +16,17 @@ You can learn about `SfScheduler's` header height, date format, and appearance s
 
 You can customize the default [Height](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerHeaderSettingsBase.html#Syncfusion_Maui_Scheduler_SchedulerHeaderSettingsBase_Height) property of the [HeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerHeaderView.html) in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html). By default, the header height is `50.`
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="9" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Week">
         <scheduler:SfScheduler.HeaderView>
-            <scheduler:SchedulerHeaderView 
+            <scheduler:SchedulerHeaderView
                            Height="100">
             </scheduler:SchedulerHeaderView>
         </scheduler:SfScheduler.HeaderView>
@@ -51,7 +51,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![customize-header-height-in-maui-scheduler](images/header-view/customize-header-height-in-maui-scheduler.png)
@@ -60,17 +60,17 @@ public partial class MainPage : ContentPage
 
 The header date format can be customized by using the [TextFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerHeaderView.html#Syncfusion_Maui_Scheduler_SchedulerHeaderView_TextFormat) property of the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html). By default, the header text format is `MMMM yyyy.`
 
-{% tabs %}  
+{% tabs %}
 {% highlight XAML hl_lines="9" %}
 
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Week">
         <scheduler:SfScheduler.HeaderView>
-            <scheduler:SchedulerHeaderView 
+            <scheduler:SchedulerHeaderView
                            TextFormat="MMM yy">
             </scheduler:SchedulerHeaderView>
         </scheduler:SfScheduler.HeaderView>
@@ -95,7 +95,7 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![customize-header-date-format-in-maui-scheduler](images/header-view/customize-header-date-format-in-maui-scheduler.png)
@@ -115,10 +115,10 @@ You can style the background color and textStyle by using the properties such as
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Week">
         <scheduler:SfScheduler.HeaderView>
-            <scheduler:SchedulerHeaderView 
+            <scheduler:SchedulerHeaderView
                            Background="LightGreen">
             </scheduler:SchedulerHeaderView>
         </scheduler:SfScheduler.HeaderView>
@@ -148,14 +148,14 @@ public partial class MainPage : ContentPage
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![customize-header-appearance-using-text-style-in-maui-scheduler](images/header-view/customize-header-appearance-using-text-style-in-maui-scheduler.png)
 
 #### Customize header appearance using DataTemplate
 
-You can customize the header appearance by using the [HeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerHeaderView.html#Syncfusion_Maui_Scheduler_SchedulerHeaderView_HeaderTemplate) property of [HeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerHeaderView.html) in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html). 
+You can customize the header appearance by using the [HeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerHeaderView.html#Syncfusion_Maui_Scheduler_SchedulerHeaderView_HeaderTemplate) property of [HeaderView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerHeaderView.html) in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="9 10 11 12 13 14 15 16 17 18 19 20 21 22 23" %}
@@ -164,7 +164,7 @@ You can customize the header appearance by using the [HeaderTemplate](https://he
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Week">
         <scheduler:SfScheduler.HeaderView>
             <scheduler:SchedulerHeaderView>
@@ -234,7 +234,7 @@ You can customize the header appearance by using the [HeaderTemplate](https://he
             </DataTemplate>
             <local:HeaderTemplateSelector x:Key="headerTemplateSelector" TodayDatesTemplate="{StaticResource todayDatesTemplate}"  NormaldatesTemplate="{StaticResource normaldatesTemplate}" />
         </Grid.Resources>
-        <scheduler:SfScheduler x:Name="scheduler" 
+        <scheduler:SfScheduler x:Name="scheduler"
                                View="Week">
             <scheduler:SfScheduler.HeaderView>
                 <scheduler:SchedulerHeaderView HeaderTemplate = "{StaticResource headerTemplateSelector}" />
@@ -265,7 +265,7 @@ public class HeaderTemplateSelector : DataTemplateSelector
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 N>

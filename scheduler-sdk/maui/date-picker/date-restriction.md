@@ -8,9 +8,9 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---
 
-# Date Restriction in .NET MAUI Date Picker control
+# Date restriction in .NET MAUI Date Picker control
 
-## Minimum Date
+## Minimum date
 
 The Date Picker provides an option to restrict the selection of date items by using the [MinimumDate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDatePicker.html#Syncfusion_Maui_Picker_SfDatePicker_MinimumDate) property in [SfDatePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDatePicker.html). You cannot select dates before the minimum date. The MinimumDate value must be less than the MaximumDate value.
 
@@ -40,7 +40,7 @@ this.Content = datePicker;
 
 ![Minimum date in .NET MAUI Date Picker.](images/date-restrictions/maui-date-picker-minimum-date.png)
 
-## Maximum Date
+## Maximum date
 
 The Date Picker provides an option to restrict the selection of date items by using the [MaximumDate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDatePicker.html#Syncfusion_Maui_Picker_SfDatePicker_MaximumDate) property in [SfDatePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDatePicker.html). You cannot select dates after the maximum date.
 
@@ -70,7 +70,7 @@ this.Content = datePicker;
 
 ![Maximum date in .NET MAUI Date Picker.](images/date-restrictions/maui-date-picker-maximum-date.png)
 
-## Blackout Dates
+## Blackout dates
 
 The [BlackoutDates](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDatePicker.html#Syncfusion_Maui_Picker_SfDatePicker_BlackoutDates) property in the [SfDatePicker](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.SfDatePicker.html) lets you restrict the selection of specific dates by providing a list of dates to disable.
 

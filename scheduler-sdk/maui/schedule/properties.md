@@ -7,7 +7,7 @@ control: SfScheduler
 documentation: ug
 ---
 
-# API Reference for .NET MAUI Scheduler
+# API reference for .NET MAUI Scheduler
 
 ## Properties
 

@@ -8,9 +8,9 @@ documentation: ug
 appliesto: UI Component Suite, Scheduler SDK
 ---  
 
-# Migration from Xamarin Date Picker to .NET MAUI Date Picker control 
+# Migration from Xamarin Date Picker to .NET MAUI Date Picker control
 
-To make the migration from the [Xamarin Date Picker](https://www.syncfusion.com/xamarin-ui-controls/xamarin-datepicker) to [.NET MAUI Date Picker](https://www.syncfusion.com/maui-controls/maui-datepicker) easier, most of the APIs from the Xamarin Date Picker are kept in the .NET MAUI Date Picker. However, to maintain the consistency of API naming in the .NET MAUI Date Picker, some of the APIs have been renamed. Please find the difference in the following topics.
+To make migration from the [Xamarin Date Picker](https://www.syncfusion.com/xamarin-ui-controls/xamarin-datepicker) to [.NET MAUI Date Picker](https://www.syncfusion.com/maui-controls/maui-datepicker) easier, most Xamarin Date Picker APIs are also available in the .NET MAUI Date Picker. Some APIs were renamed to maintain consistent naming conventions. The following topics show the differences.
 
 ## Namespaces 
 
@@ -108,7 +108,7 @@ this.Content = datePicker;
 
 ### SfDatePicker
 
-The following code example, explains how to initialize the properties of the `Xamarin Date Picker` and `.NET MAUI Date Picker` class.
+The following code examples show how to initialize properties in the `Xamarin Date Picker` and `.NET MAUI Date Picker` classes.
 
 <table>
 <tr>

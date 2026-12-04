@@ -18,7 +18,7 @@ The [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.S
 {%tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -40,7 +40,7 @@ public partial class MainPage : ContentPage
         // Creating an instance for the scheduler appointment collection.
         var appointment = new ObservableCollection<SchedulerAppointment>();
 
-        //Adding scheduler appointment in the scheduler appointment collection. 
+        //Adding scheduler appointment in the scheduler appointment collection.
         appointment.Add(new SchedulerAppointment()
         {
             StartTime = DateTime.Today.AddHours(9),
@@ -59,7 +59,7 @@ public partial class MainPage : ContentPage
 
 ![scheduler-appointment-in-maui-scheduler](images/appointments/scheduler-appointment-in-maui-scheduler.png)
 
-N> 
+N>
 * In the Scheduler, every appointment can be arranged based on its start time and duration for normal appointments in a day, week, and workweek view.
 * Whenever a timeline is viewed, the appointments (all-day, span, and normal) are ordered and rendered based on the appointment start time and time duration of the appointment. This is followed by `IsSpanned,` `IsAllDay,` and normal appointments.
 
@@ -112,11 +112,11 @@ N> The business object class should contain two date time fields as mandatory.
 Create a business object class `Meeting` with mandatory fields `From,` `To,` and `EventName.`
 
 {% tabs %}
-{% highlight c# tabtitle="Meeting.cs" %}  
+{% highlight c# tabtitle="Meeting.cs" %}
 
-/// <summary>    
-/// Represents the custom data properties.    
-/// </summary>  
+/// <summary>
+/// Represents the custom data properties.
+/// </summary>
 public class Meeting
 {
     public DateTime From { get; set; }
@@ -139,11 +139,11 @@ The [AppointmentMapping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sch
 {% tabs %}
 {% highlight XAML hl_lines="7 8 9 10 11 12 13 14 15 16 17" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Week" >
         <scheduler:SfScheduler.AppointmentMapping>
             <scheduler:SchedulerAppointmentMapping
@@ -240,11 +240,11 @@ A spanned appointment is one that lasts longer than 24 hours. The spanned appoin
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                            View="Week" >
         <scheduler:SfScheduler.AppointmentMapping>
             <scheduler:SchedulerAppointmentMapping
@@ -321,7 +321,7 @@ public partial class MainPage : ContentPage
         // Creating an instance for the scheduler appointment collection.
         var appointment = new ObservableCollection<SchedulerAppointment>();
 
-        //Adding scheduler appointment in the scheduler appointment collection. 
+        //Adding scheduler appointment in the scheduler appointment collection.
         appointment.Add(new SchedulerAppointment()
         {
             StartTime = DateTime.Today.AddHours(9),
@@ -341,7 +341,7 @@ public partial class MainPage : ContentPage
 
 ![all-day-appointment-in-maui-scheduler](images/appointments/all-day-appointment-in-maui-scheduler.png)
 
-N> 
+N>
 For example: From 12/13/2021 12:00AM to 12/14/2021 12:00AM.
 
 ## Read only appointment
@@ -369,7 +369,7 @@ public partial class MainPage : ContentPage
         // Creating an instance for the scheduler appointment collection.
         var appointment = new ObservableCollection<SchedulerAppointment>();
 
-        //Adding scheduler appointment in the scheduler appointment collection. 
+        //Adding scheduler appointment in the scheduler appointment collection.
         appointment.Add(new SchedulerAppointment()
         {
             StartTime = DateTime.Today.AddHours(9),
@@ -443,7 +443,7 @@ public partial class MainPage : ContentPage
         // Creating an instance for the scheduler appointment collection.
         var appointment = new ObservableCollection<SchedulerAppointment>();
 
-        //Adding scheduler appointment in the scheduler appointment collection. 
+        //Adding scheduler appointment in the scheduler appointment collection.
         var schedulerAppointment = new SchedulerAppointment()
         {
             StartTime = DateTime.Today.AddHours(9),
@@ -475,9 +475,9 @@ A recurrence appointment can be created in the business object class `Meeting` b
 {% tabs %}
 {% highlight c# tabtitle="Meeting.cs" %}
 
-/// <summary>   
-/// Represents the business object data properties.   
-/// </summary> 
+/// <summary>
+/// Represents the business object data properties.
+/// </summary>
 public class Meeting
 {
     public DateTime From { get; set; }
@@ -497,7 +497,7 @@ public class Meeting
 {% endhighlight %}
 {% endtabs %}
 
-N> 
+N>
 Implement the `INotifyPropertyChanged` interface in this class for dynamic changes in custom data.
 
 N> When publishing in AOT mode on iOS, ensure that `[Preserve(AllMembers = true)]` is added to the model class to maintain recurrence binding.
@@ -507,7 +507,7 @@ The [AppointmentMapping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sch
 {% tabs %}
 {% highlight XAML hl_lines="7 8 9 10 11 12 13 14 15 16 17 18 19 20" %}
 
-<ContentPage   
+<ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
@@ -522,7 +522,7 @@ The [AppointmentMapping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sch
                     IsAllDay="IsAllDay"
                     StartTimeZone="StartTimeZone"
                     EndTimeZone="EndTimeZone"
-                    Id="Id"      
+                    Id="Id"
                     RecurrenceRule="RecurrenceRule"
                     RecurrenceId="RecurrenceId"
                     TextColorMapping="TextColor"/>
@@ -732,7 +732,7 @@ var startTime = DateTime.Today.AddHours(9);
 var endTime = DateTime.Today.AddHours(10);
 var recurrenceRule = SchedulerRecurrenceManager.GenerateRRule(recurrenceProperties, startTime, endTime);
 
-{% endhighlight %}	
+{% endhighlight %}
 {% endtabs%}
 
 ## Recurrence pattern exceptions
@@ -771,7 +771,7 @@ using System.Collections.ObjectModel;
 // Creating an instance for the scheduler appointment collection.
 var appointment = new ObservableCollection<SchedulerAppointment>();
 
-//Adding Recurrence and exception appointment in the scheduler appointment collection. 
+//Adding Recurrence and exception appointment in the scheduler appointment collection.
 var schedulerAppointment = new SchedulerAppointment()
 {
     Id = 1,
@@ -821,7 +821,7 @@ using System.Collections.ObjectModel;
 // Creating an instance for the scheduler appointment collection.
 var appointment = new ObservableCollection<SchedulerAppointment>();
 
-//Adding Recurrence and exception appointment in the scheduler appointment collection. 
+//Adding Recurrence and exception appointment in the scheduler appointment collection.
 var schedulerAppointment = new SchedulerAppointment()
 {
     Id = 1,
@@ -841,8 +841,8 @@ schedulerAppointment.RecurrenceExceptionDates = new ObservableCollection<DateTim
 //Adding the scheduler appointment to the scheduler appointment collection.
 appointment.Add(schedulerAppointment);
 
-// Creating an exception occurrence appointment by changing the start time or end time. 
-// RecurrenceId is set to 1, so it will be the changed occurrence for the above-created pattern appointment. 
+// Creating an exception occurrence appointment by changing the start time or end time.
+// RecurrenceId is set to 1, so it will be the changed occurrence for the above-created pattern appointment.
 var exceptionAppointment = new SchedulerAppointment()
 {
     Id = 2,
@@ -886,9 +886,9 @@ To add the exception dates in the recurrence series of business object, add the 
 {% tabs %}
 {% highlight c# tabtitle="Meeting.cs" %}
 
-/// <summary>    
-/// Represents the custom data properties.    
-/// </summary>    
+/// <summary>
+/// Represents the custom data properties.
+/// </summary>
 public class Meeting
 {
     public ObservableCollection<DateTime> RecurrenceExceptions { get; set; }
@@ -916,10 +916,10 @@ The property `RecurrenceExceptionDates` should map with the business object clas
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage 
+<ContentPage
 . . .
              xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                         View="Week" >
         <scheduler:SfScheduler.AppointmentMapping>
             <scheduler:SchedulerAppointmentMapping
@@ -930,7 +930,7 @@ The property `RecurrenceExceptionDates` should map with the business object clas
                     IsAllDay="IsAllDay"
                     StartTimeZone="StartTimeZone"
                     EndTimeZone="EndTimeZone"
-                    Id="Id"        
+                    Id="Id"
                     RecurrenceExceptionDates="RecurrenceExceptions"
                     RecurrenceRule="RecurrenceRule"
                     RecurrenceId="RecurrenceId"
@@ -995,10 +995,10 @@ Add the created exception recurrence appointment to the SfScheduler `Appointment
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
 
-<ContentPage 
+<ContentPage
 . . .
              xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
-    <scheduler:SfScheduler x:Name="scheduler" 
+    <scheduler:SfScheduler x:Name="scheduler"
                         View="Week" >
         <scheduler:SfScheduler.AppointmentMapping>
             <scheduler:SchedulerAppointmentMapping
@@ -1010,7 +1010,7 @@ Add the created exception recurrence appointment to the SfScheduler `Appointment
                     IsAllDay="IsAllDay"
                     StartTimeZone="StartTimeZone"
                     EndTimeZone="EndTimeZone"
-                    Id="Id"        
+                    Id="Id"
                     RecurrenceExceptionDates="RecurrenceExceptions"
                     RecurrenceRule="RecurrenceRule"
                     RecurrenceId="RecurrenceId"/>
@@ -1027,7 +1027,7 @@ using System.Collections.ObjectModel;
 . . .
 
 var recursiveAppointmentCollection = new ObservableCollection<Meeting>();
-//Adding business object in the business object collection. 
+//Adding business object in the business object collection.
 Meeting dailyEvent = new Meeting
 {
     EventName = "Daily scrum meeting",
@@ -1147,7 +1147,7 @@ N> `MaxEventStack` is supported only when `AllowOverlap` is set to `True`. When 
 
 ## Suspend and resume the appointment UI rendering
 
-Schedule allows you to suspend and resume the appointment UI update while performing collection changes (Add/Remove/Reset) to improve UI rendering when working with large appointment collections. [SuspendAppointmentViewUpdate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SuspendAppointmentViewUpdate) method will suspend appointment UI rendering until you resume it when large number of data added dynamically in schedule [AppointmentsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentsSource) to avoid each time updating UI when collection changes. After data added dynamically in schedule, you can call [ResumeAppointmentViewUpdate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ResumeAppointmentViewUpdate) to update the appointment UI rendering. 
+Schedule allows you to suspend and resume the appointment UI update while performing collection changes (Add/Remove/Reset) to improve UI rendering when working with large appointment collections. [SuspendAppointmentViewUpdate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SuspendAppointmentViewUpdate) method will suspend appointment UI rendering until you resume it when large number of data added dynamically in schedule [AppointmentsSource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentsSource) to avoid each time updating UI when collection changes. After data added dynamically in schedule, you can call [ResumeAppointmentViewUpdate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ResumeAppointmentViewUpdate) to update the appointment UI rendering.
 
 {% tabs %}
 {% highlight c# %}
@@ -1159,8 +1159,8 @@ using System.Collections.ObjectModel;
 
 // Creating an instance for the scheduler appointment collection.
 var appointment = new ObservableCollection<SchedulerAppointment>();
- 
-//Adding scheduler appointment in the scheduler appointment collection. 
+
+//Adding scheduler appointment in the scheduler appointment collection.
 appointment.Add(new SchedulerAppointment()
 {
     StartTime = DateTime.Today.AddHours(9),
@@ -1168,18 +1168,18 @@ appointment.Add(new SchedulerAppointment()
     Subject = "Client Meeting",
     Location = "Hutchison road",
 });
- 
+
 //Adding the scheduler appointment collection to the AppointmentsSource of .NET MAUI Scheduler.
 this.scheduler.AppointmentsSource = appointment;
- 
+
 this.scheduler.ViewChanged += Scheduler_ViewChanged;
- 
- 
+
+
 private void Scheduler_ViewChanged(object? sender, SchedulerViewChangedEventArgs e)
 {
     // Suspends the Appointment Update.
     this.scheduler.SuspendAppointmentViewUpdate();
- 
+
     for (int i = 0; i < e.NewVisibleDates.Count; i++)
     {
         var visibleDate = e.NewVisibleDates[i].Date;
@@ -1192,12 +1192,12 @@ private void Scheduler_ViewChanged(object? sender, SchedulerViewChangedEventArgs
         };
         appointment.Add(scheduleAppointment);
     }
- 
+
     // Resumes the Appointment Update.
     this.scheduler.ResumeAppointmentViewUpdate();
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ## Appointment cell padding
@@ -1288,7 +1288,7 @@ var appointmentTextStyle = new SchedulerTextStyle()
 };
 this.scheduler.AppointmentTextStyle = appointmentTextStyle;
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![customize-appointment-text-style-appearence-in-maui-scheduler](images/appointments/customize-appointment-text-style-appearence-in-maui-scheduler.png)
@@ -1300,7 +1300,7 @@ You can customize the appointment appearance by using the [AppointmentTemplate](
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="16 19 22" %}
 
-<ContentPage 
+<ContentPage
 . . .
         xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <Grid>
@@ -1311,7 +1311,7 @@ You can customize the appointment appearance by using the [AppointmentTemplate](
                 </Grid>
             </DataTemplate>
         </Grid.Resources>
-        <scheduler:SfScheduler  x:Name="scheduler" 
+        <scheduler:SfScheduler  x:Name="scheduler"
                                 View="Day"
                                 AllowedViews="Day,Week,WorkWeek,Month,Agenda,TimelineDay,TimelineWeek,TimelineWorkWeek,TimelineMonth">
             <scheduler:SfScheduler.DaysView>
@@ -1345,7 +1345,7 @@ appointments.Add(new SchedulerAppointment()
 });
 this.scheduler.AppointmentsSource = appointments;
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![customize-appointment-template-appearance-in-maui-scheduler](images/appointments/customize-appointment-template-appearance-in-maui-scheduler.png)
@@ -1361,7 +1361,7 @@ You can customize the appointment appearance by using the [AppointmentTemplate](
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="21 24 27" %}
 
-<ContentPage 
+<ContentPage
 . . .
         xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
     <Grid>
@@ -1378,7 +1378,7 @@ You can customize the appointment appearance by using the [AppointmentTemplate](
             </DataTemplate>
             <local:AppointmentTemplateSelector x:Key="appointmentTemplateSelector" TodayDateTemplate="{StaticResource todayDateTemplate}" NormalDateTemplate="{StaticResource normalDateTemplate}"/>
         </Grid.Resources>
-        <scheduler:SfScheduler x:Name="scheduler" 
+        <scheduler:SfScheduler x:Name="scheduler"
                             View="Week" >
             <scheduler:SfScheduler.DaysView>
                 <scheduler:SchedulerDaysView AppointmentTemplate="{StaticResource appointmentTemplateSelector}" />
@@ -1413,7 +1413,7 @@ public class AppointmentTemplateSelector : DataTemplateSelector
     }
 }
 
-{% endhighlight %}  
+{% endhighlight %}
 {% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="20" %}
 
 using Syncfusion.Maui.Scheduler;
@@ -1437,7 +1437,7 @@ appointments.Add(new SchedulerAppointment()
 });
 this.scheduler.AppointmentsSource = appointments;
 
-{% endhighlight %} 
+{% endhighlight %}
 {% endtabs %}
 
 N>
@@ -1448,14 +1448,14 @@ N>
 
 The selection view of appointment can be customized by using the [SelectedAppointmentBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SelectedAppointmentBackground) property in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html).
 
-{% tabs %}  
+{% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="6" %}
 
-<ContentPage 
+<ContentPage
 . . .
         xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
 
-<scheduler:SfScheduler x:Name="scheduler" 
+<scheduler:SfScheduler x:Name="scheduler"
                        SelectedAppointmentBackground="Orange">
 </scheduler:SfScheduler>
 </ContentPage>
@@ -1469,7 +1469,7 @@ using Syncfusion.Maui.Scheduler;
 
 this.scheduler.SelectedAppointmentBackground = Brush.Orange;
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![appointment-selection-background-in-maui-scheduler](images/appointments/appointment-selection-background-in-maui-scheduler.png)
@@ -1510,7 +1510,7 @@ var appointmentBorderStyle = new SchedulerAppointmentBorderStyle ()
 };
 this.scheduler.AppointmentBorderStyle  = appointmentBorderStyle;
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![border-scheduler-appointment](images/appointments/appointment-border.png)
@@ -1556,7 +1556,7 @@ var appointmentBorderStyle = new SchedulerAppointmentBorderStyle ()
 };
 this.scheduler.AppointmentBorderStyle  = appointmentBorderStyle;
 
-{% endhighlight %}  
+{% endhighlight %}
 {% endtabs %}
 
 ![individual-border-scheduler-appointment](images/appointments/individual-appointment-border.png)
