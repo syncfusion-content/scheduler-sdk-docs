@@ -31,6 +31,9 @@ The following example applies a 4-pixel gap and reserves 10 pixels before and 20
 {% highlight html tabtitle="index.html" %}
 {% include code-snippet/scheduler-sdk/javascript/schedule/event-spacing-cs1/index.html %}
 {% endhighlight %}
+{% highlight js tabtitle="es5-datasource.js" %}
+{% include code-snippet/scheduler-sdk/javascript/schedule/event-spacing-cs1/es5-datasource.js %}
+{% endhighlight %}
 {% endtabs %}
 
 {% previewsample "https://helpstaging.syncfusion.com/code-snippet/scheduler-sdk/javascript/schedule/event-spacing-cs1" %}

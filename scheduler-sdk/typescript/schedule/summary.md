@@ -39,6 +39,9 @@ The following sample enables both summaries in the vertical Week and Timeline We
 {% highlight html tabtitle="index.html" %}
 {% include code-snippet/scheduler-sdk/typescript/schedule/summary-row-and-column-cs1/index.html %}
 {% endhighlight %}
+{% highlight ts tabtitle="datasource.ts" %}
+{% include code-snippet/scheduler-sdk/typescript/schedule/summary-row-and-column-cs1/datasource.ts %}
+{% endhighlight %}
 {% endtabs %}
 
 {% previewsample "https://helpstaging.syncfusion.com/code-snippet/scheduler-sdk/typescript/schedule/summary-row-and-column-cs1" %}

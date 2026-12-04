@@ -42,6 +42,12 @@ The following sample enables both summaries in the vertical Week and Timeline We
 {% highlight html tabtitle="index.html" %}
 {% include code-snippet/scheduler-sdk/react/schedule/summary-row-and-column-cs1/index.html %}
 {% endhighlight %}
+{% highlight js tabtitle="datasource.jsx" %}
+{% include code-snippet/scheduler-sdk/react/schedule/summary-row-and-column-cs1/app/datasource.jsx %}
+{% endhighlight %}
+{% highlight ts tabtitle="datasource.tsx" %}
+{% include code-snippet/scheduler-sdk/react/schedule/summary-row-and-column-cs1/app/datasource.tsx %}
+{% endhighlight %}
 {% endtabs %}
 
 {% previewsample "https://helpstaging.syncfusion.com/code-snippet/scheduler-sdk/react/schedule/summary-row-and-column-cs1" %}
