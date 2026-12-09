@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head>
+    <title>Scheduler Undo and Redo</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JavaScript Scheduler undo and redo">
+    <meta name="author" content="Syncfusion">
+    <link href="index.css" rel="stylesheet">
+    <link href="https://cdn.syncfusion.com/ej2/36.1.28/bootstrap5.3.css" rel="stylesheet" />
+    <script src="https://cdn.syncfusion.com/ej2/36.1.28/dist/ej2.min.js" type="text/javascript"></script>
+</head>
+<body>
+    <div id="container">
+        <button id="undo" class="e-btn">Undo</button>
+        <button id="redo" class="e-btn">Redo</button>
+        <button id="undo-all" class="e-btn">Undo all</button>
+        <button id="redo-all" class="e-btn">Redo all</button>
+        <button id="clear" class="e-btn">Clear history</button>
+        <p id="status"></p>
+        <div id="Schedule"></div>
+    </div>
+
+    <script>
+        var ele = document.getElementById('container');
+        if (ele) {
+            ele.style.visibility = "visible";
+        }
+    </script>
+    <script src="index.js" type="text/javascript"></script>
+</body></html>
