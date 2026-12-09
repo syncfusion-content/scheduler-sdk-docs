@@ -1,0 +1,17 @@
+@using Syncfusion.Blazor.Calendars
+
+<SfDatePicker TValue="DateTime?" Format="dd/MM/yyyy" EnableSearchNavigation="true" SearchNavigationDelay="300" @bind-Value="@Value">
+    <DatePickerEvents TValue="DateTime?" OnRenderDayCell="DisableWeekends"></DatePickerEvents>
+</SfDatePicker>
+
+@code {
+    private DateTime? Value { get; set; }
+
+    private void DisableWeekends(RenderDayCellEventArgs args)
+    {
+        if (args.Date.DayOfWeek == DayOfWeek.Saturday || args.Date.DayOfWeek == DayOfWeek.Sunday)
+        {
+            args.IsDisabled = true;
+        }
+    }
+}
