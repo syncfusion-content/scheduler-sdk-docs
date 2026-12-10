@@ -11,14 +11,14 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 # Customization in JavaScript Calendar control
 
-Each day cell of the Calendar can be customized by using the [`renderDayCell`](../api/calendar/renderDayCellEventArgs#renderdaycelleventargs)
+Each day cell of the Calendar can be customized by using the [`renderDayCell`](../api/calendar/renderdaycelleventargs)
 event.
 
 The following section demonstrates how to disable or highlight specific dates in a Calendar.
 
 ## Disable weekends
 
-You can disable weekends of every month in a Calendar by using the [`renderDayCell`](../api/calendar/renderDayCellEventArgs#renderdaycelleventargs) event. The `renderDayCell` event offers the following arguments on each day cell creation to help you disable the dates.
+You can disable weekends of every month in a Calendar by using the [`renderDayCell`](../api/calendar/renderdaycelleventargs) event. The `renderDayCell` event offers the following arguments on each day cell creation to help you disable the dates.
 
 | **View** | **Description** |
 | --- | --- |
@@ -57,7 +57,7 @@ The following example demonstrates how to disable weekends of every month.
 
 ## Day cell format
 
-You can also highlight specific dates by adding custom CSS or element to the day cell by using the [`renderDayCell`](../api/calendar/renderDayCellEventArgs#renderdaycelleventargs) event.
+You can also highlight specific dates by adding custom CSS or element to the day cell by using the [`renderDayCell`](../api/calendar/renderdaycelleventargs) event.
 
 You can customize the appearance of the Calendar by overriding the existing styles. The following list of CSS class names are used to customize the Calendar component.
 
@@ -107,7 +107,7 @@ custom icon and ToolTip.
 
 ## Highlight weekends
 
-You can highlight the weekends of every month in a Calendar by using theb[`renderDayCell`](../api/calendar/renderDayCellEventArgs#renderdaycelleventargs) event. The following example demonstrates how to highlights the weekends of every month.
+You can highlight the weekends of every month in a Calendar by using theb[`renderDayCell`](../api/calendar/renderdaycelleventargs) event. The following example demonstrates how to highlights the weekends of every month.
 
 {% if page.publishingplatform == "typescript" %}
 

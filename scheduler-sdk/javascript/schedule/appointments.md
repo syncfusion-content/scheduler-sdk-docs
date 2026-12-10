@@ -672,7 +672,7 @@ By default, resizing events is allowed on all Scheduler views except Agenda and 
 
 ### Disable scrolling on resize action
 
-By default, when resizing an appointment and its handler reaches the edge of the Scheduler, scrolling occurs along with event resizing. To prevent this scrolling action, set the [`scroll`](../api/schedule/resizeEventArgs#scroll) value to `false` within the [`resizeStart`](../api/schedule#resizestart) event.
+By default, when resizing an appointment and its handler reaches the edge of the Scheduler, scrolling occurs along with event resizing. To prevent this scrolling action, set the [`scroll`](../api/schedule/resizeeventargs#scroll) value to `false` within the [`resizeStart`](../api/schedule/index-default#resizestart) event.
 
 {% tabs %}
 {% highlight ts tabtitle="index.js" %}
@@ -708,7 +708,7 @@ The scrolling speed when resizing an appointment to the Scheduler edges can be c
 
 ### Setting resize time interval
 
-By default, when resizing an appointment, it extends or shrinks at 30-minute intervals. To change this default resize interval, set appropriate values to the [`interval`](../api/schedule/resizeEventArgs#interval) option within the [`resizeStart`](../api/schedule#resizestart) event.
+By default, when resizing an appointment, it extends or shrinks at 30-minute intervals. To change this default resize interval, set appropriate values to the [`interval`](../api/schedule/resizeEventArgs#interval) option within the [`resizeStart`](../api/schedule/index-default#resizestart) event.
 
 {% tabs %}
 {% highlight ts tabtitle="index.js" %}
