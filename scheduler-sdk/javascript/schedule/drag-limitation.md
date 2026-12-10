@@ -10,23 +10,25 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 # Limit Event Dragging by Resource or Time in JavaScript Scheduler
 
-When resources are grouped, a dragged appointment can change two things at once: its time and its resource. The [`eventDragRestriction`](../api/schedule#eventdragrestriction) property limits a drag to one of them. Use it to let users reassign appointments between resources without changing their time, or to reschedule appointments without changing who they belong to.
+The [`eventDragRestriction`](../api/schedule#eventdragrestriction) property controls whether appointments can be dragged across resources, time slots, or both in the Scheduler. It allows users to reassign appointments between resources without changing their scheduled time or reschedule appointments while keeping the assigned resource unchanged.
 
-For example, a clinic can let staff move a booking to another doctor at the same time, or a workshop planner can let staff shift a session to another hour but keep it in the same room.
+This is useful for scenarios such as transferring appointments between doctors at the same time or rescheduling room bookings without changing the assigned room.
 
-## Restriction values
+## Configure event drag restriction
 
-Set [`eventDragRestriction`](../api/schedule#eventdragrestriction) to one of the following values. The default is `None`.
+Set [`eventDragRestriction`](../api/schedule#eventdragrestriction) property to control appointment dragging behavior. The default is `None`.
 
-| Value | What a drag can change | What stays fixed |
-|-------|------------------------|------------------|
-| `None` | Time and resource. | Nothing. |
-| `Resource` | The resource only. | The start time, end time, and all-day state. |
-| `Time` | The time only. | The resource. |
+| Value | Description |
+|-------|------------------------|
+| `None` | Allows appointments to be dragged across both resources and time slots. |
+| `Resource` | Allows dragging between resources while preserving the original start time, end time, and all-day state. |
+| `Time` | Allows dragging across time slots while keeping the assigned resource unchanged. |
 
-The restriction applies while the user drags. The dragged copy follows the cursor only along the allowed direction, so users see the result before they drop. With `Resource`, the Scheduler also turns off the automatic date navigation that normally happens when you drag to the edge of the view, because the date cannot change.
+The restriction applies during dragging, allowing users to preview the permitted movement before dropping an appointment. With `Resource`, automatic date navigation during edge dragging is disabled to preserve the original appointment time.
 
-The following example allows dragging across rooms only. Use the drop-down to switch between the three values.
+Event drag restrictions work with grouped resources when allowDragAndDrop is enabled and the DragAndDrop module is injected. In adaptive group layouts, dragging follows the default behavior without applying the restriction.
+
+The following example restricts appointment dragging to resources. Use the drop-down to switch between None, Resource, and Time.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -39,21 +41,11 @@ The following example allows dragging across rooms only. Use the drop-down to sw
 
 {% previewsample "https://helpstaging.syncfusion.com/code-snippet/scheduler-sdk/javascript/schedule/drag-restriction-cs1" %}
 
-## When the restriction applies
+## Drag events
 
-The restriction takes effect only when all of the following are true. Otherwise, the Scheduler behaves as if the value were `None`.
+The [`dragStart`](../api/schedule#dragstart), [`drag`](../api/schedule#drag), and [`dragStop`](../api/schedule#dragstop) events continue to work with event drag restrictions. The Scheduler applies the restriction before triggering the drag and dragStop events, ensuring that the event arguments reflect the permitted changes.
 
-* [`allowDragAndDrop`](../api/schedule#allowdraganddrop) is `true` and the `DragAndDrop` module is injected.
-* Resources are grouped through the [`group`](../api/schedule/group) property of the Scheduler or of the active view.
-* The Scheduler is not in the adaptive group layout that appears on small screens, where resources are not shown side by side.
-
-The restriction is checked when a drag starts, so you can change [`eventDragRestriction`](../api/schedule#eventdragrestriction) at run time, and the next drag uses the new value.
-
-## Restriction and drag events
-
-The drag events work the same way with a restriction. The [`dragStart`](../api/schedule#dragstart), [`drag`](../api/schedule#drag), and [`dragStop`](../api/schedule#dragstop) events are still raised, and you can still cancel the drag with [`cancel`](../api/schedule/dragEventArgs#cancel).
-
-The Scheduler applies the restriction before it raises the `drag` and `dragStop` events, so the values you read are already limited. With `Resource`, the [`startTime`](../api/schedule/dragEventArgs#starttime) and [`endTime`](../api/schedule/dragEventArgs#endtime) in the [`DragEventArgs`](../api/schedule/dragEventArgs) of the `drag` event keep the original time while the user moves across resources.
+You can cancel dragging through the `cancel` property or update eventDragRestriction dynamically. Updated restrictions take effect from the next drag operation.
 
 ## See Also
 
