@@ -10,7 +10,7 @@ System.config({
         }
     },
     paths: {
-        "syncfusion:": "https://cdn.syncfusion.com/ej2/36.1.28/"
+        "syncfusion:": "https://cdn.syncfusion.com/ej2/35.2.17/"
     },
     map: {
         main: "index.ts",
