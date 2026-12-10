@@ -12,7 +12,7 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 When resources are grouped, a dragged appointment can change two things at once: its time and its resource. The [`eventDragRestriction`](../api/schedule#eventdragrestriction) property limits a drag to one of them. Use it to let users reassign appointments between resources without changing their time, or to reschedule appointments without changing who they belong to.
 
-For example, a clinic can let staff move a booking to another doctor at the same time, or a workshop planner can let staff shift a session to another hour but keep it in the same room. This version is available from 36.1.28.
+For example, a clinic can let staff move a booking to another doctor at the same time, or a workshop planner can let staff shift a session to another hour but keep it in the same room.
 
 ## Restriction values
 
@@ -47,15 +47,13 @@ The restriction takes effect only when all of the following are true. Otherwise,
 * Resources are grouped through the [`group`](../api/schedule/group) property of the Scheduler or of the active view.
 * The Scheduler is not in the adaptive group layout that appears on small screens, where resources are not shown side by side.
 
-The restriction is checked when a drag starts, so you can change [`eventDragRestriction`](../api/schedule#eventdragrestriction) at run time, and the next drag uses the new value. Resizing is not affected.
+The restriction is checked when a drag starts, so you can change [`eventDragRestriction`](../api/schedule#eventdragrestriction) at run time, and the next drag uses the new value.
 
 ## Restriction and drag events
 
 The drag events work the same way with a restriction. The [`dragStart`](../api/schedule#dragstart), [`drag`](../api/schedule#drag), and [`dragStop`](../api/schedule#dragstop) events are still raised, and you can still cancel the drag with [`cancel`](../api/schedule/dragEventArgs#cancel).
 
 The Scheduler applies the restriction before it raises the `drag` and `dragStop` events, so the values you read are already limited. With `Resource`, the [`startTime`](../api/schedule/dragEventArgs#starttime) and [`endTime`](../api/schedule/dragEventArgs#endtime) in the [`DragEventArgs`](../api/schedule/dragEventArgs) of the `drag` event keep the original time while the user moves across resources.
-
-The restriction is not a validation step. Rules such as [`allowOverlap`](../api/schedule#allowoverlap) still run after the drop.
 
 ## See Also
 
