@@ -20,14 +20,14 @@ The following example demonstrates the DateTimePicker with enable search navigat
 
 {% tabs %}
 {% highlight js tabtitle="index.jsx" %}
-{% include code-snippet/datetimepicker/search-navigation-cs1/app/index.jsx %}
+{% include code-snippet/scheduler-sdk/react/datetime-picker/search-navigation-cs1/app/index.jsx %}
 {% endhighlight %}
 {% highlight ts tabtitle="index.tsx" %}
-{% include code-snippet/datetimepicker/search-navigation-cs1/app/index.tsx %}
+{% include code-snippet/scheduler-sdk/react/datetime-picker/search-navigation-cs1/app/index.tsx %}
 {% endhighlight %}
 {% endtabs %}
 
-{% previewsample "page.domainurl/code-snippet/datetimepicker/search-navigation-cs1" %}
+{% previewsample "page.domainurl/code-snippet/scheduler-sdk/react/datetime-picker/search-navigation-cs1" %}
 
 ## Handle search navigation events
 

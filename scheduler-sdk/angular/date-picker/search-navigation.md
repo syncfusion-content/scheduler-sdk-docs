@@ -20,11 +20,11 @@ The following example demonstrates the DatePicker with enable search navigation.
 
 {% tabs %}
 {% highlight ts tabtitle="app.component.ts" %}
-{% include code-snippet/datepicker/search-navigation-cs1/src/app.component.ts %}
+{% include code-snippet/scheduler-sdk/angular/date-picker/search-navigation-cs1/src/app.component.ts %}
 {% endhighlight %}
 
 {% highlight ts tabtitle="main.ts" %}
-{% include code-snippet/datepicker/search-navigation-cs1/src/main.ts %}
+{% include code-snippet/scheduler-sdk/angular/date-picker/search-navigation-cs1/src/main.ts %}
 {% endhighlight %}
 {% endtabs %}
 

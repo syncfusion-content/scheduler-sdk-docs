@@ -22,7 +22,7 @@ The following example demonstrates the DatePicker with enable search navigation.
 
 {% tabs %}
 {% highlight cshtml tabtitle="CSHTML" %}
-{% include code-snippet/datepicker/search-navigation/tagHelper %}
+{% include code-snippet/scheduler-sdk/asp-net-mvc/date-picker/search-navigation/tagHelper %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -30,7 +30,7 @@ The following example demonstrates the DatePicker with enable search navigation.
 
 {% tabs %}
 {% highlight razor tabtitle="CSHTML" %}
-{% include code-snippet/datepicker/search-navigation/razor %}
+{% include code-snippet/scheduler-sdk/asp-net-mvc/date-picker/search-navigation/razor %}
 {% endhighlight %}
 {% endtabs %}
 
