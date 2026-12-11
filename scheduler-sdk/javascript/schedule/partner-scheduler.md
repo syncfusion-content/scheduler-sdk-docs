@@ -21,16 +21,16 @@ This version is available from 36.1.28.
 Inject the `ScrollTracker` module before you create the Schedulers. Without it, [`getScrollPosition`](../api/schedule#getscrollposition) returns `{ top: 0, left: 0 }`, [`setScrollPosition`](../api/schedule#setscrollposition) and [`scrollToTarget`](../api/schedule#scrolltotarget) do nothing, and [`scrollChange`](../api/schedule#scrollchange) is never raised. The full `ej2.min.js` bundle already includes the module.
 
 ```js
-ej.schedule.Schedule.Inject(ej.schedule.TimelineViews, ej.schedule.ScrollTracker);
+ej.schedule.Schedule.Inject(ej.schedule.TimelineViews, ej.schedule.Resize, ej.schedule.DragAndDrop, ej.schedule.ScrollTracker);
 ```
 
 ## Synchronize two Schedulers
 
 To synchronize two Schedulers, handle [`scrollChange`](../api/schedule#scrollchange) on each one and call [`setScrollPosition`](../api/schedule#setscrollposition) on the other.
 
-The [`scrollChange`](../api/schedule#scrollchange) event is raised for every scroll, including the ones you apply with [`setScrollPosition`](../api/schedule#setscrollposition). To stop the two Schedulers from triggering each other, skip events whose [`cause`](../api/schedule/scrollChangeEventArgs#cause) is `Programmatic`, as the following example does.
+The [`scrollChange`](../api/schedule#scrollchange) event is raised for every scroll, including the ones you apply with [`setScrollPosition`](../api/schedule#setscrollposition). To stop the two Schedulers from triggering each other, use a flag that is set while one Scheduler is applying a scroll to its partner, and ignore [`scrollChange`](../api/schedule#scrollchange) while the flag is set, as the following example does.
 
-The example also keeps the events of both Schedulers in step. When you add, drag, resize, edit, or delete an event in one Scheduler, the [`actionComplete`](../api/schedule#actioncomplete) event applies the same change to the partner with [`addEvent`](../api/schedule#addevent), [`saveEvent`](../api/schedule#saveevent), or [`deleteEvent`](../api/schedule#deleteevent). The change is skipped when the partner already has it, which stops the two Schedulers from updating each other endlessly.
+Both Schedulers in the example use the same events array and the same resources. When you add, drag, resize, edit, or delete an event in one Scheduler, the [`actionComplete`](../api/schedule#actioncomplete) event calls [`refreshEvents`](../api/schedule#refreshevents) on the partner so that it shows the updated data. Navigating to another date in the first Scheduler also moves the second one.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -120,7 +120,7 @@ Keep the following in mind:
 * The `date` target uses the time of day for views with a time axis. In the Year, Timeline Year, Agenda, and Month Agenda views, only the date is used.
 * When the date is outside the current range and `navigate` is not `false`, the Scheduler changes [`selectedDate`](../api/schedule#selecteddate) to that date and renders the new range.
 * The `eventId` target searches the events that are already loaded. When the event is not found, the Scheduler navigates to `eventStart` if you provide it. If you do not, nothing happens.
-* All scrolls caused by [`scrollToTarget`](../api/schedule#scrolltotarget) raise [`scrollChange`](../api/schedule#scrollchange) with the cause `Programmatic`. A partner that follows the earlier example ignores them, so call [`scrollToTarget`](../api/schedule#scrolltotarget) on both Schedulers.
+* All scrolls caused by [`scrollToTarget`](../api/schedule#scrolltotarget) raise [`scrollChange`](../api/schedule#scrollchange) with the cause `Programmatic`. A partner that follows the earlier example moves with the Scheduler, because the example does not check the cause.
 
 ## See Also
 

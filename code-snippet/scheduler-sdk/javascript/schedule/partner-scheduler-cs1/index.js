@@ -1,92 +1,101 @@
-ej.schedule.Schedule.Inject(ej.schedule.TimelineViews, ej.schedule.ScrollTracker);
+ej.schedule.Schedule.Inject(ej.schedule.TimelineViews, ej.schedule.Resize, ej.schedule.DragAndDrop, ej.schedule.ScrollTracker);
 
-var resources = [];
-for (var i = 1; i <= 6; i++) {
-    resources.push({ Id: i, Text: 'Resource ' + i });
+var baseDate = new Date();
+
+function getDate(hours, minutes) {
+    return new Date(baseDate.getFullYear(), baseDate.getMonth(), baseDate.getDate(), hours || 0, minutes || 0);
 }
 
-// Each Scheduler gets its own copy of the events.
-function createEvents() {
-    return [1, 2, 3, 4].map(function (id) {
-        return {
-            Id: id,
-            Subject: 'Meeting ' + id,
-            StartTime: new Date(2026, 5, 1, 8 + id * 2, 0),
-            EndTime: new Date(2026, 5, 1, 9 + id * 2, 30),
-            ResourceId: id
-        };
-    });
-}
+// Both Schedulers share the same resources and the same events array.
+var sharedResources = [
+    { Id: 1, Text: 'Arcady', Color: '#8e24aa' },
+    { Id: 2, Text: 'Dave', Color: '#3949ab' },
+    { Id: 3, Text: 'Henrik', Color: '#1e88e5' },
+    { Id: 4, Text: 'Linda', Color: '#00acc1' },
+    { Id: 5, Text: 'Benjamin', Color: '#43a047' },
+    { Id: 6, Text: 'Chloe', Color: '#fb8c00' }
+];
 
-function createSettings(getPartner) {
+var partnerEvents = [
+    { Id: 1, Subject: 'First Task', StartTime: getDate(10, 0), EndTime: getDate(12, 0), ResourceId: 1 },
+    { Id: 2, Subject: 'Second Task', StartTime: getDate(12, 0), EndTime: getDate(13, 0), ResourceId: 2 },
+    { Id: 3, Subject: 'Third Task', StartTime: getDate(14, 0), EndTime: getDate(16, 0), ResourceId: 3 },
+    { Id: 4, Subject: 'Fourth Task', StartTime: getDate(8, 0), EndTime: getDate(11, 0), ResourceId: 4 }
+];
+
+var isScheduler1Syncing = false;
+var isScheduler2Syncing = false;
+var isNavigationSyncing = false;
+var scheduler1;
+var scheduler2;
+
+function buildPartnerScheduleConfig(height, onScrollChange) {
     return {
-        height: '260px',
         width: '100%',
-        currentView: 'TimelineDay',
-        selectedDate: new Date(2026, 5, 1),
-        views: ['TimelineDay'],
-        group: { resources: ['Resources'] },
+        height: height,
+        selectedDate: baseDate,
+        currentView: 'TimelineWeek',
+        views: ['TimelineWeek'],
+        timeScale: { enable: true, interval: 60, slotCount: 1 },
+        startHour: '06:00',
+        endHour: '20:00',
+        rowAutoHeight: true,
+        group: { resources: ['Projects'] },
         resources: [{
-            field: 'ResourceId', title: 'Resource', name: 'Resources',
-            dataSource: resources, textField: 'Text', idField: 'Id'
+            field: 'ResourceId', title: 'Resource', name: 'Projects', allowMultiple: false,
+            dataSource: sharedResources, textField: 'Text', idField: 'Id', colorField: 'Color'
         }],
-        eventSettings: { dataSource: createEvents() },
-        scrollChange: function (args) {
-            // Ignore scrolls applied by the partner to avoid an echo loop.
-            if (args.region !== 'Content' || args.cause === 'Programmatic') {
-                return;
-            }
-            getPartner().setScrollPosition({ top: args.position.top, left: args.position.left });
-        },
+        eventSettings: { dataSource: partnerEvents },
+        scrollChange: onScrollChange,
         actionComplete: function (args) {
-            var partner = getPartner();
-            if (!partner || !args.data) {
-                return;
-            }
-            var changes = Array.isArray(args.data) ? args.data : [args.data];
-            changes.forEach(function (data) {
-                var existing = partner.eventsData.filter(function (e) { return e.Id === data.Id; })[0];
-                if (args.requestType === 'eventRemoved') {
-                    if (existing) {
-                        partner.deleteEvent(data.Id);
-                    }
-                } else if (args.requestType === 'eventCreated') {
-                    if (!existing) {
-                        partner.addEvent(copyEvent(data));
-                    }
-                } else if (args.requestType === 'eventChanged') {
-                    if (existing && !isSame(existing, data)) {
-                        partner.saveEvent(copyEvent(data));
-                    }
+            if (args.requestType === 'eventChanged' || args.requestType === 'eventCreated' || args.requestType === 'eventRemoved') {
+                // The events array is shared, so the partner only needs to re-read it.
+                if (this === scheduler1) {
+                    scheduler2.refreshEvents();
+                } else {
+                    scheduler1.refreshEvents();
                 }
-            });
+            }
+            if (args.requestType === 'viewNavigate' || args.requestType === 'dateNavigate') {
+                syncPartnerSchedulers();
+            }
         }
     };
 }
 
-function copyEvent(data) {
-    return {
-        Id: data.Id,
-        Subject: data.Subject,
-        StartTime: new Date(data.StartTime),
-        EndTime: new Date(data.EndTime),
-        ResourceId: data.ResourceId
-    };
+scheduler1 = new ej.schedule.Schedule(buildPartnerScheduleConfig('375px', function (args) {
+    if (isScheduler2Syncing) {
+        return;
+    }
+    isScheduler1Syncing = true;
+    scheduler2.setScrollPosition({ region: args.region, top: args.position.top, left: args.position.left });
+    window.requestAnimationFrame(function () {
+        isScheduler1Syncing = false;
+    });
+}));
+scheduler1.appendTo('#Scheduler1');
+
+scheduler2 = new ej.schedule.Schedule(buildPartnerScheduleConfig('300px', function (args) {
+    if (isScheduler1Syncing) {
+        return;
+    }
+    isScheduler2Syncing = true;
+    scheduler1.setScrollPosition({ region: args.region, top: args.position.top, left: args.position.left });
+    window.requestAnimationFrame(function () {
+        isScheduler2Syncing = false;
+    });
+}));
+scheduler2.appendTo('#Scheduler2');
+
+function syncPartnerSchedulers() {
+    if (isNavigationSyncing) {
+        return;
+    }
+    isNavigationSyncing = true;
+    scheduler2.currentView = scheduler1.currentView;
+    scheduler2.selectedDate = new Date(scheduler1.selectedDate);
+    scheduler2.dataBind();
+    window.requestAnimationFrame(function () {
+        isNavigationSyncing = false;
+    });
 }
-
-function isSame(a, b) {
-    return a.Subject === b.Subject && a.ResourceId === b.ResourceId &&
-        new Date(a.StartTime).getTime() === new Date(b.StartTime).getTime() &&
-        new Date(a.EndTime).getTime() === new Date(b.EndTime).getTime();
-}
-
-var scheduleA = new ej.schedule.Schedule(createSettings(function () { return scheduleB; }));
-scheduleA.appendTo('#scheduleA');
-var scheduleB = new ej.schedule.Schedule(createSettings(function () { return scheduleA; }));
-scheduleB.appendTo('#scheduleB');
-
-document.getElementById('scroll-btn').addEventListener('click', function () {
-    var target = new Date(2026, 5, 1, 15, 0);
-    scheduleA.scrollToTarget({ date: target });
-    scheduleB.scrollToTarget({ date: target });
-});
