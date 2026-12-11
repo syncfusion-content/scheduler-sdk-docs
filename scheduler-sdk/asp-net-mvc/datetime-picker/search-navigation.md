@@ -22,7 +22,7 @@ The following example demonstrates the DateTimePicker with enable search navigat
 
 {% tabs %}
 {% highlight cshtml tabtitle="CSHTML" %}
-{% include code-snippet/datetimepicker/search-navigation/tagHelper %}
+{% include code-snippet/scheduler-sdk/asp-net-mvc/datetime-picker/search-navigation/tagHelper %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -30,7 +30,7 @@ The following example demonstrates the DateTimePicker with enable search navigat
 
 {% tabs %}
 {% highlight razor tabtitle="CSHTML" %}
-{% include code-snippet/datetimepicker/search-navigation/razor %}
+{% include code-snippet/scheduler-sdk/asp-net-mvc/datetime-picker/search-navigation/razor %}
 {% endhighlight %}
 {% endtabs %}
 
