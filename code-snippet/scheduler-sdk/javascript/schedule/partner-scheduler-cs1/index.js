@@ -1,5 +1,3 @@
-ej.schedule.Schedule.Inject(ej.schedule.TimelineViews, ej.schedule.Resize, ej.schedule.DragAndDrop, ej.schedule.ScrollTracker);
-
 var baseDate = new Date();
 
 function getDate(hours, minutes) {

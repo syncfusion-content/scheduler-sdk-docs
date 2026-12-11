@@ -18,11 +18,7 @@ This version is available from 36.1.28.
 
 ## Enable the scroll APIs
 
-Inject the `ScrollTracker` module before you create the Schedulers. The example also injects `TimelineViews`, `Resize`, and `DragAndDrop` for the Timeline Week view and for resizing and dragging events. Without it, [`getScrollPosition`](../api/schedule#getscrollposition) returns `{ top: 0, left: 0 }`, [`setScrollPosition`](../api/schedule#setscrollposition) and [`scrollToTarget`](../api/schedule#scrolltotarget) do nothing, and [`scrollChange`](../api/schedule#scrollchange) is never raised. The full `ej2.min.js` bundle already includes the module.
-
-```js
-ej.schedule.Schedule.Inject(ej.schedule.TimelineViews, ej.schedule.Resize, ej.schedule.DragAndDrop, ej.schedule.ScrollTracker);
-```
+The scroll APIs and the [`scrollChange`](../api/schedule#scrollchange) event need the `ScrollTracker` module. The `ej2.min.js` bundle used in the example already includes it, so you do not inject anything. See [Module Injection](./module-injection) if you use individual packages.
 
 ## Synchronize two Schedulers
 
