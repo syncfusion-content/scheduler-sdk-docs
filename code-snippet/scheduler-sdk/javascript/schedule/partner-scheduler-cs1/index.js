@@ -32,9 +32,9 @@ function buildPartnerScheduleConfig(height, onScrollChange) {
         startHour: '06:00',
         endHour: '20:00',
         rowAutoHeight: true,
-        group: { resources: ['Projects'] },
+        group: { resources: ['Resources'] },
         resources: [{
-            field: 'ResourceId', title: 'Resource', name: 'Projects', allowMultiple: false,
+            field: 'ResourceId', title: 'Resource', name: 'Resources', allowMultiple: false,
             dataSource: sharedResources, textField: 'Text', idField: 'Id'
         }],
         eventSettings: { dataSource: partnerEvents },

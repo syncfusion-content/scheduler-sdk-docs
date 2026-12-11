@@ -18,31 +18,15 @@ This version is available from 36.1.28.
 
 ## Enable the scroll APIs
 
-The scroll APIs and the [`scrollChange`](../api/schedule#scrollchange) event need the `ScrollTracker` module. The `ej2.min.js` bundle used in the example already includes it, so you do not inject anything. See [Module Injection](./module-injection) if you use individual packages.
+The scroll APIs need the `ScrollTracker` module. Without it, [`getScrollPosition`](../api/schedule#getscrollposition) returns `{ top: 0, left: 0 }`, [`setScrollPosition`](../api/schedule#setscrollposition) and [`scrollToTarget`](../api/schedule#scrolltotarget) do nothing, and [`scrollChange`](../api/schedule#scrollchange) is never raised. The full `ej2.min.js` bundle used in the example already includes the module, so you do not need to inject it. If you use individual packages, see [Module Injection](./module-injection).
 
 ## Synchronize two Schedulers
 
-The following example shows two Timeline Week Schedulers that stay in step in three ways:
+To synchronize two Schedulers, handle [`scrollChange`](../api/schedule#scrollchange) on each one and call [`setScrollPosition`](../api/schedule#setscrollposition) on the other.
 
-* **Scrolling:** Scrolling one Scheduler scrolls the other.
-* **Events:** Adding, dragging, resizing, editing, or deleting an event in one Scheduler updates the other.
-* **Navigation:** Changing the date or view in the first Scheduler changes the second one.
+The [`scrollChange`](../api/schedule#scrollchange) event is raised for every scroll, including the ones you apply with [`setScrollPosition`](../api/schedule#setscrollposition). To stop the two Schedulers from triggering each other, the following example sets a flag while one Scheduler applies a scroll to its partner, and the partner ignores [`scrollChange`](../api/schedule#scrollchange) while the flag is set.
 
-Both Schedulers use the same resources and the same events array. The example has two resources (`Resource 1` and `Resource 2`) and two events (`Event 1` and `Event 2`).
-
-### Synchronize scrolling
-
-Handle [`scrollChange`](../api/schedule#scrollchange) on each Scheduler and call [`setScrollPosition`](../api/schedule#setscrollposition) on the other with the `region`, `top`, and `left` values from the event arguments.
-
-The [`scrollChange`](../api/schedule#scrollchange) event is also raised for the scroll you apply with [`setScrollPosition`](../api/schedule#setscrollposition). Without a guard, the two Schedulers would trigger each other. The example sets a flag while one Scheduler applies a scroll to its partner, and the partner ignores [`scrollChange`](../api/schedule#scrollchange) while that flag is set. The flag is cleared on the next animation frame.
-
-### Synchronize event updates
-
-Because both Schedulers use the same events array, an add, edit, or delete in one Scheduler changes the data that the other uses. The other Scheduler does not redraw by itself. In [`actionComplete`](../api/schedule#actioncomplete), when `requestType` is `eventCreated`, `eventChanged`, or `eventRemoved`, call [`refreshEvents`](../api/schedule#refreshevents) on the partner so that it shows the updated data.
-
-### Synchronize date and view navigation
-
-In [`actionComplete`](../api/schedule#actioncomplete), when `requestType` is `dateNavigate` or `viewNavigate`, copy [`currentView`](../api/schedule#currentview) and [`selectedDate`](../api/schedule#selecteddate) from the first Scheduler to the second, and call `dataBind` on the second. A flag prevents the change from being applied twice.
+The example also keeps the events and navigation of the two Schedulers in step. Both Schedulers use the same events array, so in [`actionComplete`](../api/schedule#actioncomplete) it calls [`refreshEvents`](../api/schedule#refreshevents) on the partner after an event is added, changed, or removed. When the date or view changes in the first Scheduler, it applies the same [`selectedDate`](../api/schedule#selecteddate) and [`currentView`](../api/schedule#currentview) to the second.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -123,7 +107,7 @@ Pass one target at a time. If you pass more than one, the Scheduler uses `eventI
 
 ```js
 scheduleObj.scrollToTarget({ date: new Date(2026, 5, 1, 15, 0) });
-scheduleObj.scrollToTarget({ resourceId: 2, groupName: 'Projects' });
+scheduleObj.scrollToTarget({ resourceId: 8, groupName: 'Resources' });
 scheduleObj.scrollToTarget({ eventId: 25, eventStart: new Date(2026, 8, 14) });
 ```
 
@@ -132,7 +116,7 @@ Keep the following in mind:
 * The `date` target uses the time of day for views with a time axis. In the Year, Timeline Year, Agenda, and Month Agenda views, only the date is used.
 * When the date is outside the current range and `navigate` is not `false`, the Scheduler changes [`selectedDate`](../api/schedule#selecteddate) to that date and renders the new range.
 * The `eventId` target searches the events that are already loaded. When the event is not found, the Scheduler navigates to `eventStart` if you provide it. If you do not, nothing happens.
-* All scrolls caused by [`scrollToTarget`](../api/schedule#scrolltotarget) raise [`scrollChange`](../api/schedule#scrollchange) with the cause `Programmatic`. A partner that follows the earlier example moves with the Scheduler, because the example does not check the cause.
+* All scrolls caused by [`scrollToTarget`](../api/schedule#scrolltotarget) raise [`scrollChange`](../api/schedule#scrollchange) with the cause `Programmatic`. A partner that follows the earlier example does not check the cause, so it moves with the Scheduler.
 
 ## See Also
 
