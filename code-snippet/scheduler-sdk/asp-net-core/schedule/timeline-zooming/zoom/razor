@@ -1,0 +1,18 @@
+@using Syncfusion.EJ2.Schedule
+
+<div class="control-section">
+    <div class="schedule-control-section">
+        @Html.EJS().Schedule("schedule").Width("100%").Height("550px").SelectedDate(new DateTime(DateTime.Now.Year, 1, 7)).ZoomLevel("month-40").ZoomLevels(zoom =>
+   {
+       zoom.Key("month-40").Option(View.TimelineMonth).CellWidth(40).Add();
+       zoom.Key("month-80").Option(View.TimelineMonth).CellWidth(80).Add();
+       zoom.Key("month-120").Option(View.TimelineMonth).CellWidth(120).Add();
+       zoom.Key("week-40").Option(View.TimelineWeek).CellWidth(40).Add();
+       zoom.Key("week-80").Option(View.TimelineWeek).CellWidth(80).Add();
+       zoom.Key("week-120").Option(View.TimelineWeek).CellWidth(120).Add();
+       zoom.Key("day-40").Option(View.TimelineDay).CellWidth(40).Add();
+       zoom.Key("day-80").Option(View.TimelineDay).CellWidth(80).Add();
+       zoom.Key("day-120").Option(View.TimelineDay).CellWidth(120).Add();
+   }).EventSettings(e => e.DataSource(ViewBag.datasource)).Render()
+    </div>
+</div>
