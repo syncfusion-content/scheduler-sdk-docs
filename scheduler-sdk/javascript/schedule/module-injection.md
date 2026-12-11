@@ -32,6 +32,8 @@ Available modules include:
 - `Print` — enables print functionality
 - `Summary` — enables the summary row, summary column, and group summary
 - `FixedRows` — enables fixed resource rows in timeline views
+- `ScrollTracker` — enables the `scrollChange` event and the scroll position APIs used for [partner Schedulers](./partner-scheduler)
+- `UndoRedo` — enables [undo and redo](./undo-redo) of appointment changes
 
 ## Module injection
 
