@@ -1,0 +1,27 @@
+@using Syncfusion.EJ2.Schedule
+
+@(Html.EJS().Schedule("schedule")
+    .Width("100%")
+    .Height("550px")
+    .SelectedDate(DateTime.Today)
+    .CurrentView(View.Week)
+    .Views(view => {
+        view.Option(View.Week).Add();
+        view.Option(View.TimelineWeek).Add();
+    })
+    .EventSettings(e => e.DataSource(ViewBag.datasource))
+    .SummaryRow(sr => sr.Enable(true))
+    .SummaryColumn(sc => sc.Enable(true).CellUnit(SummaryCellUnit.Slot))
+    .RenderSummaryCell("onRenderSummaryCell")
+    .Render()
+)
+
+<script type="text/javascript">
+    function onRenderSummaryCell(args) {
+        if (args.renderType === 'SummaryRowLabel' || args.renderType === 'SummaryColumnLabel') {
+            return;
+        }
+        var count = args.eventData ? args.eventData.length : 0;
+        args.text = args.mode === 'Initial' ? 'Loading' : count + ' events';
+    }
+</script>
