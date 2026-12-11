@@ -8,19 +8,13 @@ function getDate(hours, minutes) {
 
 // Both Schedulers share the same resources and the same events array.
 var sharedResources = [
-    { Id: 1, Text: 'Arcady', Color: '#8e24aa' },
-    { Id: 2, Text: 'Dave', Color: '#3949ab' },
-    { Id: 3, Text: 'Henrik', Color: '#1e88e5' },
-    { Id: 4, Text: 'Linda', Color: '#00acc1' },
-    { Id: 5, Text: 'Benjamin', Color: '#43a047' },
-    { Id: 6, Text: 'Chloe', Color: '#fb8c00' }
+    { Id: 1, Text: 'Resource 1' },
+    { Id: 2, Text: 'Resource 2' }
 ];
 
 var partnerEvents = [
-    { Id: 1, Subject: 'First Task', StartTime: getDate(10, 0), EndTime: getDate(12, 0), ResourceId: 1 },
-    { Id: 2, Subject: 'Second Task', StartTime: getDate(12, 0), EndTime: getDate(13, 0), ResourceId: 2 },
-    { Id: 3, Subject: 'Third Task', StartTime: getDate(14, 0), EndTime: getDate(16, 0), ResourceId: 3 },
-    { Id: 4, Subject: 'Fourth Task', StartTime: getDate(8, 0), EndTime: getDate(11, 0), ResourceId: 4 }
+    { Id: 1, Subject: 'Event 1', StartTime: getDate(10, 0), EndTime: getDate(12, 0), ResourceId: 1 },
+    { Id: 2, Subject: 'Event 2', StartTime: getDate(13, 0), EndTime: getDate(15, 0), ResourceId: 2 }
 ];
 
 var isScheduler1Syncing = false;
@@ -43,7 +37,7 @@ function buildPartnerScheduleConfig(height, onScrollChange) {
         group: { resources: ['Projects'] },
         resources: [{
             field: 'ResourceId', title: 'Resource', name: 'Projects', allowMultiple: false,
-            dataSource: sharedResources, textField: 'Text', idField: 'Id', colorField: 'Color'
+            dataSource: sharedResources, textField: 'Text', idField: 'Id'
         }],
         eventSettings: { dataSource: partnerEvents },
         scrollChange: onScrollChange,
