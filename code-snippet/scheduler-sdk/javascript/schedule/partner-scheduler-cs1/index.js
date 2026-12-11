@@ -55,7 +55,7 @@ function buildPartnerScheduleConfig(height, onScrollChange) {
     };
 }
 
-scheduler1 = new ej.schedule.Schedule(buildPartnerScheduleConfig('375px', function (args) {
+scheduler1 = new ej.schedule.Schedule(buildPartnerScheduleConfig('250px', function (args) {
     if (isScheduler2Syncing) {
         return;
     }
@@ -67,7 +67,7 @@ scheduler1 = new ej.schedule.Schedule(buildPartnerScheduleConfig('375px', functi
 }));
 scheduler1.appendTo('#Scheduler1');
 
-scheduler2 = new ej.schedule.Schedule(buildPartnerScheduleConfig('300px', function (args) {
+scheduler2 = new ej.schedule.Schedule(buildPartnerScheduleConfig('250px', function (args) {
     if (isScheduler1Syncing) {
         return;
     }
