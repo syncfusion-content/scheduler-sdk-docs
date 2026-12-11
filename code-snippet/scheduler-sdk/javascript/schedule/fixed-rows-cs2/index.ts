@@ -55,7 +55,11 @@ let scheduleObj: Schedule = new Schedule({
     allowResizing: true,
     group: {
         resources: ['Members'],
-        fixedRows: { enable: true, showSeparator: true }
+        fixedRows: {
+            enable: true,
+            showSeparator: true,
+            separatorTemplate: '<div class="pinned-strip">Pinned resources: ${count}</div>'
+        }
     },
     views: ['TimelineDay', 'TimelineWeek'],
     resourceHeaderTemplate: resourceHeaderTemplate,
