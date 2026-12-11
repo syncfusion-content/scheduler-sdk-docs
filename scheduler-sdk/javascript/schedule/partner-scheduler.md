@@ -30,6 +30,8 @@ To synchronize two Schedulers, handle [`scrollChange`](../api/schedule#scrollcha
 
 The [`scrollChange`](../api/schedule#scrollchange) event is raised for every scroll, including the ones you apply with [`setScrollPosition`](../api/schedule#setscrollposition). To stop the two Schedulers from triggering each other, skip events whose [`cause`](../api/schedule/scrollChangeEventArgs#cause) is `Programmatic`, as the following example does.
 
+The example also keeps the events of both Schedulers in step. When you add, drag, resize, edit, or delete an event in one Scheduler, the [`actionComplete`](../api/schedule#actioncomplete) event applies the same change to the partner with [`addEvent`](../api/schedule#addevent), [`saveEvent`](../api/schedule#saveevent), or [`deleteEvent`](../api/schedule#deleteevent). The change is skipped when the partner already has it, which stops the two Schedulers from updating each other endlessly.
+
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
 {% include code-snippet/scheduler-sdk/javascript/schedule/partner-scheduler-cs1/index.js %}
