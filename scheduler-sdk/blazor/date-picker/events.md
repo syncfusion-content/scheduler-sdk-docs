@@ -153,6 +153,58 @@ renderDayCell |[OnRenderDayCell](events#onrenderdaycell)
 }
 ```
 
+## SearchNavigating
+
+`SearchNavigating` event triggers before the Calendar navigates to a date typed in the input when [EnableSearchNavigation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Calendars.DatePickerModel.html#Syncfusion_Blazor_Calendars_DatePickerModel_EnableSearchNavigation) is enabled. The event is raised only when the typed text is a complete, valid date. Set `Cancel` to `true` to prevent the navigation. The popup still opens.
+
+The `SearchNavigatingEventArgs` has the following properties:
+
+* `InputText` : Gets the text typed in the input.
+* `ParsedDate` : Gets the date parsed from `InputText`, before it is limited to the Min and Max range.
+* `PreviousViewDate` : Gets the date the Calendar is showing before the navigation.
+* `TargetViewDate` : Gets the date the Calendar will show, after it is limited to the Min and Max range.
+* `Cancel` : Gets or sets a value indicating whether the navigation is cancelled. The default value is `false`.
+
+```cshtml
+@using Syncfusion.Blazor.Calendars
+
+<SfDatePicker TValue="DateTime?" EnableSearchNavigation="true">
+    <DatePickerEvents TValue="DateTime?" SearchNavigating="OnSearchNavigating"></DatePickerEvents>
+</SfDatePicker>
+@code{
+
+    private void OnSearchNavigating(SearchNavigatingEventArgs args)
+    {
+        args.Cancel = args.ParsedDate.DayOfWeek == DayOfWeek.Sunday;
+    }
+}
+```
+
+## SearchNavigated
+
+`SearchNavigated` event triggers after the Calendar has navigated to a date typed in the input when [EnableSearchNavigation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Calendars.DatePickerModel.html#Syncfusion_Blazor_Calendars_DatePickerModel_EnableSearchNavigation) is enabled.
+
+The `SearchNavigatedEventArgs` has the following properties:
+
+* `InputText` : Gets the text typed in the input.
+* `NavigatedDate` : Gets the date the Calendar navigated to.
+* `View` : Gets the Calendar view that is now displayed.
+
+```cshtml
+@using Syncfusion.Blazor.Calendars
+
+<SfDatePicker TValue="DateTime?" EnableSearchNavigation="true">
+    <DatePickerEvents TValue="DateTime?" SearchNavigated="OnSearchNavigated"></DatePickerEvents>
+</SfDatePicker>
+@code{
+
+    private void OnSearchNavigated(SearchNavigatedEventArgs args)
+    {
+        Console.WriteLine(args.NavigatedDate);
+    }
+}
+```
+
 ## OnOpen
 
 `OnOpen` event triggers when the popup is opened.
