@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Undo and Redo in TypeScript Scheduler | Syncfusion
-description: Learn how to enable undo and redo for appointment add, edit, delete, drag, resize, and paste actions in the Syncfusion TypeScript Scheduler, with keyboard shortcuts, history limit, and events.
+description: Learn how to enable undo and redo for appointment add, edit, delete, drag, resize, and paste actions in the TypeScript Scheduler.
 platform: scheduler-sdk
 control: Scheduler
 documentation: ug

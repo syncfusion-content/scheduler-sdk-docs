@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Drag Restrictions in TypeScript Scheduler | Syncfusion
-description: Learn how to use the eventDragRestriction property in the Syncfusion TypeScript Scheduler to let users drag appointments only across resources or only in time when resources are grouped.
+description: Learn how to use the eventDragRestriction property to restrict dragging appointments to resources or time in the TypeScript Scheduler.
 platform: scheduler-sdk
 control: Scheduler
 documentation: ug

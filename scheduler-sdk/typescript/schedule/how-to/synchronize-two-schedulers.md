@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Synchronize Two Schedulers in TypeScript Scheduler | Syncfusion
-description: Learn how to synchronize the scroll position of two Syncfusion TypeScript Schedulers, read and set the scroll position, and scroll to a date, resource, or event.
+description: Learn how to synchronize the scroll position and navigation of two TypeScript Schedulers by reading and setting the scroll position.
 platform: scheduler-sdk
 control: Scheduler
 documentation: ug
