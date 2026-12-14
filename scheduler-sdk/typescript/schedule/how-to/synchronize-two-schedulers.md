@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Synchronize Two Schedulers in TypeScript Scheduler | Syncfusion
-description: A partner Scheduler is a second Scheduler that stays synchronized with the first Scheduler. It supports horizontal and vertical scrolling, date and view navigation, and appointment operations such as creating, editing, and deleting events. Each Scheduler can display different resources, allowing users to compare multiple teams side by side on the same timeline.
+description: Learn how to synchronize the scroll position of two Syncfusion TypeScript Schedulers, read and set the scroll position, and scroll to a date, resource, or event.
 platform: scheduler-sdk
 control: Scheduler
 documentation: ug
@@ -10,7 +10,7 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 # Synchronize Two Schedulers in TypeScript Scheduler
 
-A partner Scheduler is a second Scheduler that mirrors the scroll position of the first one. Use it to compare two calendars side by side, such as the same resources in two date ranges, or two views of one data set.
+A partner Scheduler is a second Scheduler that stays synchronized with the first Scheduler. It supports horizontal and vertical scrolling, date and view navigation, and appointment operations such as creating, editing, and deleting events. Each Scheduler can display different resources, allowing users to compare multiple teams side by side on the same timeline.
 
 The Scheduler does not link two instances on its own. Instead, it gives you three scroll APIs and one scroll event. You read the scroll position of one Scheduler in the [`scrollChange`](https://ej2.syncfusion.com/documentation/api/schedule#scrollchange) event and apply it to the partner with [`setScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#setscrollposition). Use [`getScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#getscrollposition) to read the current offset, and [`scrollToTarget`](https://ej2.syncfusion.com/documentation/api/schedule#scrolltotarget) to move to a date, resource, or event by meaning instead of by pixels. The same APIs also let you scroll a single Scheduler to a position, date, resource, or event from code.
 
