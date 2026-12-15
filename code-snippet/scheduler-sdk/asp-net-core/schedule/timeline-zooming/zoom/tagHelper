@@ -1,0 +1,20 @@
+@using Syncfusion.EJ2.Schedule
+
+<div class="control-section">
+    <div class="schedule-control-section">
+        <ejs-schedule id="schedule" width="100%" height="550px" selectedDate="new DateTime(DateTime.Now.Year, 1, 7)" zoomLevel="month-40">
+            <e-schedule-zoomlevels>
+                <e-schedule-zoomlevel key="month-40" option="TimelineMonth" cellWidth="40"></e-schedule-zoomlevel>
+                <e-schedule-zoomlevel key="month-80" option="TimelineMonth" cellWidth="80"></e-schedule-zoomlevel>
+                <e-schedule-zoomlevel key="month-120" option="TimelineMonth" cellWidth="120"></e-schedule-zoomlevel>
+                <e-schedule-zoomlevel key="week-40" option="TimelineWeek" cellWidth="40"></e-schedule-zoomlevel>
+                <e-schedule-zoomlevel key="week-80" option="TimelineWeek" cellWidth="80"></e-schedule-zoomlevel>
+                <e-schedule-zoomlevel key="week-120" option="TimelineWeek" cellWidth="120"></e-schedule-zoomlevel>
+                <e-schedule-zoomlevel key="day-40" option="TimelineDay" cellWidth="40"></e-schedule-zoomlevel>
+                <e-schedule-zoomlevel key="day-80" option="TimelineDay" cellWidth="80"></e-schedule-zoomlevel>
+                <e-schedule-zoomlevel key="day-120" option="TimelineDay" cellWidth="120"></e-schedule-zoomlevel>
+            </e-schedule-zoomlevels>
+            <e-schedule-eventsettings dataSource="ViewBag.datasource"></e-schedule-eventsettings>
+        </ejs-schedule>
+    </div>
+</div>
