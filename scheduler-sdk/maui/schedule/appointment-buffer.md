@@ -80,7 +80,7 @@ N>
 When the appointments are created from a custom business object, map its fields using the `BufferBefore` and `BufferAfter` properties of the [SchedulerAppointmentMapping](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentMapping.html). The mapped fields must be of type `int`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="4 5" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="8 9" %}
 
 <scheduler:SfScheduler View="Week"
                        EnableBuffer="True">
@@ -95,7 +95,7 @@ When the appointments are created from a custom business object, map its fields 
 </scheduler:SfScheduler>
 
 {% endhighlight %}
-{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="7 8" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="6 7" %}
 
 scheduler.AppointmentMapping = new SchedulerAppointmentMapping()
 {
@@ -107,7 +107,7 @@ scheduler.AppointmentMapping = new SchedulerAppointmentMapping()
 };
 
 {% endhighlight %}
-{% highlight c# tabtitle="Meeting.cs" %}
+{% highlight c# tabtitle="Meeting.cs" hl_lines="6 7" %}
 
 public class Meeting
 {
