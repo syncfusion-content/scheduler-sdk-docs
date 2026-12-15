@@ -86,14 +86,14 @@ function App() {
                 currentView='TimelineWeek'
                 selectedDate={new Date(currentYear, 0, 22)}
                 timeScale={{ enable: true, interval: 60, slotCount: 4 }}
-                eventSettings={{
+                eventSettings={ {
                     dataSource: eventData,
                     enableBuffer: true,
                     fields: {
                         bufferBefore: { name: 'bufferBefore' },
                         bufferAfter: { name: 'bufferAfter' },
                     },
-                }}
+                } }
             >
                 <Inject services={[Day, Week, WorkWeek, TimelineViews, DragAndDrop, Resize]} />
             </ScheduleComponent>
