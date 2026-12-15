@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Synchronize Two Schedulers in TypeScript Scheduler | Syncfusion
-description: Learn how to synchronize the scroll position and navigation of two TypeScript Schedulers by reading and setting the scroll position.
+description: Learn how to synchronize scrolling, navigation, and appointments between two TypeScript Schedulers using scroll APIs and events.
 platform: scheduler-sdk
 control: Scheduler
 documentation: ug
@@ -10,13 +10,15 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 # Synchronize Two Schedulers in TypeScript Scheduler
 
-A partner Scheduler is a second Scheduler that stays synchronized with the first Scheduler. It supports horizontal and vertical scrolling, date and view navigation, and appointment operations such as creating, editing, and deleting events. Each Scheduler can display different resources, allowing users to compare multiple teams side by side on the same timeline.
+The TypeScript Scheduler supports synchronizing two Scheduler instances to provide a coordinated scheduling experience. Users can scroll horizontally and vertically, navigate between dates and views, and manage appointments across both Schedulers. Each instance can display different resources, making it easier to compare schedules for multiple teams or resources side by side.
 
-The Scheduler does not link two instances on its own. Instead, it gives you three scroll APIs and one scroll event. You read the scroll position of one Scheduler in the [`scrollChange`](https://ej2.syncfusion.com/documentation/api/schedule#scrollchange) event and apply it to the partner with [`setScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#setscrollposition). Use [`getScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#getscrollposition) to read the current offset, and [`scrollToTarget`](https://ej2.syncfusion.com/documentation/api/schedule#scrolltotarget) to move to a date, resource, or event by meaning instead of by pixels. The same APIs also let you scroll a single Scheduler to a position, date, resource, or event from code.
+Synchronization can be implemented using the Scheduler's scroll APIs and events. The [`scrollChange`](https://ej2.syncfusion.com/documentation/api/schedule#scrollchange) event tracks scrolling, while [`getScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#getscrollposition) and [`setScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#setscrollposition) allow applications to read and update scroll positions. The [`scrollToTarget`](https://ej2.syncfusion.com/documentation/api/schedule#scrolltotarget) method enables navigation to specific dates, resources, or appointments.
 
-## Enable the scroll APIs
+These APIs also support programmatic scrolling within a single Scheduler instance.
 
-Inject the `ScrollTracker` module before you create the Schedulers. Without it, [`getScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#getscrollposition) returns `{ top: 0, left: 0 }`, [`setScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#setscrollposition) and [`scrollToTarget`](https://ej2.syncfusion.com/documentation/api/schedule#scrolltotarget) do nothing, and [`scrollChange`](https://ej2.syncfusion.com/documentation/api/schedule#scrollchange) is never raised.
+## Enable scroll tracking
+
+Inject the `ScrollTracker` module before initializing the Scheduler to enable scroll tracking and programmatic scrolling.
 
 ```typescript
 import { Schedule, TimelineViews, ScrollTracker } from '@syncfusion/ej2-schedule';
@@ -24,13 +26,27 @@ import { Schedule, TimelineViews, ScrollTracker } from '@syncfusion/ej2-schedule
 Schedule.Inject(TimelineViews, ScrollTracker);
 ```
 
+Without the `ScrollTracker` module:
+
+- `getScrollPosition` returns `{ top: 0, left: 0 }`.
+- `setScrollPosition` and `scrollToTarget` do not perform scrolling.
+- The `scrollChange` event is not triggered.
+
 ## Synchronize two Schedulers
 
-To synchronize two Schedulers, handle [`scrollChange`](https://ej2.syncfusion.com/documentation/api/schedule#scrollchange) on each one and call [`setScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#setscrollposition) on the other.
+Two Scheduler instances can be synchronized by handling the [`scrollChange`](https://ej2.syncfusion.com/documentation/api/schedule#scrollchange) event in each Scheduler and updating the other instance using [`setScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#setscrollposition).
 
-The `scrollChange` event is raised for every scroll, including the ones you apply with `setScrollPosition`. To stop the two Schedulers from triggering each other, the following example sets a flag while one Scheduler applies a scroll to its partner, and the partner ignores `scrollChange` while the flag is set.
+The `scrollChange` event is triggered whenever the Scheduler's scroll position changes. During scrolling, it is triggered at most once per rendered frame. When scrolling stops, the event is triggered again with `isSettled` set to `true`, allowing applications to perform operations such as saving scroll positions or loading additional data.
 
-The example also keeps the events and navigation of the two Schedulers in step. Both Schedulers use the same events array, so in [`actionComplete`](https://ej2.syncfusion.com/documentation/api/schedule#actioncomplete) it calls [`refreshEvents`](https://ej2.syncfusion.com/documentation/api/schedule#refreshevents) on the partner after an event is added, changed, or removed. When the date or view changes in the first Scheduler, it applies the same [`selectedDate`](https://ej2.syncfusion.com/documentation/api/schedule#selecteddate) and [`currentView`](https://ej2.syncfusion.com/documentation/api/schedule#currentview) to the second.
+Since programmatic scrolling also triggers the `scrollChange` event, a synchronization flag is used to prevent repeated updates between the two instances.
+
+The following example demonstrates how to synchronize:
+
+- **Scrolling:** Keep horizontal and vertical scroll positions aligned between both Schedulers.
+- **Date and view navigation:** Update the `selectedDate` and `currentView` properties to maintain consistent navigation.
+- **Appointment changes:** Use a shared event data source and the [`actionComplete`](https://ej2.syncfusion.com/documentation/api/schedule#actioncomplete) event to refresh the partner Scheduler after appointments are created, updated, or deleted.
+
+The [`refreshEvents`](https://ej2.syncfusion.com/documentation/api/schedule#refreshevents) method updates the partner Scheduler to reflect changes in the shared event data.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
@@ -43,64 +59,94 @@ The example also keeps the events and navigation of the two Schedulers in step. 
 
 {% previewsample "https://helpstaging.syncfusion.com/code-snippet/scheduler-sdk/typescript/schedule/synchronize-schedulers-cs1" %}
 
-## Track scroll changes
+The `ScrollChangeEventArgs` object provides the following properties to track scroll changes:
 
-The [`scrollChange`](https://ej2.syncfusion.com/documentation/api/schedule#scrollchange) event is raised when the scroll position of the Scheduler changes. While the user scrolls, it is raised at most once for each rendered frame. When scrolling stops, it is raised once more with `isSettled` set to **true**. Use the settled event for expensive work, such as saving the position or loading data.
+| Property | Description |
+|----------|-------------|
+| `position` | Current horizontal and vertical scroll offsets (`top` and `left`) in CSS pixels. |
+| `previousPosition` | Previously reported scroll position for the same region. Defaults to `{ top: 0, left: 0 }` for the first event. |
+| `region` | Identifies the scrollable region: `Content`, `Fixed`, or `AgendaList`. |
+| `isSettled` | Indicates whether scrolling has stopped (`true`) or is in progress (`false`). |
+| `cause` | Identifies the scroll source: `User`, `Programmatic`, `Navigation`, or `Layout`. |
 
-The event argument `ScrollChangeEventArgs` provides the following information:
+The supported scroll regions are:
 
-* `position` – The current scroll position as `{ top, left }`, in CSS pixels.
-* `previousPosition` – The last position reported for the same region. It is `{ top: 0, left: 0 }` for the first event.
-* `region` – The scrollable region that changed: `Content`, `Fixed`, or `AgendaList`.
-* `isSettled` – **true** when scrolling has stopped, **false** while it is in progress.
-* `cause` – What moved the scroll: `User`, `Programmatic`, `Navigation`, or `Layout`.
+| Region | Description |
+|--------|-------------|
+| `Content` | Main scrollable content area of the Scheduler. |
+| `Fixed` | Fixed sections, such as the all-day row and timeline date header. |
+| `AgendaList` | Scrollable appointment list in Agenda views. |
 
-The scroll regions are:
+## Get and set scroll positions
 
-| Region | Scrollable area |
-|--------|-----------------|
-| `Content` | The main scrolling content of the Scheduler. |
-| `Fixed` | The fixed region, such as the all-day row and the timeline date header. |
-| `AgendaList` | The scrolling list of appointments in the Agenda views. |
+The [`getScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#getscrollposition) method retrieves the current scroll position, while [`setScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#setscrollposition) updates the horizontal or vertical scroll offset programmatically.
 
-## Read and set the scroll position
-
-Use [`getScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#getscrollposition) to read the current offset and [`setScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#setscrollposition) to move the Scheduler:
+The `setScrollPosition` method supports the following options:
 
 | Option | Description |
 |--------|-------------|
-| `top` | Vertical offset in pixels. If omitted, the vertical position stays the same. |
-| `left` | Horizontal offset in pixels. If omitted, the horizontal position stays the same. |
-| `region` | The region to scroll. The default is `Content`. |
+| `top` | Vertical scroll offset in pixels. If omitted, the current vertical position is retained. |
+| `left` | Horizontal scroll offset in pixels. If omitted, the current horizontal position is retained. |
+| `region` | Specifies the scrollable region. Defaults to `Content`. |
+
+The following example demonstrates how to retrieve and update scroll positions:
 
 ```typescript
-const position: ScrollPosition = scheduleObj.getScrollPosition();   // { top: 0, left: 0 }
-scheduleObj.setScrollPosition({ top: 120, left: 400 });             // scrolls the Content region
+// Get the current scroll position.
+const position: ScrollPosition = scheduleObj.getScrollPosition();
+
+// Set horizontal and vertical scroll positions.
+scheduleObj.setScrollPosition({ top: 120, left: 400 });
+
+// Scroll the fixed region.
 scheduleObj.setScrollPosition({ top: 0, region: 'Fixed' });
 ```
 
-Values outside the scrollable range are limited to the nearest valid offset. If you call [`setScrollPosition`](https://ej2.syncfusion.com/documentation/api/schedule#setscrollposition) before the Scheduler has rendered, the position is applied after the first render. Only the last call made before the render is kept.
+Scroll values exceeding the available range are automatically restricted to valid offsets.
 
-## Scroll to a date, resource, or event
+If `setScrollPosition` is called before the Scheduler finishes rendering, the scroll position is applied after the initial render. When multiple calls are made before rendering, only the last call is retained.
 
-Use [`scrollToTarget`](https://ej2.syncfusion.com/documentation/api/schedule#scrolltotarget) to scroll to something by meaning instead of by pixels. It accepts a `ScrollToTargetOptions` object:
+## Scroll to a specific target
 
-| Option | Description |
-|--------|-------------|
-| `date` | Scrolls to the column or row that contains this date and time. |
-| `resourceId` | Scrolls to the resource with this ID. |
-| `groupName` | The name of the resource group that `resourceId` belongs to. Optional. |
-| `eventId` | Scrolls to the event with this ID. |
-| `eventStart` | The start date of an event that is not loaded yet. Used with `eventId`. |
-| `navigate` | When **true** (default), the Scheduler first moves to the date if it is outside the current date range. Set it to **false** to scroll only within the current range. |
+The [`scrollToTarget`](https://ej2.syncfusion.com/documentation/api/schedule#scrolltotarget) method allows programmatic scrolling to a specific date, resource, or appointment without manually calculating scroll offsets.
 
-Pass one target at a time. If you pass more than one, the Scheduler uses `eventId` first, then `resourceId`, then `date`.
+The method accepts a `ScrollToTargetOptions` object with the following properties:
+
+| Property | Description |
+|----------|-------------|
+| `date` | Scrolls to the row or column containing the specified date and time. |
+| `resourceId` | Scrolls to the resource matching the specified ID. |
+| `groupName` | Specifies the resource group associated with `resourceId`. Optional. |
+| `eventId` | Scrolls to the appointment matching the specified ID. |
+| `eventStart` | Specifies the start date of an appointment that has not yet been loaded. Used with `eventId`. |
+| `navigate` | Determines whether the Scheduler navigates to dates outside the current range. Defaults to `true`. Set to `false` to restrict scrolling to the current range. |
+
+The following example demonstrates scrolling to different targets:
 
 ```typescript
-scheduleObj.scrollToTarget({ date: new Date(2026, 5, 1, 15, 0) });
-scheduleObj.scrollToTarget({ resourceId: 8, groupName: 'Resources' });
-scheduleObj.scrollToTarget({ eventId: 25, eventStart: new Date(2026, 8, 14) });
+// Scroll to a specific date and time.
+scheduleObj.scrollToTarget({
+    date: new Date(2026, 5, 1, 15, 0)
+});
+
+// Scroll to a specific resource.
+scheduleObj.scrollToTarget({
+    resourceId: 8,
+    groupName: 'Resources'
+});
+
+// Scroll to a specific appointment.
+scheduleObj.scrollToTarget({
+    eventId: 25,
+    eventStart: new Date(2026, 8, 14)
+});
 ```
+
+Specify one target per call. If multiple targets are provided, the Scheduler uses the following priority:
+
+1. `eventId`
+2. `resourceId`
+3. `date`
 
 ## See Also
 
