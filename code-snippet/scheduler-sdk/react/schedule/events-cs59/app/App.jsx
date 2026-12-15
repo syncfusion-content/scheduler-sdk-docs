@@ -93,7 +93,7 @@ function App() {
                         bufferBefore: { name: 'bufferBefore' },
                         bufferAfter: { name: 'bufferAfter' },
                     },
-                }}
+                } }
             >
                 <Inject services={[Day, Week, WorkWeek, TimelineViews, DragAndDrop, Resize]} />
             </ScheduleComponent>

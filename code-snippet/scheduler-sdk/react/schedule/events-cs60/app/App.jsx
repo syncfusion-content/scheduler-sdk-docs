@@ -89,7 +89,7 @@ function App() {
                     bufferAfter: { name: 'bufferAfter' },
                 },
                 bufferTemplate: bufferTemplate,
-            }}
+            } }
             eventRendered={(args) => {
                 if (args.data.eventType === 'executive') {
                     args.element.style.backgroundColor = '#ff6b6b';
