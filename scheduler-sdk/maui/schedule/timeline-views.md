@@ -978,6 +978,147 @@ public partial class MainPage : ContentPage
 N>
 The current time indicator color is applied only when the`ShowCurrentTimeIndicator` property is enabled.
 
+### Current time indicator options
+
+The [CurrentTimeIndicatorSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_CurrentTimeIndicatorSettings) property of [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) allows you to customize the behavior of the current time indicator in the timeline day, timeline week, and timeline workweek views.
+
+N> These settings take effect only when the current time indicator is visible. Use the [ShowCurrentTimeIndicator](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html#Syncfusion_Maui_Scheduler_SchedulerTimelineView_ShowCurrentTimeIndicator) and [CurrentTimeIndicatorBrush](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html#Syncfusion_Maui_Scheduler_SchedulerTimelineView_CurrentTimeIndicatorBrush) properties of [TimelineView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html) to control its visibility and color.
+
+#### Show time
+
+The current time can be displayed as a label in the time ruler by setting the [ShowTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerCurrentTimeIndicator.html#Syncfusion_Maui_Scheduler_SchedulerCurrentTimeIndicator_ShowTime) property of [CurrentTimeIndicatorSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_CurrentTimeIndicatorSettings) to `true`.
+
+{% tabs %}
+{% highlight XAML hl_lines="8" %}
+
+<ContentPage   
+    . . .
+    xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <scheduler:SfScheduler x:Name="scheduler" 
+                           View="TimelineWeek">
+        <scheduler:SfScheduler.CurrentTimeIndicatorSettings>
+            <scheduler:SchedulerCurrentTimeIndicator ShowTime="True" />
+        </scheduler:SfScheduler.CurrentTimeIndicatorSettings>
+    </scheduler:SfScheduler>
+</ContentPage>
+
+{% endhighlight %}
+{% highlight C# hl_lines="11 12 13 14" %}
+
+using Syncfusion.Maui.Scheduler;
+
+. . .
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfScheduler scheduler = new SfScheduler();
+        scheduler.View = SchedulerView.TimelineWeek;
+        scheduler.CurrentTimeIndicatorSettings = new SchedulerCurrentTimeIndicator
+        {
+            ShowTime = true
+        };
+        this.Content = scheduler;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+![Show current time label in .NET MAUI Scheduler.](images/day-week-views/current-time-show-time.png)
+
+#### Show previous dates
+
+The current time indicator can be extended as a dashed line over the earlier visible dates by setting the [ShowPreviousDates](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerCurrentTimeIndicator.html#Syncfusion_Maui_Scheduler_SchedulerCurrentTimeIndicator_ShowPreviousDates) property of [CurrentTimeIndicatorSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_CurrentTimeIndicatorSettings) to `true`. By default, the indicator is displayed only on the current date.
+
+{% tabs %}
+{% highlight XAML hl_lines="8" %}
+
+<ContentPage   
+    . . .
+    xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <scheduler:SfScheduler x:Name="scheduler" 
+                           View="TimelineWeek">
+        <scheduler:SfScheduler.CurrentTimeIndicatorSettings>
+            <scheduler:SchedulerCurrentTimeIndicator ShowPreviousDates="True" />
+        </scheduler:SfScheduler.CurrentTimeIndicatorSettings>
+    </scheduler:SfScheduler>
+</ContentPage>
+
+{% endhighlight %}
+{% highlight C# hl_lines="11 12 13 14" %}
+
+using Syncfusion.Maui.Scheduler;
+
+. . .
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfScheduler scheduler = new SfScheduler();
+        scheduler.View = SchedulerView.TimelineWeek;
+        scheduler.CurrentTimeIndicatorSettings = new SchedulerCurrentTimeIndicator
+        {
+            ShowPreviousDates = true
+        };
+        this.Content = scheduler;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+![Show previous date in .NET MAUI Scheduler.](images/day-week-views/current-time-previous-date.png)
+
+#### Draw the indicator on top of appointments
+
+The current time indicator can be drawn below the appointments by setting the [OnTop](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerCurrentTimeIndicator.html#Syncfusion_Maui_Scheduler_SchedulerCurrentTimeIndicator_OnTop) property of [CurrentTimeIndicatorSettings](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_CurrentTimeIndicatorSettings) to `false`. By default, the indicator is drawn above the appointments.
+
+{% tabs %}
+{% highlight XAML hl_lines="8" %}
+
+<ContentPage   
+    . . .
+    xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <scheduler:SfScheduler x:Name="scheduler" 
+                           View="TimelineWeek">
+        <scheduler:SfScheduler.CurrentTimeIndicatorSettings>
+            <scheduler:SchedulerCurrentTimeIndicator OnTop="True" />
+        </scheduler:SfScheduler.CurrentTimeIndicatorSettings>
+    </scheduler:SfScheduler>
+</ContentPage>
+
+{% endhighlight %}
+{% highlight C# hl_lines="11 12 13 14" %}
+
+using Syncfusion.Maui.Scheduler;
+
+. . .
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfScheduler scheduler = new SfScheduler();
+        scheduler.View = SchedulerView.TimelineWeek;
+        scheduler.CurrentTimeIndicatorSettings = new SchedulerCurrentTimeIndicator
+        {
+            OnTop = true
+        };
+        this.Content = scheduler;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+![draw the indicator on top of appointment-in-maui-scheduler](images/day-week-views/show-indicator-top.png)
+
 ## Change time ruler height
 
 The [TimeRulerHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html#Syncfusion_Maui_Scheduler_SchedulerTimelineView_TimeRulerHeight) property of [TimelineView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html) can be used to customize the size of the time ruler view where the labels with the time are placed.
@@ -1069,6 +1210,87 @@ N>
 N>
 * [View scheduler appointment sample in GitHub](https://github.com/SyncfusionExamples/maui-scheduler-examples/tree/main/GettingStarted)
 * [View business object sample in GitHub](https://github.com/SyncfusionExamples/maui-scheduler-examples/tree/main/BusinessObject)
+
+## Render appointments based on start and end times in timeline month view
+
+Appointments in the timeline month view can be positioned and sized based on their start and end times by setting the [RenderAppointmentsBasedOnTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html#Syncfusion_Maui_Scheduler_SchedulerTimelineView_RenderAppointmentsBasedOnTime) property of [TimelineView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html) to `true`. By default, the value is `false`, and appointments are displayed across the full width of the corresponding day cells.
+
+{% tabs %}
+{% highlight XAML hl_lines="8 9" %}
+
+<ContentPage
+    . . .
+    xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <scheduler:SfScheduler x:Name="scheduler"
+                           View="TimelineMonth">
+        <scheduler:SfScheduler.TimelineView>
+            <scheduler:SchedulerTimelineView
+                            RenderAppointmentsBasedOnTime="True" />
+        </scheduler:SfScheduler.TimelineView>
+    </scheduler:SfScheduler>
+</ContentPage>
+
+{% endhighlight %}
+{% highlight C# hl_lines="10" %}
+
+using Syncfusion.Maui.Scheduler;
+
+. . .
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        scheduler.View = SchedulerView.TimelineMonth;
+        scheduler.TimelineView.RenderAppointmentsBasedOnTime = true;
+        this.Content = scheduler;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+![render-appointment-based-on-actual-start-and-end-time-for-timelinemonth-in- .NET MAUI SfScheduler ](images/timeline-views//timeline-view-time-based-rendering.png)
+
+## Customize Appointment Height
+
+Use the `AppointmentHeight` property of [SchedulerTimelineView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html?tabs=tabid-7%2Ctabid-3%2Ctabid-5) to define the height of appointments displayed in Timeline views. The default value is -1, which automatically determines the appointment height based on the available space. The configured height is applied across all Timeline views.
+
+{% tabs %}
+{% highlight XAML hl_lines="7" %}
+
+<ContentPage
+    . . .
+    xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+    <scheduler:SfScheduler x:Name="Scheduler" 
+                           View="TimelineMonth">
+        <scheduler:SfScheduler.TimelineView>
+            <scheduler:SchedulerTimelineView AppointmentHeight="75" />
+        </scheduler:SfScheduler.TimelineView>
+    </scheduler:SfScheduler>
+</ContentPage>
+
+{% endhighlight %}
+{% highlight C# hl_lines="10" %}
+
+using Syncfusion.Maui.Scheduler;
+
+. . .
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        scheduler.View = SchedulerView.TimelineMonth;
+        scheduler.TimelineView.AppointmentHeight = 75; 
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+![Customize-Appointment-Height-in-Timeline-Views-in-.NET-MAUI-SfScheduler](images/timeline-views/customize-appointment-height-in-timeline-views.png)
 
 ## View header
 
@@ -1362,6 +1584,83 @@ public partial class MainPage : ContentPage
 N>
 * The BindingContext of the `ViewHeaderTemplate` is the`DateTime.` The `SelectableDayPredicate,` `MinimumDateTime,` and `MaximumDateTime` properties of date and time values can be used directly in the data template selector.
 * When using data template selector, performance issues occur as the conversion template views take time within the framework.
+
+### Sticky view header for custom view header template
+
+The custom view header remains visible while scrolling horizontally in the timeline day, timeline week, and timeline workweek views. This behavior is applied automatically when the [ViewHeaderTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimeSlotView.html#Syncfusion_Maui_Scheduler_SchedulerTimeSlotView_ViewHeaderTemplate) property of [TimelineView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html) is configured.
+
+{% tabs %}
+{% highlight XAML hl_lines="9 10 11 12 13 14 15 16 17 18 19" %}
+
+<ContentPage   
+    . . .
+    xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <scheduler:SfScheduler x:Name="scheduler" 
+                           View="TimelineWeek">
+        <scheduler:SfScheduler.TimelineView>
+            <scheduler:SchedulerTimelineView>
+                <scheduler:SchedulerTimelineView.ViewHeaderTemplate>
+                    <DataTemplate>
+                        <Grid Background="MediumPurple" Padding="8,0">
+                            <Label HorizontalOptions="Start"
+                                   VerticalOptions="Center"
+                                   TextColor="White"
+                                   Text="{Binding StringFormat='{0:dddd, MMMM dd}'}" />
+                        </Grid>
+                    </DataTemplate>
+                </scheduler:SchedulerTimelineView.ViewHeaderTemplate>
+            </scheduler:SchedulerTimelineView>
+        </scheduler:SfScheduler.TimelineView>
+    </scheduler:SfScheduler>
+</ContentPage>
+
+{% endhighlight %}
+{% highlight C# hl_lines="13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35" %}
+
+using Syncfusion.Maui.Scheduler;
+
+. . .
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfScheduler scheduler = new SfScheduler();
+        scheduler.View = SchedulerView.TimelineWeek;
+        scheduler.TimelineView = new SchedulerTimelineView
+        {
+            ViewHeaderTemplate = new DataTemplate(() =>
+            {
+                var label = new Label
+                {
+                    HorizontalOptions = LayoutOptions.Start,
+                    VerticalOptions = LayoutOptions.Center,
+                    TextColor = Colors.White
+                };
+
+                label.SetBinding(
+                    Label.TextProperty,
+                    new Binding(
+                        ".",
+                        stringFormat: "{0:dddd, MMMM dd}"));
+
+                return new Grid
+                {
+                    Background = Colors.MediumPurple,
+                    Padding = new Thickness(8, 0),
+                    Children = { label }
+                };
+            })
+        };
+        this.Content = scheduler;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
+![sticky-view-header-custom-template-in-maui-scheduler](images/timeline-views/sticky-view-header-custom-template.gif)
 
 ## Time text formatting
 

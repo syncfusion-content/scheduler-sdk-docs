@@ -162,6 +162,62 @@ The `Navigated` event is triggered when navigating between calendar views (such 
 }
 ```
 
+## SearchNavigating
+
+The `SearchNavigating` event is triggered before the calendar navigates to a date typed in the input when `EnableSearchNavigation` is enabled. The event is raised only when the typed text is a complete, valid date. Set `Cancel` to `true` to prevent the navigation. The popup still opens.
+
+The `SearchNavigatingEventArgs` has the following properties:
+
+* `InputText` : Gets the text typed in the input.
+* `ParsedDate` : Gets the date parsed from `InputText`, before it is limited to the Min and Max range.
+* `PreviousViewDate` : Gets the date the calendar is showing before the navigation.
+* `TargetViewDate` : Gets the date the calendar will show, after it is limited to the Min and Max range.
+* `Cancel` : Gets or sets a value indicating whether the navigation is cancelled. The default value is `false`.
+
+```cshtml
+@using Syncfusion.Blazor.Calendars
+
+<SfDateTimePicker TValue="DateTime?" EnableSearchNavigation="true">
+    <DateTimePickerEvents TValue="DateTime?" SearchNavigating="OnSearchNavigating"></DateTimePickerEvents>
+</SfDateTimePicker>
+
+
+@code{
+
+    private void OnSearchNavigating(SearchNavigatingEventArgs args)
+    {
+        args.Cancel = args.ParsedDate.DayOfWeek == DayOfWeek.Sunday;
+    }
+}
+```
+
+## SearchNavigated
+
+The `SearchNavigated` event is triggered after the calendar has navigated to a date typed in the input when `EnableSearchNavigation` is enabled.
+
+The `SearchNavigatedEventArgs` has the following properties:
+
+* `InputText` : Gets the text typed in the input.
+* `NavigatedDate` : Gets the date the calendar navigated to.
+* `View` : Gets the calendar view that is now displayed.
+
+```cshtml
+@using Syncfusion.Blazor.Calendars
+
+<SfDateTimePicker TValue="DateTime?" EnableSearchNavigation="true">
+    <DateTimePickerEvents TValue="DateTime?" SearchNavigated="OnSearchNavigated"></DateTimePickerEvents>
+</SfDateTimePicker>
+
+
+@code{
+
+    private void OnSearchNavigated(SearchNavigatedEventArgs args)
+    {
+        Console.WriteLine(args.NavigatedDate);
+    }
+}
+```
+
 ## OnOpen
 
 The `OnOpen` event is triggered when the popup is opened.
