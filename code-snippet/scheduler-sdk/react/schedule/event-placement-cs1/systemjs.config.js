@@ -14,7 +14,7 @@ System.config({
       }
     },
     paths: {
-        "syncfusion:": "//cdn.syncfusion.com/ej2/35.2.15/"},
+        "syncfusion:": "//cdn.syncfusion.com/ej2/36.1.28/"},
     map: {
         app: 'app',
         ts: "https://unpkg.com/plugin-typescript@4.0.10/lib/plugin.js",
