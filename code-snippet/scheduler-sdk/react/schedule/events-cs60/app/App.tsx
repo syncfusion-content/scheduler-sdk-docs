@@ -81,7 +81,7 @@ function App() {
             currentView='TimelineWeek'
             selectedDate={new Date(currentYear, 0, 22)}
             timeScale={{ enable: true, interval: 60, slotCount: 4 }}
-            eventSettings={{
+            eventSettings={ {
                 dataSource: eventData,
                 enableBuffer: true,
                 fields: {
