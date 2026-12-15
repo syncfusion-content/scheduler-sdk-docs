@@ -463,7 +463,7 @@ To require users to enter a value before saving an appointment, set the `IsRequi
     </scheduler:SfScheduler>
 </ContentPage>
 {% endhighlight %}
-{% highlight c# tabtitle="C#" hl_lines="13" %}
+{% highlight c# tabtitle="C#" hl_lines="13 18 23" %}
 using Syncfusion.Maui.Scheduler;
 . . .
 public partial class MainPage : ContentPage
@@ -695,7 +695,7 @@ The binding context of the template is an `AppointmentEditorDetails` object, whi
 </table>
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="4" %}
+{% highlight xaml tabtitle="MainPage.xaml" %}
 
 <scheduler:SfScheduler x:Name="Scheduler"
                        View="Week"

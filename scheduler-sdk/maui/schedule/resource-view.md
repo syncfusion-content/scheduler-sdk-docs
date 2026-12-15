@@ -1797,7 +1797,7 @@ The title area can be fully customized using the `HeaderTitleTemplate` property.
 N> When `HeaderTitleTemplate` is set, the default title text is not drawn, and `HeaderTitleStyle` and `HeaderTitleBackground` are not applied. Set the background inside the template.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="8 9 10 11 12 13 14 15 16 17" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="8 9 10 11 12 13 14 15 16 17 18 19 20 21 22" %}
 <ContentPage
     . . .
     xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">

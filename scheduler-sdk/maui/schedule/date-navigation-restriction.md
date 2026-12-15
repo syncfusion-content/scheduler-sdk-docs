@@ -354,7 +354,7 @@ The `AllowedViewOrder` property is of type `IList<SchedulerViews>`, which allows
 
 </ContentPage>
 {% endhighlight %}
-{% highlight C# hl_lines="9 10 11 12 13 14" %}
+{% highlight C# hl_lines="9 10 11 12 13 14 15 16" %}
 using Syncfusion.Maui.Scheduler;
 . . .
 public partial class MainPage : ContentPage
