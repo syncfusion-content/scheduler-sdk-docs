@@ -27,6 +27,8 @@ The crucial step in creating a Scheduler with the required views is to import an
 * `ExcelExport` - Inject this module for exporting the Scheduler events data as excel file format.
 * `ICalendarExport` - Inject this module for exporting the Scheduler events data to an ICS file.
 * `ICalendarImport` - Inject this module for importing the Scheduler events data from an ICS file.
+* `ScrollTracker` - Inject this module for scroll tracking and the scroll position APIs used for [synchronized Schedulers](./how-to/synchronize-two-schedulers).
+* `UndoRedo` - Inject this module to enable [undo and redo](./undo-redo) of appointment changes.
 
 ## Module injection
 
