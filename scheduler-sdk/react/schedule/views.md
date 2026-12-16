@@ -113,6 +113,8 @@ Each view can be configured with its own set of properties. To apply view-specif
 | [`showWeekNumber`](https://ej2.syncfusion.com/react/documentation/api/schedule/views#showweeknumber) | Boolean | Shows the week number when set to `true`. | Day, Week, Work Week, and Month |
 | [`allowVirtualScrolling`](https://ej2.syncfusion.com/react/documentation/api/schedule/views#allowvirtualscrolling) | Boolean | Enables or disables virtual scrolling. | Agenda and Timeline views |
 | [`headerRows`](https://ej2.syncfusion.com/react/documentation/api/schedule/views#headerrows) | HeaderRowsModel | Defines custom header rows for timeline views. | Timeline views only |
+| [`cellWidth`](https://ej2.syncfusion.com/react/documentation/api/schedule/views#cellwidth) | Number | Sets the pixel width of each Timeline column. When it is not set, the Scheduler calculates the column width from the available space. | Timeline views, including Timeline Zoom presets |
+| [`eventPlacement`](https://ej2.syncfusion.com/react/documentation/api/schedule/views#eventplacement) | String | Sets how events are placed in the day cells of this view. It overrides [`placement`](https://ej2.syncfusion.com/react/documentation/api/schedule/eventSettings#placement). | Timeline views and the Month view |
 
 ### Day view
 
