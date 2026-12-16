@@ -1209,7 +1209,7 @@ The scheduler leaves a small gap between an appointment and the edge of the cell
 The `CellRightPadding` property of [DaysView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_DaysView) sets the space between an appointment and the right edge of its cell in the `Day`, `Week`, and `WorkWeek` views. The default value is `-1`, which uses the built-in padding of the view (`10` for the `Day` view and `3` for the `Week` and `WorkWeek` views). Any other value replaces the built-in padding.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="4" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
 
 <scheduler:SfScheduler x:Name="Scheduler" View="WorkWeek">
     <scheduler:SfScheduler.DaysView>
@@ -1233,7 +1233,7 @@ this.Scheduler.DaysView.CellRightPadding = 75;
 The `CellBottomPadding` property of [TimelineView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_TimelineView) sets the space at the bottom of the appointments in the `TimelineDay`, `TimelineWeek`, `TimelineWorkWeek`, and `TimelineMonth` views. The default value is `5`.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainPage.xaml" hl_lines="4" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
 
 <scheduler:SfScheduler x:Name="Scheduler" View="TimelineWeek">
     <scheduler:SfScheduler.TimelineView>

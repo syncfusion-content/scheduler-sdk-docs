@@ -447,7 +447,7 @@ documentation: ug
 <tr valign="top">
     <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.SfSmartScheduler.html#Syncfusion_Maui_SmartScheduler_SfSmartScheduler_AssistAppointmentResponseCompleted" aria-label="View AssistAppointmentResponseCompleted event in API reference">AssistAppointmentResponseCompleted</a></td>
     <td><a href="https://learn.microsoft.com/dotnet/api/system.eventhandler-1" aria-label="View EventHandler type in API reference">EventHandler&lt;<a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.SmartScheduler.AssistAppointmentResponseCompletedEventArgs.html" aria-label="View AssistAppointmentResponseCompletedEventArgs type in API reference">AssistAppointmentResponseCompletedEventArgs&gt;</a></a></td>
-    <td>Triggered after the AI finishes processing a request, providing the appointment action (create or modify) and the response result so the caller can apply or inspect the outcome.</td>
+    <td>Triggered after the AI finishes processing a request. The event args provide the affected appointments (<code>Appointments</code>, one or more for a bulk reschedule), the <code>Action</code> (Add, Edit, or Delete), the assistant response, and <code>Handled</code> to take over the update.</td>
 </tr>
 <tr valign="top">
     <td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentDragOver" aria-label="View AppointmentDragOver event in API reference">AppointmentDragOver</a></td>
