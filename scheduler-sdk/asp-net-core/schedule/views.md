@@ -86,6 +86,8 @@ There are scenarios where each view may need to have different configurations. F
 | `showWeekNumber` | Boolean | When set to `true`, shows the week number on the respective weeks.| Applicable on Day, Week, Work Week, and Month views. |
 | `allowVirtualScrolling` | Boolean | It is used to enable or disable the virtual scrolling functionality. | Applicable on Agenda and Timeline views. |
 | `headerRows` | [`HeaderRowsModel`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.ScheduleHeaderRow.html) | Allows defining the custom header rows on the timeline views of the Scheduler to display the year, month, week, date, and hour label as individual rows. | Applicable only on all timeline views. |
+| `cellWidth` | Number | Sets the pixel width of each Timeline column. When it is not set, the Scheduler calculates the column width from the available space. | Applicable on timeline views, including Timeline Zoom presets. |
+| `eventPlacement` | String | Sets how events are placed in the day cells of this view. It overrides the [`placement`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.ScheduleEventSettings.html#Syncfusion_EJ2_Schedule_ScheduleEventSettings_Placement) property of event settings. | Applicable on timeline views and the Month view. |
 
 ### Day view
 
