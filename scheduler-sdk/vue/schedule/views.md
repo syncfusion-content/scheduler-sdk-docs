@@ -86,6 +86,8 @@ There are scenarios where each view may need different configurations. For such 
 | [`showWeekNumber`](https://ej2.syncfusion.com/vue/documentation/api/schedule/views#showweeknumber) | Boolean | When set to `true`, shows the week number on the respective weeks. | Applicable on Day, Week, Work Week, and Month views |
 | [`allowVirtualScrolling`](https://ej2.syncfusion.com/vue/documentation/api/schedule/views#allowvirtualscrolling) | Boolean | Used to enable or disable the virtual scrolling functionality. | Applicable on Agenda and Timeline views |
 | [`headerRows`](https://ej2.syncfusion.com/vue/documentation/api/schedule/views#headerrows) | [HeaderRowsModel](https://ej2.syncfusion.com/vue/documentation/api/schedule/headerRowsModel) | Allows defining custom header rows on timeline views of the Scheduler to display year, month, week, date, and hour labels as individual rows. | Applicable only on timeline views |
+| [`cellWidth`](https://ej2.syncfusion.com/vue/documentation/api/schedule/views#cellwidth) | Number | Sets the pixel width of each Timeline column. When it is not set, the Scheduler calculates the column width from the available space. | Applicable on timeline views, including Timeline Zoom presets |
+| [`eventPlacement`](https://ej2.syncfusion.com/vue/documentation/api/schedule/views#eventplacement) | String | Sets how events are placed in the day cells of this view. It overrides [`placement`](https://ej2.syncfusion.com/vue/documentation/api/schedule/eventSettings#placement). | Applicable on timeline views and the Month view |
 
 ### Day view
 
