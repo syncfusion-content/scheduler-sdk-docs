@@ -81,7 +81,7 @@ function App() {
             currentView='TimelineWeek'
             selectedDate={new Date(currentYear, 0, 22)}
             timeScale={{ enable: true, interval: 60, slotCount: 4 }}
-            eventSettings={{
+            eventSettings={ {
                 dataSource: eventData,
                 enableBuffer: true,
                 fields: {
@@ -89,7 +89,7 @@ function App() {
                     bufferAfter: { name: 'bufferAfter' },
                 },
                 bufferTemplate: bufferTemplate,
-            }}
+            } }
             eventRendered={(args) => {
                 if (args.data.eventType === 'executive') {
                     args.element.style.backgroundColor = '#ff6b6b';

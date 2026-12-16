@@ -31,6 +31,7 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI AI-Powered Scheduler](https://www.sync
 - **Smart navigation** allows moving across dates or switching the active view of the scheduler using natural language input from the assist panel.
     - **Date navigation** supports jumping to an absolute date (e.g., *July 4, 2026*), a week or month range, or a relative date such as *next Friday*.
     - **View switching** supports changing the active view (Day, Week, Work Week, Month, Timeline, or Agenda) through conversational prompts in the assist panel.
+- **Voice commands** allow users to speak their scheduling requests to the assist panel when the `EnableVoiceInput` property of `SchedulerAssistViewSettings` is set to `true`.
 - **Adaptive assist panel** allows displaying AI interaction UI in compact or expanded layouts across devices.  
 - **Assist button customization** allows enabling, disabling, or customizing the trigger UI for AI interactions.  
 - **Event handling** allows controlling how AI-driven changes are applied through manual or automatic workflows.  
