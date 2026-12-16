@@ -28,6 +28,7 @@
 </template>
 <script setup>
 import { provide, ref } from "vue";
+import { DataManager } from '@syncfusion/ej2-data';
 import { ScheduleComponent as EjsSchedule, ResourcesDirective as EResources, ResourceDirective as EResource, TimelineViews, ScrollTracker } from '@syncfusion/ej2-vue-schedule';
 
 const baseDate = new Date();
@@ -36,7 +37,7 @@ const getDate = function (hours, minutes) {
     return new Date(baseDate.getFullYear(), baseDate.getMonth(), baseDate.getDate(), hours || 0, minutes || 0);
 };
 
-// Both Schedulers share the same resources and the same events array.
+// Both Schedulers share the same resources and the same DataManager instance.
 const sharedResources = [
     { Id: 1, Text: 'Resource 1' },
     { Id: 2, Text: 'Resource 2' }
@@ -58,13 +59,14 @@ const timeScale = { enable: true, interval: 60, slotCount: 1 };
 const rowAutoHeight = true;
 const group = { resources: ['Resources'] };
 const allowMultiple = false;
-const eventSettings = { dataSource: partnerEvents };
+const eventSettings = { dataSource: new DataManager(partnerEvents) };
 
 let isScheduler1Syncing = false;
 let isScheduler2Syncing = false;
 let isNavigationSyncing = false;
 
-// The events array is shared, so the partner only needs to re-read it.
+// A DataManager is passed by reference to each Scheduler, so both read and write
+// the same events. A plain array would be copied per component and stay out of sync.
 const refreshPartner = function (source) {
     if (source === scheduler1.value.ej2Instances) {
         scheduler2.value.ej2Instances.refreshEvents();

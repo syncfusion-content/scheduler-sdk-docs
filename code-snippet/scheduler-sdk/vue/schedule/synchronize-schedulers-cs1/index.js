@@ -1,5 +1,6 @@
 import Vue from 'vue';
 import { SchedulePlugin, TimelineViews, ScrollTracker } from '@syncfusion/ej2-vue-schedule';
+import { DataManager } from '@syncfusion/ej2-data';
 
 Vue.use(SchedulePlugin);
 
@@ -9,7 +10,9 @@ const getDate = function (hours, minutes) {
     return new Date(baseDate.getFullYear(), baseDate.getMonth(), baseDate.getDate(), hours || 0, minutes || 0);
 };
 
-// Both Schedulers share the same resources and the same events array.
+// Both Schedulers share the same resources and the same DataManager instance.
+// A DataManager is passed by reference to each component, so both Schedulers
+// read and write the same events. A plain array would be copied per component.
 const sharedResources = [
     { Id: 1, Text: 'Resource 1' },
     { Id: 2, Text: 'Resource 2' }
@@ -63,7 +66,7 @@ new Vue({
             group: { resources: ['Resources'] },
             allowMultiple: false,
             sharedResources: sharedResources,
-            eventSettings: { dataSource: partnerEvents },
+            eventSettings: { dataSource: new DataManager(partnerEvents) },
             isScheduler1Syncing: false,
             isScheduler2Syncing: false,
             isNavigationSyncing: false
