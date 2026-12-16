@@ -746,6 +746,26 @@ View switching honors the [AllowedViews](https://help.syncfusion.com/cr/maui/Syn
 
 ## Smart rescheduling
 
-The Smart Scheduler allows users to reschedule multiple matching appointments using a single natural language request in the assist view. Include terms such as `all` or `every` in the request to reschedule every matching appointment.
+The Smart Scheduler can reschedule several appointments in a single operation. In the assist view, the user describes the appointments to move in one natural language request, for example:
+
+- *"Move all my team sync meetings on Monday to Tuesday."*
+
+The assistant decides from the request whether it refers to one appointment or several. A request that refers to several appointments is applied as a bulk reschedule.
+
+### How matching appointments are chosen
+
+- **Subject**: when the request names a subject, only appointments with that subject are matched. The comparison ignores case.
+- **Resource**: when the request names a resource, only appointments that belong to that resource are matched.
+- **Time range**: when the request gives a start and end, only appointments that start within that range are matched.
+
+### How appointments are moved
+
+- The target date is required. If the request does not give one, the assistant asks for it.
+- Each matched appointment moves by the same number of days, so its duration and time of day are unchanged.
+- An appointment whose new time overlaps another appointment that shares a resource is not moved and stays in place.
+- The assistant confirms how many appointments were rescheduled.
+
+N> A bulk reschedule raises the `AssistAppointmentResponseCompleted` event once, with every affected appointment in the `Appointments` collection. Use this event to inspect the change or to apply it yourself. See the Events section, "Handling bulk rescheduling".
+
 
 ![Smart rescheduling in .NET MAUI AI-Powered Scheduler.](images/working-with-smart-scheduler/maui-smart-scheduler-view-smart-reschedule.gif)
