@@ -1,0 +1,118 @@
+@using Syncfusion.EJ2.Schedule
+
+@(Html.EJS().Schedule("Scheduler1")
+    .Width("100%")
+    .Height("250px")
+    .SelectedDate(new DateTime(2026, 6, 1))
+    .CurrentView(View.TimelineWeek)
+    .Views(view =>
+    {
+        view.Option(View.TimelineWeek).Add();
+    })
+    .TimeScale(timescale => timescale.Enable(true).Interval(60).SlotCount(1))
+    .StartHour("06:00")
+    .EndHour("20:00")
+    .RowAutoHeight(true)
+    .Group(group => group.Resources(ViewBag.Resources))
+    .Resources(res =>
+    {
+        res.AllowMultiple(false).DataSource(ViewBag.SharedResources).Field("ResourceId").Title("Resource").Name("Resources").TextField("Text").IdField("Id").Add();
+    })
+    .EventSettings(new ScheduleEventSettings { DataSource = ViewBag.datasource })
+    .ScrollChange("onScheduler1ScrollChange")
+    .ActionComplete("onScheduler1ActionComplete")
+    .Render()
+)
+
+@(Html.EJS().Schedule("Scheduler2")
+    .Width("100%")
+    .Height("250px")
+    .SelectedDate(new DateTime(2026, 6, 1))
+    .CurrentView(View.TimelineWeek)
+    .Views(view =>
+    {
+        view.Option(View.TimelineWeek).Add();
+    })
+    .TimeScale(timescale => timescale.Enable(true).Interval(60).SlotCount(1))
+    .StartHour("06:00")
+    .EndHour("20:00")
+    .RowAutoHeight(true)
+    .Group(group => group.Resources(ViewBag.Resources))
+    .Resources(res =>
+    {
+        res.AllowMultiple(false).DataSource(ViewBag.SharedResources).Field("ResourceId").Title("Resource").Name("Resources").TextField("Text").IdField("Id").Add();
+    })
+    .EventSettings(new ScheduleEventSettings { DataSource = ViewBag.datasource })
+    .ScrollChange("onScheduler2ScrollChange")
+    .ActionComplete("onScheduler2ActionComplete")
+    .Render()
+)
+
+<script type="text/javascript">
+    var isScheduler1Syncing = false;
+    var isScheduler2Syncing = false;
+    var isNavigationSyncing = false;
+
+    function getScheduler(id) {
+        return document.getElementById(id).ej2_instances[0];
+    }
+
+    function onScheduler1ScrollChange(args) {
+        if (isScheduler2Syncing) {
+            return;
+        }
+        isScheduler1Syncing = true;
+        getScheduler('Scheduler2').setScrollPosition({
+            region: args.region, top: args.position.top, left: args.position.left
+        });
+        window.requestAnimationFrame(function () {
+            isScheduler1Syncing = false;
+        });
+    }
+
+    function onScheduler2ScrollChange(args) {
+        if (isScheduler1Syncing) {
+            return;
+        }
+        isScheduler2Syncing = true;
+        getScheduler('Scheduler1').setScrollPosition({
+            region: args.region, top: args.position.top, left: args.position.left
+        });
+        window.requestAnimationFrame(function () {
+            isScheduler2Syncing = false;
+        });
+    }
+
+    function onScheduler1ActionComplete(args) {
+        onPartnerActionComplete(args, 'Scheduler2');
+    }
+
+    function onScheduler2ActionComplete(args) {
+        onPartnerActionComplete(args, 'Scheduler1');
+    }
+
+    function onPartnerActionComplete(args, partnerId) {
+        if (args.requestType === 'eventChanged' || args.requestType === 'eventCreated' || args.requestType === 'eventRemoved') {
+            // The events array is shared, so the partner only needs to re-read it.
+            getScheduler(partnerId).refreshEvents();
+        }
+        if (args.requestType === 'viewNavigate' || args.requestType === 'dateNavigate') {
+            syncPartnerSchedulers();
+        }
+    }
+
+    function syncPartnerSchedulers() {
+        if (isNavigationSyncing) {
+            return;
+        }
+        isNavigationSyncing = true;
+        var scheduler1 = getScheduler('Scheduler1');
+        var scheduler2 = getScheduler('Scheduler2');
+        scheduler2.currentView = scheduler1.currentView;
+        scheduler2.selectedDate = new Date(scheduler1.selectedDate);
+        scheduler2.dataBind();
+        window.requestAnimationFrame(function () {
+            isNavigationSyncing = false;
+        });
+    }
+</script>
