@@ -1258,7 +1258,7 @@ public partial class MainPage : ContentPage
 Use the `AppointmentHeight` property of [SchedulerTimelineView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html?tabs=tabid-7%2Ctabid-3%2Ctabid-5) to define the height of appointments displayed in Timeline views. The default value is -1, which automatically determines the appointment height based on the available space. The configured height is applied across all Timeline views.
 
 {% tabs %}
-{% highlight XAML hl_lines="8" %}
+{% highlight XAML hl_lines="7" %}
 
 <ContentPage
     . . .
