@@ -105,7 +105,9 @@ When resources have child levels, pinning moves a parent and its children as one
 
 ## Track pin changes
 
-The [`ActionEventArgs`](https://ej2.syncfusion.com/documentation/api/schedule/actionEventArgs) for these events include:
+Pinning and unpinning raise [`actionBegin`](https://ej2.syncfusion.com/documentation/api/schedule#actionbegin) before the change and [`actionComplete`](https://ej2.syncfusion.com/documentation/api/schedule#actioncomplete) after it. The `requestType` argument identifies the stage: `resourceFix` and `resourceUnfix` for `actionBegin`, and `resourceFixed` and `resourceUnfixed` for `actionComplete`.
+
+The [`ActionEventArgs`](https://ej2.syncfusion.com/documentation/api/schedule/actionEventArgs) for these events include the following properties:
 
 | Property | Description |
 |----------|-------------|
@@ -171,13 +173,13 @@ The separator appears while at least one row is pinned, and it is labeled as a p
 | Drag and resize | Drag appointments within the fixed region, or between the fixed and scrolling regions to change the resource. Resize works in both regions. |
 | Selection and keyboard | Select cells, drag-select, and use the arrow keys across both regions. `Ctrl + Home` moves to the first pinned row and `Ctrl + End` to the last scrolling row. |
 | Scrolling | Horizontal scrolling moves both regions together, and the current time indicator runs through both. The fixed region uses up to half of the available height and scrolls on its own beyond that. |
-| Row auto height | [`rowAutoHeight`](./row-auto-height) works in both regions, and the fixed rows resize as appointments are added or removed. |
+| Row auto height | With [`rowAutoHeight`](./row-auto-height) disabled, every row keeps the same fixed height in both regions, and appointments that do not fit in a cell are collapsed into a `+n more` indicator. |
 | Virtual scrolling | Pinned rows stay in place and their appointments render while the scrolling region is virtualized. |
 | Navigation | Pinned rows are kept while navigating dates and switching views. |
 | Print | Printing lists pinned rows first, including rows pinned by users, followed by the separator strip. |
 | Adaptive layout | In compact mode the region is hidden and returns with the same rows on larger screens. |
 
-The sample pins the manager rows through `fixedField`, and users pin or unpin any row with the star in the `resourceHeaderTemplate`. A `separatorTemplate` shows the number of pinned resources, and drag and drop, resizing, and `rowAutoHeight` work across both regions.
+The sample pins the manager rows through `fixedField`, and users pin or unpin any row with the star in the `resourceHeaderTemplate`. A `separatorTemplate` shows the number of pinned resources. Because the sample sets `rowAutoHeight` to `false`, rows keep a fixed height when appointments are dragged, resized, or added in either region.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
