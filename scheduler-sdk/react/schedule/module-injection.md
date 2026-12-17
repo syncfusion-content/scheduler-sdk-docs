@@ -31,6 +31,7 @@ A crucial step to creating a Scheduler with required views is to import and inje
 | `DragAndDrop` | All Views | Enable drag and drop functionality for appointments |
 | `Resize` | All Views | Enable resize functionality for appointments |
 | `Summary` | Timeline, Day, Week, Work Week, Month | Enable the summary row, summary column, and group summary |
+| `FixedRows` | Timeline Day, Week, Work Week | Enable fixed resource rows that stay pinned at the top of the timeline |
 | `ScrollTracker` | All Views | Enable the `scrollChange` event and the scroll position APIs used for [synchronized Schedulers](./how-to/synchronize-two-schedulers) |
 | `UndoRedo` | All Views | Enable [undo and redo](./undo-redo) of appointment changes |
 
