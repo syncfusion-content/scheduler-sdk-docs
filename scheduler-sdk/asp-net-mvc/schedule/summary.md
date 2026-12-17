@@ -11,7 +11,7 @@ documentation: ug
 
 The Scheduler provides summary rows, summary columns, and group summaries for displaying application-defined values such as appointment counts or durations. A summary row appears at the bottom of the content area, a summary column appears at its trailing edge, and a group summary turns parent resource rows into summary bands in Timeline views with hierarchical resource grouping.
 
-The `Summary` module is loaded with the Scheduler, so no extra injection is needed. Supply values through the [`RenderSummaryCell`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_RenderSummaryCell) event or the `Template` option of the corresponding `SummaryRow`, `SummaryColumn`, or `GroupSummary` configuration. Use `SummaryCellClick` to respond to clicks, `refreshSummary` to update values after data changes, and `getSummaryCellDetails` to retrieve details of a summary cell. All summaries are disabled by default and can be configured.
+Supply values through the [`RenderSummaryCell`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_RenderSummaryCell) event or the `Template` option of the corresponding `SummaryRow`, `SummaryColumn`, or `GroupSummary` configuration. Use `SummaryCellClick` to respond to clicks, `refreshSummary` to update values after data changes, and `getSummaryCellDetails` to retrieve details of a summary cell. All summaries are disabled by default and can be configured.
 
 ## Summary row and column
 
