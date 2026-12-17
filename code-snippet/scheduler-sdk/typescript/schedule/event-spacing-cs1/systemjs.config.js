@@ -9,10 +9,14 @@ System.config({
             experimentalDecorators: true
         }
     },
-    paths: { "syncfusion:": "https://cdn.syncfusion.com/ej2/35.2.15/" },
+    paths: {
+        "syncfusion:": "https://cdn.syncfusion.com/ej2/35.2.15/"
+    },
     map: {
         main: "index.ts",
         typescript: "https://unpkg.com/typescript@2.2.2/lib/typescript.js",
+        'plugin-json': 'https://cdnjs.cloudflare.com/ajax/libs/systemjs-plugin-json/0.3.0/json.min.js',
+        //Syncfusion packages mapping
         "@syncfusion/ej2-base": "syncfusion:ej2-base/dist/ej2-base.umd.min.js",
         "@syncfusion/ej2-data": "syncfusion:ej2-data/dist/ej2-data.umd.min.js",
         "@syncfusion/ej2-inputs": "syncfusion:ej2-inputs/dist/ej2-inputs.umd.min.js",
