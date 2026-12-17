@@ -46,7 +46,7 @@ var scheduleObj = new ej.schedule.Schedule({
     height: '650px',
     selectedDate: new Date(weekStart),
     currentView: 'TimelineWeek',
-    rowAutoHeight: true,
+    rowAutoHeight: false,
     allowDragAndDrop: true,
     allowResizing: true,
     group: {
