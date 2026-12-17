@@ -17,7 +17,6 @@ Typical uses include meeting rooms, support teams, critical equipment, and perso
 | Capability | What it gives you |
 |------------|-------------------|
 | Initial pinning | Pin resources from the data source with a Boolean field. |
-| Runtime pinning | Let users pin and unpin rows from the resource header. |
 | Hierarchy support | Pin a parent resource together with its child resources. |
 | Separator | Show a plain line or a fully templated strip between pinned and scrolling rows. |
 | Events and API | Track or cancel pin changes, and read the pinned resources at any time. |
@@ -43,10 +42,6 @@ var scheduleObj = new ej.schedule.Schedule({
     }]
 });
 ```
-
-Fixed rows are available in the Timeline Day, Week, Work Week, and Month views, and in the Timeline Year view with vertical orientation. Resources can have any number of levels.
-
-The `group` property can be set for the whole Scheduler or for an individual view. The view-level setting takes precedence, so fixed rows can be turned on for selected views only.
 
 ## Set the initial fixed resources
 
@@ -98,8 +93,6 @@ resourceHeaderTemplate: function (data) {
 }
 ```
 
-Pinned resource headers are announced as pinned to assistive technologies, and focus stays on the header after the row moves.
-
 ## Pin resource hierarchies
 
 When resources have child levels, pinning moves a parent and its children as one block.
@@ -112,14 +105,7 @@ When resources have child levels, pinning moves a parent and its children as one
 
 ## Track pin changes
 
-Pinning and unpinning raise [`actionBegin`](https://ej2.syncfusion.com/documentation/api/schedule#actionbegin) and [`actionComplete`](https://ej2.syncfusion.com/documentation/api/schedule#actioncomplete). The `requestType` argument identifies the stage.
-
-| `requestType` | Event | Description |
-|---------------|-------|-------------|
-| `resourceFix` | `actionBegin` | Before a row is pinned. Set `args.cancel` to `true` to cancel. |
-| `resourceFixed` | `actionComplete` | After the row is pinned and the layout is updated. |
-| `resourceUnfix` | `actionBegin` | Before a row is unpinned. Set `args.cancel` to `true` to cancel. |
-| `resourceUnfixed` | `actionComplete` | After the row is unpinned and the layout is updated. |
+Pinning and unpinning raise [`actionBegin`](https://ej2.syncfusion.com/documentation/api/schedule#actionbegin) and [`actionComplete`](https://ej2.syncfusion.com/documentation/api/schedule#actioncomplete).
 
 The [`ActionEventArgs`](https://ej2.syncfusion.com/documentation/api/schedule/actionEventArgs) for these events include:
 
@@ -192,12 +178,6 @@ The separator appears while at least one row is pinned, and it is labeled as a p
 | Navigation | Pinned rows are kept while navigating dates and switching views. |
 | Print | Printing lists pinned rows first, including rows pinned by users, followed by the separator strip. |
 | Adaptive layout | In compact mode the region is hidden and returns with the same rows on larger screens. |
-
-## Localization
-
-Use the `pinnedResources`, `pinnedSummary`, and `pinned` keys of the Scheduler [`locale`](https://ej2.syncfusion.com/documentation/api/schedule#locale) to localize the texts announced for pinned rows.
-
-## Example
 
 The sample pins the manager rows through `fixedField`, and users pin or unpin any row with the star in the `resourceHeaderTemplate`. A `separatorTemplate` shows the number of pinned resources, and drag and drop, resizing, and `rowAutoHeight` work across both regions.
 
