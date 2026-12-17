@@ -105,8 +105,6 @@ When resources have child levels, pinning moves a parent and its children as one
 
 ## Track pin changes
 
-Pinning and unpinning raise [`actionBegin`](https://ej2.syncfusion.com/documentation/api/schedule#actionbegin) and [`actionComplete`](https://ej2.syncfusion.com/documentation/api/schedule#actioncomplete).
-
 The [`ActionEventArgs`](https://ej2.syncfusion.com/documentation/api/schedule/actionEventArgs) for these events include:
 
 | Property | Description |
