@@ -21,7 +21,7 @@ Changes to the date, view, or selection are not recorded.
 
 ## Enable undo and redo
 
-To enable the feature, set [`enable`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_UndoRedoSettings) to **true** in the [`undoRedoSettings`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_UndoRedoSettings) property. The Scheduler records history only when `enable` is **true** at render time. The `UndoRedo` module is part of the ASP.NET Core Scheduler script, so no separate module injection is needed.
+To enable the feature, set [`enable`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_UndoRedoSettings) to **true** in the [`undoRedoSettings`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_UndoRedoSettings) property.
 
 ```cshtml
 <ejs-schedule id="schedule">
