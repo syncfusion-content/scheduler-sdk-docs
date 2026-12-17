@@ -46,12 +46,16 @@ var scheduleObj = new ej.schedule.Schedule({
     height: '650px',
     selectedDate: new Date(weekStart),
     currentView: 'TimelineWeek',
-    rowAutoHeight: true,
+    rowAutoHeight: false,
     allowDragAndDrop: true,
     allowResizing: true,
     group: {
         resources: ['Members'],
-        fixedRows: { enable: true, showSeparator: true }
+        fixedRows: {
+            enable: true,
+            showSeparator: true,
+            separatorTemplate: '<div class="pinned-strip">Pinned resources: ${count}</div>'
+        }
     },
     views: ['TimelineDay', 'TimelineWeek'],
     resourceHeaderTemplate: resourceHeaderTemplate,
