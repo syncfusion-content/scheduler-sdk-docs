@@ -16,16 +16,6 @@ Synchronization can be implemented using the Scheduler's scroll APIs and events.
 
 These APIs also support programmatic scrolling within a single Scheduler instance.
 
-## Enable scroll tracking
-
-The `ScrollTracker` module enables scroll tracking and programmatic scrolling. It is part of the Scheduler script bundle, so no separate injection is needed.
-
-Without the `ScrollTracker` module:
-
-- `getScrollPosition` returns `{ top: 0, left: 0 }`.
-- `setScrollPosition` and `scrollToTarget` do not perform scrolling.
-- The `scrollChange` event is not triggered.
-
 ## Synchronize two Schedulers
 
 Two Scheduler instances can be synchronized by handling the [`ScrollChange`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_ScrollChange) event in each Scheduler and updating the other instance using [`SetScrollPosition`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_SetScrollPosition).
