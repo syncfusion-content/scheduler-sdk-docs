@@ -165,20 +165,6 @@ group: {
 
 The separator appears while at least one row is pinned, and it is labeled as a pinned resources summary for assistive technologies. Changing a template at runtime refreshes the strip.
 
-## Working with the fixed region
-
-| Area | Behavior |
-|------|----------|
-| Appointments | Appointments of pinned resources render in the fixed region. Add, edit, delete, click, double-click, and quick popup work the same as in the scrolling rows. |
-| Drag and resize | Drag appointments within the fixed region, or between the fixed and scrolling regions to change the resource. Resize works in both regions. |
-| Selection and keyboard | Select cells, drag-select, and use the arrow keys across both regions. `Ctrl + Home` moves to the first pinned row and `Ctrl + End` to the last scrolling row. |
-| Scrolling | Horizontal scrolling moves both regions together, and the current time indicator runs through both. The fixed region uses up to half of the available height and scrolls on its own beyond that. |
-| Row auto height | With [`rowAutoHeight`](./row-auto-height) disabled, every row keeps the same fixed height in both regions, and appointments that do not fit in a cell are collapsed into a `+n more` indicator. |
-| Virtual scrolling | Pinned rows stay in place and their appointments render while the scrolling region is virtualized. |
-| Navigation | Pinned rows are kept while navigating dates and switching views. |
-| Print | Printing lists pinned rows first, including rows pinned by users, followed by the separator strip. |
-| Adaptive layout | In compact mode the region is hidden and returns with the same rows on larger screens. |
-
 The sample pins the manager rows through `fixedField`, and users pin or unpin any row with the star in the `resourceHeaderTemplate`. A `separatorTemplate` shows the number of pinned resources. Because the sample sets `rowAutoHeight` to `false`, rows keep a fixed height when appointments are dragged, resized, or added in either region.
 
 {% tabs %}
