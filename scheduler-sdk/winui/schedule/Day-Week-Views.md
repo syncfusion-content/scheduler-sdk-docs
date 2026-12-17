@@ -59,13 +59,18 @@ By default, the `WinUI Scheduler` considers the week days from Monday to Friday 
 The `workweek` view displays exactly the defined working days on Scheduler control, whereas other views displays all the days.
 
 {% tabs %}
-{% highlight xaml tabtitle="MainWindow.xaml" hl_lines="4" %}
+{% highlight xaml tabtitle="MainWindow.xaml" hl_lines="1 6 7 8 9" %}
+xmlns:days="using:System"
+
 <scheduler:SfScheduler x:Name="schedule" ViewType="Week">
-    <scheduler:SfScheduler.DaysViewSettings>
-        <scheduler:DaysViewSettings 
-                  NonWorkingDays="Monday,Tuesday">
-        </scheduler:DaysViewSettings>
-    </scheduler:SfScheduler.DaysViewSettings>
+            <scheduler:SfScheduler.DaysViewSettings>
+                <scheduler:DaysViewSettings>
+                    <scheduler:DaysViewSettings.NonWorkingDays>
+                        <days:DayOfWeek>Monday</days:DayOfWeek>
+                        <days:DayOfWeek>Tuesday</days:DayOfWeek>
+                    </scheduler:DaysViewSettings.NonWorkingDays>
+                </scheduler:DaysViewSettings>
+            </scheduler:SfScheduler.DaysViewSettings>
 </scheduler:SfScheduler>
 {% endhighlight %}
 {% highlight c# tabtitle="MainWindow.xaml.cs" hl_lines="2" %}
