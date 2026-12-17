@@ -245,11 +245,11 @@ private void OnSchedulerViewChanged(object sender, SchedulerViewChangedEventArgs
 {% endtabs %}
 
 N>
-Whenever a scheduler view is changed, the `SelectableDayPredicate` function must be called to decide whether the cell is selectable in the `SfScheduler`.
+Whenever a scheduler view is changed, the [SelectableDayPredicate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_SelectableDayPredicate) function must be called to decide whether the cell is selectable in the `SfScheduler`.
 
 ## AppointmentDeleting
 
-The `AppointmentDeleting` event is raised when an appointment is being deleted through the DeleteAppointment method, by pressing the Delete key, or by using the appointment context menu's Delete option. The `AppointmentDeletingEventArgs` provides information about the deletion operation.
+The [AppointmentDeleting](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentDeleting) event is raised when an appointment is being deleted through the DeleteAppointment method, by pressing the Delete key, or by using the appointment context menu's Delete option. The [AppointmentDeletingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.AppointmentDeletingEventArgs.html) provides information about the deletion operation.
 
 - Appointment : Retrieves the appointment being deleted.
 - RecurringAppointmentEditMode : Specifies the edit mode selected when deleting a recurring appointment. This value indicates whether the deletion applies to a single occurrence, or the entire series. For non-recurring appointments, the value is null.
