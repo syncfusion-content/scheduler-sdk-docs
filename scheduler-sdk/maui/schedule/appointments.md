@@ -1109,7 +1109,7 @@ When an overlap is detected during appointment creation, editing, drag-and-drop,
 
 ## Limit concurrent appointments in day views
 
-Limit the number of visible overlapping appointments in the Scheduler `Day`, `Week`, and `WorkWeek` views using the [MaxEventStack](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDaysView.html#Syncfusion_Maui_Scheduler_SchedulerDaysView_MaxEventStack) property of `SchedulerDaysView`.
+Limit the number of visible overlapping appointments in the Scheduler `Day`, `Week`, and `WorkWeek` views using the [MaxEventStack](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDaysView.html#Syncfusion_Maui_Scheduler_SchedulerDaysView_MaxEventStack) property of [SchedulerDaysView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDaysView.html).
 
 The [MaxEventStack](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDaysView.html#Syncfusion_Maui_Scheduler_SchedulerDaysView_MaxEventStack) property specifies the maximum number of overlapping appointments displayed within a time slot. When the number of overlapping appointments exceeds this value, only appointments up to the specified limit are rendered. The remaining appointments are grouped into a more appointments indicator (+N). Tapping this indicator opens a popup that displays the hidden appointments.
 

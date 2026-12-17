@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Scheduler SDK
 
 # Localization in .NET MAUI Scheduler
 
-Localization is the process of translating the application resources into different languages for the specific cultures. The `SfScheduler` can be localized by adding `resource` file. The SfScheduler allows you to localize the following built-in strings to suit your application’s language and culture:
+Localization is the process of translating the application resources into different languages for the specific cultures. The [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) can be localized by adding `resource` file. The SfScheduler allows you to localize the following built-in strings to suit your application’s language and culture:
 
 * Day
 * Week

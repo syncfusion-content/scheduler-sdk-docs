@@ -123,7 +123,7 @@ public class Meeting
 
 ## Overlap detection with buffers
 
-When `AllowOverlap` is `false`, the scheduler compares appointments including their buffers. Two appointments conflict if their appointment times or buffers overlap. Appointments that are back-to-back, where one ends exactly when the next buffered range starts, do not conflict.
+When [AllowOverlap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AllowOverlap) is `false`, the scheduler compares appointments including their buffers. Two appointments conflict if their appointment times or buffers overlap. Appointments that are back-to-back, where one ends exactly when the next buffered range starts, do not conflict.
 
 This is applied when the appointment is added or edited in the appointment editor, dragged and dropped, or resized. In the Day and Timeline views, appointments whose buffered ranges overlap are also arranged side by side.
 
