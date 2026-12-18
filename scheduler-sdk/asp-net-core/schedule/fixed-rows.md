@@ -25,7 +25,6 @@ Typical uses include meeting rooms, support teams, critical equipment, and perso
 
 1. Configure resource grouping in the [`group`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_Group) property.
 2. Set `enable` to `true` in the [`fixedRows`](https://ej2.syncfusion.com/documentation/api/schedule/group#fixedrows) option of the group, using the `<e-group-fixedrows>` tag helper inside `<e-schedule-group>`.
-3. Use a Timeline view with row layout: `TimelineDay`, `TimelineWeek`, `TimelineWorkWeek`, `TimelineMonth`, or a vertical `TimelineYear`.
 
 The fixed region needs at least one scrolling row below it. If every resource is pinned, the Scheduler moves the last pinned block back to the scrolling region.
 
