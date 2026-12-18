@@ -1,0 +1,113 @@
+@using Syncfusion.EJ2.Schedule
+
+<div class="control-section">
+    <div>
+        @(Html.EJS().Schedule("Scheduler1")
+            .Width("100%")
+            .Height("250px")
+            .SelectedDate(new DateTime(DateTime.Today.Year, DateTime.Today.Month, DateTime.Today.Day))
+            .CurrentView(View.TimelineWeek)
+            .StartHour("06:00")
+            .EndHour("20:00")
+            .RowAutoHeight(true)
+            .ScrollChange("onScrollChange1")
+            .ActionComplete("onActionComplete")
+            .TimeScale(ts => ts.Enable(true).Interval(60).SlotCount(1))
+            .Views(view => { view.Option(View.TimelineWeek).Add(); })
+            .Group(group => group.Resources(ViewBag.Groups))
+            .Resources(res =>
+            {
+                res.DataSource(ViewBag.Resources).Field("ResourceId").Title("Resource").Name("Resources").TextField("Text").IdField("Id").AllowMultiple(false).Add();
+            })
+            .EventSettings(new ScheduleEventSettings { DataSource = ViewBag.datasource })
+            .Render()
+        )
+    </div>
+    <div>
+        @(Html.EJS().Schedule("Scheduler2")
+            .Width("100%")
+            .Height("250px")
+            .SelectedDate(new DateTime(DateTime.Today.Year, DateTime.Today.Month, DateTime.Today.Day))
+            .CurrentView(View.TimelineWeek)
+            .StartHour("06:00")
+            .EndHour("20:00")
+            .RowAutoHeight(true)
+            .ScrollChange("onScrollChange2")
+            .ActionComplete("onActionComplete")
+            .TimeScale(ts => ts.Enable(true).Interval(60).SlotCount(1))
+            .Views(view => { view.Option(View.TimelineWeek).Add(); })
+            .Group(group => group.Resources(ViewBag.Groups))
+            .Resources(res =>
+            {
+                res.DataSource(ViewBag.Resources).Field("ResourceId").Title("Resource").Name("Resources").TextField("Text").IdField("Id").AllowMultiple(false).Add();
+            })
+            .EventSettings(new ScheduleEventSettings { DataSource = ViewBag.datasource })
+            .Render()
+        )
+    </div>
+</div>
+
+<script type="text/javascript">
+    var isScheduler1Syncing = false;
+    var isScheduler2Syncing = false;
+    var isNavigationSyncing = false;
+
+    function getScheduler1() {
+        return document.getElementById('Scheduler1').ej2_instances[0];
+    }
+
+    function getScheduler2() {
+        return document.getElementById('Scheduler2').ej2_instances[0];
+    }
+
+    function onScrollChange1(args) {
+        if (isScheduler2Syncing) {
+            return;
+        }
+        isScheduler1Syncing = true;
+        getScheduler2().setScrollPosition({ region: args.region, top: args.position.top, left: args.position.left });
+        window.requestAnimationFrame(function () {
+            isScheduler1Syncing = false;
+        });
+    }
+
+    function onScrollChange2(args) {
+        if (isScheduler1Syncing) {
+            return;
+        }
+        isScheduler2Syncing = true;
+        getScheduler1().setScrollPosition({ region: args.region, top: args.position.top, left: args.position.left });
+        window.requestAnimationFrame(function () {
+            isScheduler2Syncing = false;
+        });
+    }
+
+    function onActionComplete(args) {
+        if (args.requestType === 'eventChanged' || args.requestType === 'eventCreated' || args.requestType === 'eventRemoved') {
+            // The events array is shared, so the partner only needs to re-read it.
+            if (this === getScheduler1()) {
+                getScheduler2().refreshEvents();
+            } else {
+                getScheduler1().refreshEvents();
+            }
+        }
+        if (args.requestType === 'viewNavigate' || args.requestType === 'dateNavigate') {
+            syncPartnerSchedulers();
+        }
+    }
+
+    function syncPartnerSchedulers() {
+        if (isNavigationSyncing) {
+            return;
+        }
+        isNavigationSyncing = true;
+        var scheduler1 = getScheduler1();
+        var scheduler2 = getScheduler2();
+        scheduler2.currentView = scheduler1.currentView;
+        scheduler2.selectedDate = new Date(scheduler1.selectedDate);
+        scheduler2.dataBind();
+        window.requestAnimationFrame(function () {
+            isNavigationSyncing = false;
+        });
+    }
+</script>
