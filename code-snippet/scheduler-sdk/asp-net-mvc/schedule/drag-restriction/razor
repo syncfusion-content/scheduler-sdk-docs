@@ -1,0 +1,38 @@
+@using Syncfusion.EJ2.Schedule
+@using Syncfusion.EJ2.DropDowns
+
+<div>
+    @(Html.EJS().DropDownList("restriction")
+        .DataSource(new string[] { "None", "Resource", "Time" })
+        .Value("Resource")
+        .Width("150px")
+        .Change("onRestrictionChange")
+        .Render()
+    )
+</div>
+
+@(Html.EJS().Schedule("schedule")
+    .Width("100%")
+    .Height("450px")
+    .SelectedDate(new DateTime(2026, 6, 1))
+    .CurrentView(View.Week)
+    .Views(view =>
+    {
+        view.Option(View.Week).Add();
+    })
+    .EventDragRestriction(EventDragRestriction.Resource)
+    .Group(group => group.Resources(ViewBag.Resources))
+    .Resources(res =>
+    {
+        res.AllowMultiple(false).DataSource(ViewBag.Rooms).Field("RoomId").Title("Room").Name("Rooms").TextField("RoomText").IdField("Id").ColorField("RoomColor").Add();
+    })
+    .EventSettings(new ScheduleEventSettings { DataSource = ViewBag.datasource })
+    .Render()
+)
+
+<script type="text/javascript">
+    function onRestrictionChange(args) {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.eventDragRestriction = args.value;
+    }
+</script>
