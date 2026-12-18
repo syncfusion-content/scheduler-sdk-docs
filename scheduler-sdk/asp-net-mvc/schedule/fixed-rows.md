@@ -25,7 +25,6 @@ Typical uses include meeting rooms, support teams, critical equipment, and perso
 
 1. Configure resource grouping with the `Group` property and its `Resources` option.
 2. Set `Enable` to `true` in the [`FixedRows`](https://ej2.syncfusion.com/documentation/api/schedule/group#fixedrows) option of the group, using the `FixedRows` builder.
-3. Use a Timeline view with row layout: `TimelineDay`, `TimelineWeek`, `TimelineWorkWeek`, `TimelineMonth`, or a vertical `TimelineYear`.
 
 The fixed region needs at least one scrolling row below it. If every resource is pinned, the Scheduler moves the last pinned block back to the scrolling region.
 
