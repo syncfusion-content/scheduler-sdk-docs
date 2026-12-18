@@ -1,0 +1,64 @@
+@using Syncfusion.EJ2.Schedule
+
+<div>
+    @Html.EJS().Button("undo").Content("Undo").Render()
+    @Html.EJS().Button("redo").Content("Redo").Render()
+    @Html.EJS().Button("undo-all").Content("Undo all").Render()
+    @Html.EJS().Button("redo-all").Content("Redo all").Render()
+    @Html.EJS().Button("clear").Content("Clear history").Render()
+</div>
+<p id="status"></p>
+
+@(Html.EJS().Schedule("schedule")
+    .Width("100%")
+    .Height("450px")
+    .SelectedDate(new DateTime(2026, 6, 1))
+    .Views(view =>
+    {
+        view.Option(View.Week).Add();
+        view.Option(View.Month).Add();
+    })
+    .UndoRedoSettings(undoRedo => undoRedo.Enable(true).HistoryLimit(50))
+    .EventSettings(new ScheduleEventSettings { DataSource = ViewBag.datasource })
+    .ActionComplete("onActionComplete")
+    .DataBound("onDataBound")
+    .Render()
+)
+
+<script type="text/javascript">
+    function onActionComplete(args) {
+        if (args.requestType === 'undoAction' || args.requestType === 'redoAction') {
+            showHistory();
+        }
+    }
+    function onDataBound() {
+        showHistory();
+    }
+    function showHistory() {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        var history = scheduleObj.getUndoRedoHistory();
+        document.getElementById('status').textContent =
+            'Undo steps: ' + history.undoStack.length + ' | Redo steps: ' + history.redoStack.length;
+    }
+    document.getElementById('undo').onclick = function () {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.undo();
+    };
+    document.getElementById('redo').onclick = function () {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.redo();
+    };
+    document.getElementById('undo-all').onclick = function () {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.undoAll();
+    };
+    document.getElementById('redo-all').onclick = function () {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.redoAll();
+    };
+    document.getElementById('clear').onclick = function () {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.clearUndoRedoHistory();
+        showHistory();
+    };
+</script>

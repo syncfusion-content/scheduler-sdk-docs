@@ -1,0 +1,56 @@
+@using Syncfusion.EJ2.Schedule
+
+<div class="control-section">
+    <div>
+        <ejs-button id="undo" content="Undo"></ejs-button>
+        <ejs-button id="redo" content="Redo"></ejs-button>
+        <ejs-button id="undo-all" content="Undo all"></ejs-button>
+        <ejs-button id="redo-all" content="Redo all"></ejs-button>
+        <ejs-button id="clear" content="Clear history"></ejs-button>
+        <p id="status"></p>
+    </div>
+    <ejs-schedule id="schedule" width="100%" height="450px" selectedDate="new DateTime(2026, 6, 1)" actionComplete="onActionComplete" dataBound="onDataBound">
+        <e-schedule-views>
+            <e-schedule-view option="Week"></e-schedule-view>
+            <e-schedule-view option="Month"></e-schedule-view>
+        </e-schedule-views>
+        <e-schedule-undoredosettings enable="true" historyLimit="50"></e-schedule-undoredosettings>
+        <e-schedule-eventsettings dataSource="@ViewBag.datasource"></e-schedule-eventsettings>
+    </ejs-schedule>
+</div>
+
+<script type="text/javascript">
+    function onActionComplete(args) {
+        if (args.requestType === 'undoAction' || args.requestType === 'redoAction') {
+            showHistory();
+        }
+    }
+
+    function onDataBound() {
+        showHistory();
+    }
+
+    function showHistory() {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        var history = scheduleObj.getUndoRedoHistory();
+        document.getElementById('status').textContent =
+            'Undo steps: ' + history.undoStack.length + ' | Redo steps: ' + history.redoStack.length;
+    }
+
+    document.getElementById('undo').addEventListener('click', function () {
+        document.getElementById('schedule').ej2_instances[0].undo();
+    });
+    document.getElementById('redo').addEventListener('click', function () {
+        document.getElementById('schedule').ej2_instances[0].redo();
+    });
+    document.getElementById('undo-all').addEventListener('click', function () {
+        document.getElementById('schedule').ej2_instances[0].undoAll();
+    });
+    document.getElementById('redo-all').addEventListener('click', function () {
+        document.getElementById('schedule').ej2_instances[0].redoAll();
+    });
+    document.getElementById('clear').addEventListener('click', function () {
+        document.getElementById('schedule').ej2_instances[0].clearUndoRedoHistory();
+        showHistory();
+    });
+</script>

@@ -353,7 +353,3 @@ For a built-in write tool, set `ShowConfirmationDialog` and leave the work to th
 With your agent connected, ask for something the component can do, for example "Create an event named Team Sync on 22 October 2026 from 10:00 AM to 11:00 AM." The agent picks the matching tool, the component runs it, and the Scheduler changes on screen.
 
 ![Blazor Scheduler - event creation by WebMCP tool](images/blazor-scheduler-webmcp-create-event.png)
-
-## See also
-
-* [WebMCP overview](../../ai-tools/webmcp-tools) explains how a component registers tools and how an agent calls them.

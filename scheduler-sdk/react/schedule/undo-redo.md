@@ -118,7 +118,7 @@ const onActionBegin = (args) => {
     }
 };
 
-// In the component: <ScheduleComponent undoRedoSettings={{ enable: true }} actionBegin={onActionBegin} />
+// In the component: <ScheduleComponent undoRedoSettings={ { enable: true } } actionBegin={onActionBegin} />
 ```
 
 ## See Also
