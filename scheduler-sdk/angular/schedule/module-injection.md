@@ -27,6 +27,7 @@ To customize the Scheduler with specific views and features, you must import and
 * `ExcelExportService` - Inject this module to export Scheduler event data as Excel file format.
 * `ICalendarExportService` - Inject this module to export Scheduler event data to an ICS file.
 * `ICalendarImportService` - Inject this module to import Scheduler event data from an ICS file.
+* `FixedRowsService` - Inject this module to enable fixed resource rows in timeline views.
 * `ScrollTrackerService` - Inject this module to enable the `scrollChange` event and the scroll position APIs used for [synchronized Schedulers](./how-to/synchronize-two-schedulers).
 * `UndoRedoService` - Inject this module to enable [undo and redo](./undo-redo) of appointment changes.
 

@@ -1,0 +1,159 @@
+@using Syncfusion.EJ2.Schedule
+
+@(Html.EJS().Schedule("schedule")
+    .Width("100%")
+    .Height("650px")
+    .SelectedDate(DateTime.Today)
+    .CurrentView(View.TimelineWeek)
+    .RowAutoHeight(false)
+    .AllowDragAndDrop(true)
+    .AllowResizing(true)
+    .ResourceHeaderTemplate("#resourceTemplate")
+    .Views(view => {
+        view.Option(View.TimelineDay).Add();
+        view.Option(View.TimelineWeek).Add();
+    })
+    .Group(group => group
+        .Resources(ViewBag.ResourceNames)
+        .FixedRows(fixedRows => fixedRows
+            .Enable(true)
+            .ShowSeparator(true)
+            .SeparatorTemplate("<div class='pinned-strip'>Pinned resources: ${count}</div>")))
+    .Resources(res => {
+        res.DataSource(ViewBag.Members).Field("MemberId").Title("Team Member").Name("Members").AllowMultiple(false).TextField("text").IdField("id").ColorField("color").FixedField("fixed").Add();
+    })
+    .EventSettings(new ScheduleEventSettings { DataSource = ViewBag.datasource })
+    .ActionBegin("onActionBegin")
+    .ActionComplete("onActionComplete")
+    .Render()
+)
+
+<script id="resourceTemplate" type="text/x-template">
+    <div class="member-header">
+        <span class="member-fav${(isFixed ? ' pinned' : '')}" role="button" tabindex="0" title="${getPinTitle(data)}" onclick="toggleMemberPin(${resourceData.id})" onkeydown="memberPinKeydown(event, ${resourceData.id})">${getPinIcon(data)}</span>
+        <div class="member-avatar" style="background:${resourceData.color}">${getMemberInitial(data)}</div>
+        <div class="member-info">
+            <span class="member-name">${resourceData.text}</span>
+            <span class="member-designation">${resourceData.designation}</span>
+        </div>
+        ${registerMember(data)}
+    </div>
+</script>
+
+<script type="text/javascript">
+    // The template context carries the pin() and unpin() callbacks, so keep it by resource id
+    // and call them from the click handler. The template itself cannot call them directly.
+    window.pinnedMembers = {};
+    window.registerMember = function (data) {
+        window.pinnedMembers[data.resourceData.id] = data;
+        return '';
+    };
+    window.getPinIcon = function (data) {
+        return data.isFixed ? '\u2605' : '\u2606';
+    };
+    window.getPinTitle = function (data) {
+        return data.isFixed ? 'Click to unpin' : 'Click to pin';
+    };
+    window.getMemberInitial = function (data) {
+        return String(data.resourceData.text).charAt(0);
+    };
+    window.toggleMemberPin = function (id) {
+        var member = window.pinnedMembers[id];
+        if (!member) {
+            return;
+        }
+        if (member.isFixed && member.canUnpin) {
+            member.unpin();
+        } else if (!member.isFixed && member.canPin) {
+            member.pin();
+        }
+    };
+    window.memberPinKeydown = function (event, id) {
+        if (event.keyCode === 13 || event.keyCode === 32) {
+            event.preventDefault();
+            window.toggleMemberPin(id);
+        }
+    };
+    function onActionBegin(args) {
+        // Stop a pin action once three resources are already pinned.
+        var schedule = document.getElementById('schedule').ej2_instances[0];
+        if (args.requestType === 'resourceFix' && schedule.getFixedResources().length >= 3) {
+            args.cancel = true;
+        }
+    }
+    function onActionComplete(args) {
+        if (args.requestType === 'resourceFixed' || args.requestType === 'resourceUnfixed') {
+            console.log(args.currentFixedResources.length + ' resources pinned after ' + args.cause);
+        }
+    }
+</script>
+
+<style>
+    .e-schedule .member-header {
+        align-items: center;
+        display: flex;
+        gap: 8px;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .e-schedule .member-fav {
+        color: #b0b0b0;
+        cursor: pointer;
+        flex: 0 0 auto;
+        font-size: 16px;
+        line-height: 1;
+    }
+
+    .e-schedule .member-fav.pinned {
+        color: #f5a623;
+    }
+
+    .e-schedule .member-fav:focus {
+        outline: 2px solid #1a73e8;
+        outline-offset: 2px;
+    }
+
+    .e-schedule .member-avatar {
+        align-items: center;
+        border-radius: 50%;
+        color: #fff;
+        display: flex;
+        flex: 0 0 auto;
+        font-size: 13px;
+        font-weight: 600;
+        height: 28px;
+        justify-content: center;
+        width: 28px;
+    }
+
+    .e-schedule .member-info {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    .e-schedule .member-name {
+        font-weight: 500;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .e-schedule .member-designation {
+        color: #6b6b6b;
+        font-size: 11px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .e-schedule .pinned-strip {
+        background: #fff6e0;
+        color: #8a5a00;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 22px;
+        padding: 0 8px;
+    }
+</style>
