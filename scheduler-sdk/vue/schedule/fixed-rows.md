@@ -124,7 +124,7 @@ The [`resourceHeaderTemplate`](https://ej2.syncfusion.com/vue/documentation/api/
 <template v-slot:resourceHeaderTemplate="{ data }">
     <span :class="{ pinned: data.isFixed }" :title="data.isFixed ? 'Unpin' : 'Pin'"
       @click.stop.prevent="togglePin(data)">
-      {{ data.isFixed ? '\u2605' : '\u2606' }}
+      { { data.isFixed ? '\u2605' : '\u2606' } }
     </span>
 </template>
 ```
