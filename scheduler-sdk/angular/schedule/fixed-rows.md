@@ -112,7 +112,7 @@ public togglePin(event: Event, data: ResourceDetails): void {
 <ng-template #resourceHeaderTemplate let-data>
     <span [class.pinned]="data.isFixed" [attr.title]="data.isFixed ? 'Unpin' : 'Pin'"
       (click)="togglePin($event, data)">
-      {{ data.isFixed ? '\u2605' : '\u2606' }}
+      { { data.isFixed ? '\u2605' : '\u2606' } }
     </span>
 </ng-template>
 ```
