@@ -332,7 +332,7 @@ public partial class MainPage : ContentPage
 
 The [AutoRowHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_AutoRowHeight) property of [SchedulerMonthView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html) automatically adjusts the height of month rows based on the number of appointments. This provides more space for appointments in cells with higher appointment counts and helps reduce appointment truncation. Set `AutoRowHeight` to `true` to enable adaptive row heights.
 
-N> Adaptive row height is supported only when [NavigationDirection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_NavigationDirection) is set to `Horizontal`.
+N> Adaptive row height is supported only when [NavigationDirection](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthView.html#Syncfusion_Maui_Scheduler_SchedulerMonthView_NavigationDirection) is set to [Horizontal](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthNavigationDirection.html#Syncfusion_Maui_Scheduler_SchedulerMonthNavigationDirection_Horizontal).
 
 {% tabs %}
 {% highlight XAML tabtitle="XAML" hl_lines="8" %}
@@ -1361,7 +1361,7 @@ You can customize the month cell appearance by using the [CellTemplate](https://
 ![customize-month-cell-appearance-using-template-in-month-view-in-maui-scheduler](images/month-view/customize-month-cell-appearance-using-template-in-month-view-in-maui-scheduler.png)
 
 N>
-* The BindingContext of the `CellTemplate` is the `SchedulerMonthCellDetails.`
+* The BindingContext of the `CellTemplate` is the [SchedulerMonthCellDetails](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellDetails.html).
 
 ### Customize month cell appearance using DataTemplateSelector
 

@@ -51,7 +51,7 @@ The [AppointmentToolTipSettings](https://help.syncfusion.com/cr/maui/Syncfusion.
  
 - **Background** – Defines the background color of the tooltip. Accepts a `Color` value (for example, a named color such as `"PaleGreen"`, `Colors.PaleGreen`, or a hex string) or a `Brush` value (for example, `SolidColorBrush`, `LinearGradientBrush`).
  
-- **TextStyle** – Specifies the text styling of the tooltip content. The [`SchedulerTextStyle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html) exposes `TextColor`, `FontSize`, `FontAttributes`, `FontFamily`, `FontAutoScalingEnabled`, `LineBreakMode`, and other text-related properties.
+- **TextStyle** – Specifies the text styling of the tooltip content. The [`SchedulerTextStyle`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html) exposes `TextColor`, [FontSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html#Syncfusion_Maui_Scheduler_SchedulerTextStyle_FontSize), [FontAttributes](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html#Syncfusion_Maui_Scheduler_SchedulerTextStyle_FontAttributes), [FontFamily](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html#Syncfusion_Maui_Scheduler_SchedulerTextStyle_FontFamily), [FontAutoScalingEnabled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html#Syncfusion_Maui_Scheduler_SchedulerTextStyle_FontAutoScalingEnabled), `LineBreakMode`, and other text-related properties.
  
 - **Padding** – Specifies the spacing inside the tooltip.
  

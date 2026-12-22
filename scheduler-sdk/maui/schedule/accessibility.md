@@ -10,7 +10,7 @@ appliesto: UI Component Suite, Scheduler SDK
 
 # Accessibility in .NET MAUI Scheduler
 
-Accessibility support in `SfScheduler` is designed to provide voice descriptions of scheduler elements and scheduled events.
+Accessibility support in [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) is designed to provide voice descriptions of scheduler elements and scheduled events.
 
 ## Keyboard shortcuts in .NET MAUI Scheduler (SfScheduler)
 

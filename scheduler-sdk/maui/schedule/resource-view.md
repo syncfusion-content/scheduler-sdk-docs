@@ -61,7 +61,7 @@ public partial class MainPage : ContentPage
 
 ### Assigning Scheduler resources to appointments
 
-Appointments associated with the `ResourceView` [Resources](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_Resources) will be displayed by setting the `SchedulerResourceView` resource Id in the [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html) by using the [ResourceIds](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRegionBase.html#Syncfusion_Maui_Scheduler_SchedulerRegionBase_ResourceIds).
+Appointments associated with the [ResourceView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ResourceView) [Resources](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_Resources) will be displayed by setting the `SchedulerResourceView` resource Id in the [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html) by using the [ResourceIds](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRegionBase.html#Syncfusion_Maui_Scheduler_SchedulerRegionBase_ResourceIds).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -320,7 +320,7 @@ public partial class MainPage : ContentPage
 
 ![Resource Grouping By Date in Days View in .NET MAUI Scheduler.](images/resource-view/group-resources-by-date-in-days-view-in-net-maui-scheduler.png)
 
-N> In the `Day`, `Week`, and `WorkWeek` views, **grouping resources by date is supported**. However, in the `Month` view, **grouping resources by date is not supported**. When the `ResourceGroupType` is set to `Date` while the `View` is `Month`, the scheduler automatically renders resources based on `ResourceGroupType` as `Resource` only.
+N> In the [Day](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Day), [Week](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Week), and [WorkWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_WorkWeek) views, **grouping resources by date is supported**. However, in the `Month` view, **grouping resources by date is not supported**. When the [ResourceGroupType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_ResourceGroupType) is set to `Date` while the `View` is `Month`, the scheduler automatically renders resources based on `ResourceGroupType` as `Resource` only.
 
 ## Adaptive resource grouping
 
@@ -805,7 +805,7 @@ The Scheduler supports displaying resources in a hierarchical structure, enablin
 
 ### Create hierarchical resources
 
-Use the `GroupId` property of SchedulerResource to create parent-child relationships between resources. Each resource must have a unique `Id`. To add a resource under a parent resource, set the child resource's `GroupId` to the `Id` of the parent resource.
+Use the [GroupId](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResource.html#Syncfusion_Maui_Scheduler_SchedulerResource_GroupId) property of [SchedulerResource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResource.html) to create parent-child relationships between resources. Each resource must have a unique `Id`. To add a resource under a parent resource, set the child resource's `GroupId` to the `Id` of the parent resource.
 
 In the following example, Team A, Team B, and Team C are parent resources, and their members are displayed as child resources under the corresponding team.
 
@@ -911,7 +911,7 @@ The Scheduler automatically creates the hierarchy based on the configured `Id` a
 
 ### Expand and collapse resource nodes
 
-Use the `IsNodeCollapsed` property of `SchedulerResource` to specify whether a parent resource node is initially displayed in an expanded or collapsed state. By default, the value is `false`, which displays the parent resource node along with its child resources.
+Use the [IsNodeCollapsed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResource.html#Syncfusion_Maui_Scheduler_SchedulerResource_IsNodeCollapsed) property of `SchedulerResource` to specify whether a parent resource node is initially displayed in an expanded or collapsed state. By default, the value is `false`, which displays the parent resource node along with its child resources.
 
 When `IsNodeCollapsed` is set to `true`, the child resources are hidden when the Scheduler is first loaded. Parent resource nodes that contain child resources display an expand/collapse icon before the resource name. Clicking the icon shows or hides the child resources.
 
@@ -1080,7 +1080,7 @@ public partial class MainPage : ContentPage
 
 ### Assign special time regions to hierarchical resources
 
-Special time regions can be displayed for specific resources in a hierarchical resource view by adding resource `Id` values to the `ResourceIds` collection of `SchedulerTimeRegion`. To display a special time region for a resource, add the `Id` of the corresponding child resource to the `ResourceIds` collection. The special time region is then shown only for that child resource. Since parent resource nodes are used to represent the hierarchy, special time regions can be applied only to child resources.
+Special time regions can be displayed for specific resources in a hierarchical resource view by adding resource `Id` values to the `ResourceIds` collection of [SchedulerTimeRegion](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimeRegion.html). To display a special time region for a resource, add the `Id` of the corresponding child resource to the `ResourceIds` collection. The special time region is then shown only for that child resource. Since parent resource nodes are used to represent the hierarchy, special time regions can be applied only to child resources.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -1218,7 +1218,7 @@ N> Horizontal resource grouping is supported only on `desktop` platforms (`Windo
 
 ### Vertical Resource Grouping
 
-The Scheduler supports vertical resource grouping for hierarchical resources in `TimelineDay`, `TimelineWeek`, `TimelineWorkWeek`, and `TimelineMonth` views on both `desktop` (`Windows` and `macOS`) and `mobile` (`Android` and `iOS`) platforms.
+The Scheduler supports vertical resource grouping for hierarchical resources in [TimelineDay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineDay), [TimelineWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWeek), [TimelineWorkWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWorkWeek), and [TimelineMonth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineMonth) views on both `desktop` (`Windows` and `macOS`) and `mobile` (`Android` and `iOS`) platforms.
 
 In this layout, resources are displayed vertically along the left side of the Scheduler, with the corresponding date and time slot cells displayed beside each resource row. Parent resources can be expanded or collapsed to show or hide their child resources. 
 
@@ -1703,7 +1703,7 @@ public partial class MainPage : ContentPage
 
 ## Resource header title
 
-The `HeaderTitle` property of [SchedulerResourceView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html) displays a title above the resource headers. It helps to label the resource section, for example, `Employees` or `Rooms`. The default value is `null`, and the title is not displayed.
+The [HeaderTitle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTitle) property of [SchedulerResourceView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html) displays a title above the resource headers. It helps to label the resource section, for example, `Employees` or `Rooms`. The default value is `null`, and the title is not displayed.
 
 The title is displayed in the timeline views (`TimelineDay`, `TimelineWeek`, `TimelineWorkWeek`, and `TimelineMonth`) and in the `Day`, `Week`, and `WorkWeek` views on `Windows` and `macOS`.
 
@@ -1742,7 +1742,7 @@ public partial class MainPage : ContentPage
 
 ### Customize header title appearance using style
 
-The text style and background of the title can be customized using the `HeaderTitleStyle` and `HeaderTitleBackground` properties. The default `HeaderTitleStyle` is font size `14` with text color `#1C1B1F`, and the default `HeaderTitleBackground` is transparent.
+The text style and background of the title can be customized using the [HeaderTitleStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTitleStyle) and [HeaderTitleBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTitleBackground) properties. The default `HeaderTitleStyle` is font size `14` with text color `#1C1B1F`, and the default `HeaderTitleBackground` is transparent.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="8 9 10 11 12 13 14 15" %}
@@ -1792,7 +1792,7 @@ public partial class MainPage : ContentPage
 
 ### Customize header title appearance using DataTemplate
 
-The title area can be fully customized using the `HeaderTitleTemplate` property. The `HeaderTitle` string is the `BindingContext` of the template.
+The title area can be fully customized using the [HeaderTitleTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTitleTemplate) property. The `HeaderTitle` string is the `BindingContext` of the template.
 
 N> When `HeaderTitleTemplate` is set, the default title text is not drawn, and `HeaderTitleStyle` and `HeaderTitleBackground` are not applied. Set the background inside the template.
 

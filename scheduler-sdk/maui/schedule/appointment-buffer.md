@@ -14,9 +14,9 @@ The [.NET MAUI Scheduler](https://www.syncfusion.com/maui-controls/maui-schedule
 
 ## Enable event buffer
 
-Set the `EnableBuffer` property to `true` to display the buffers. The default value is `false`. When it is `false`, the buffer values are preserved in the data but have no effect.
+Set the [EnableBuffer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_EnableBuffer) property to `true` to display the buffers. The default value is `false`. When it is `false`, the buffer values are preserved in the data but have no effect.
 
-Specify the buffer length in minutes using the `BufferBefore` and `BufferAfter`properties of the [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html). The default value of both is `0`.
+Specify the buffer length in minutes using the [BufferBefore](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html#Syncfusion_Maui_Scheduler_SchedulerAppointment_BufferBefore) and [BufferAfter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html#Syncfusion_Maui_Scheduler_SchedulerAppointment_BufferAfter) properties of the [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html). The default value of both is `0`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
@@ -72,7 +72,7 @@ this.Content = scheduler;
 ![Appointment-buffer-in-.NET-MAUI-SfScheduler](images/appointment-buffer/appointment-buffer.png)
 
 N>
-- The buffer is displayed in the `Day`, `Week`, `WorkWeek`, `TimelineDay`, `TimelineWeek`, and `TimelineWorkWeek` views, when the time scale is enabled. In other views, such as `Month` and `Agenda`, the buffer is not drawn but is still considered for overlap detection. All-day appointments do not have a buffer.
+- The buffer is displayed in the [Day](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Day), [Week](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Week), [WorkWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_WorkWeek), [TimelineDay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineDay), [TimelineWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWeek), and [TimelineWorkWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWorkWeek) views, when the time scale is enabled. In other views, such as [Month](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Month) and [Agenda](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Agenda), the buffer is not drawn but is still considered for overlap detection. All-day appointments do not have a buffer.
 - Negative values, or values greater than `1440` minutes (24 hours), are treated as `0`.
 
 ## Map buffer fields from a custom business object
@@ -123,7 +123,7 @@ public class Meeting
 
 ## Overlap detection with buffers
 
-When `AllowOverlap` is `false`, the scheduler compares appointments including their buffers. Two appointments conflict if their appointment times or buffers overlap. Appointments that are back-to-back, where one ends exactly when the next buffered range starts, do not conflict.
+When [AllowOverlap](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AllowOverlap) is `false`, the scheduler compares appointments including their buffers. Two appointments conflict if their appointment times or buffers overlap. Appointments that are back-to-back, where one ends exactly when the next buffered range starts, do not conflict.
 
 This is applied when the appointment is added or edited in the appointment editor, dragged and dropped, or resized. In the Day and Timeline views, appointments whose buffered ranges overlap are also arranged side by side.
 
@@ -143,18 +143,18 @@ When `EnableBuffer` is `true`, the built-in appointment editor shows **Buffer be
 
 ## Customize the buffer appearance
 
-By default, each buffer band is displayed as a lighter tone of the appointment background, next to the appointment. Use the `BufferTemplate` property to customize the content of the buffer bands, for example, to show an icon and the duration. The same template is used for both the before and after buffers.
+By default, each buffer band is displayed as a lighter tone of the appointment background, next to the appointment. Use the [BufferTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_BufferTemplate) property to customize the content of the buffer bands, for example, to show an icon and the duration. The same template is used for both the before and after buffers.
 
-The binding context of the template is `SchedulerBufferInfo`, which has the following properties.
+The binding context of the template is [SchedulerBufferInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html), which has the following properties.
 
 | Property | Description |
 |---|---|
-| `Appointment` | The appointment that owns the buffer. |
-| `Position` | Whether the buffer is `Before` or `After` the appointment `SchedulerBufferPosition`. |
-| `Duration` | The full length of the buffer. |
-| `StartTime` | The start time of the buffer. |
-| `EndTime` | The end time of the buffer. |
-| `Resource` | The resource of the lane in which the buffer is drawn in resource views; otherwise `null`. |
+| [Appointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_Appointment) | The appointment that owns the buffer. |
+| [Position](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_Position) | Whether the buffer is [Before](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferPosition.html#Syncfusion_Maui_Scheduler_SchedulerBufferPosition_Before) or [After](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferPosition.html#Syncfusion_Maui_Scheduler_SchedulerBufferPosition_After) the appointment [SchedulerBufferPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferPosition.html). |
+| [Duration](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_Duration) | The full length of the buffer. |
+| [StartTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_StartTime) | The start time of the buffer. |
+| [EndTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_EndTime) | The end time of the buffer. |
+| [Resource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_Resource) | The resource of the lane in which the buffer is drawn in resource views; otherwise `null`. |
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
