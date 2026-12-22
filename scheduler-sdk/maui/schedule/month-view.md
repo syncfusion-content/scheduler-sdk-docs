@@ -1361,7 +1361,7 @@ You can customize the month cell appearance by using the [CellTemplate](https://
 ![customize-month-cell-appearance-using-template-in-month-view-in-maui-scheduler](images/month-view/customize-month-cell-appearance-using-template-in-month-view-in-maui-scheduler.png)
 
 N>
-* The BindingContext of the `CellTemplate` is the `SchedulerMonthCellDetails.`
+* The BindingContext of the `CellTemplate` is the [SchedulerMonthCellDetails](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellDetails.html).
 
 ### Customize month cell appearance using DataTemplateSelector
 

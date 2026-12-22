@@ -252,7 +252,7 @@ Whenever a scheduler view is changed, the [SelectableDayPredicate](https://help.
 The [AppointmentDeleting](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentDeleting) event is raised when an appointment is being deleted through the DeleteAppointment method, by pressing the Delete key, or by using the appointment context menu's Delete option. The [AppointmentDeletingEventArgs](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.AppointmentDeletingEventArgs.html) provides information about the deletion operation.
 
 - Appointment : Retrieves the appointment being deleted.
-- RecurringAppointmentEditMode : Specifies the edit mode selected when deleting a recurring appointment. This value indicates whether the deletion applies to a single occurrence, or the entire series. For non-recurring appointments, the value is null.
+- [RecurringAppointmentEditMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.RecurringAppointmentEditMode.html) : Specifies the edit mode selected when deleting a recurring appointment. This value indicates whether the deletion applies to a single occurrence, or the entire series. For non-recurring appointments, the value is null.
 - Cancel : Set to `true` to prevent the appointment from being deleted.
 
 {% tabs %}

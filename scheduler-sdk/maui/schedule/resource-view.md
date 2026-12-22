@@ -805,7 +805,7 @@ The Scheduler supports displaying resources in a hierarchical structure, enablin
 
 ### Create hierarchical resources
 
-Use the `GroupId` property of SchedulerResource to create parent-child relationships between resources. Each resource must have a unique `Id`. To add a resource under a parent resource, set the child resource's `GroupId` to the `Id` of the parent resource.
+Use the [GroupId](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResource.html#Syncfusion_Maui_Scheduler_SchedulerResource_GroupId) property of [SchedulerResource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResource.html) to create parent-child relationships between resources. Each resource must have a unique `Id`. To add a resource under a parent resource, set the child resource's `GroupId` to the `Id` of the parent resource.
 
 In the following example, Team A, Team B, and Team C are parent resources, and their members are displayed as child resources under the corresponding team.
 
@@ -911,7 +911,7 @@ The Scheduler automatically creates the hierarchy based on the configured `Id` a
 
 ### Expand and collapse resource nodes
 
-Use the `IsNodeCollapsed` property of `SchedulerResource` to specify whether a parent resource node is initially displayed in an expanded or collapsed state. By default, the value is `false`, which displays the parent resource node along with its child resources.
+Use the [IsNodeCollapsed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResource.html#Syncfusion_Maui_Scheduler_SchedulerResource_IsNodeCollapsed) property of `SchedulerResource` to specify whether a parent resource node is initially displayed in an expanded or collapsed state. By default, the value is `false`, which displays the parent resource node along with its child resources.
 
 When `IsNodeCollapsed` is set to `true`, the child resources are hidden when the Scheduler is first loaded. Parent resource nodes that contain child resources display an expand/collapse icon before the resource name. Clicking the icon shows or hides the child resources.
 
