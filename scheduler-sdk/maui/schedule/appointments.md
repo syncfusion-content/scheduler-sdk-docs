@@ -1206,7 +1206,7 @@ The scheduler leaves a small gap between an appointment and the edge of the cell
 
 ### Cell right padding in day, week, and work week views
 
-The `CellRightPadding` property of [DaysView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_DaysView) sets the space between an appointment and the right edge of its cell in the `Day`, `Week`, and `WorkWeek` views. The default value is `-1`, which uses the built-in padding of the view (`10` for the `Day` view and `3` for the `Week` and `WorkWeek` views). Any other value replaces the built-in padding.
+The [CellRightPadding](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDaysView.html#Syncfusion_Maui_Scheduler_SchedulerDaysView_CellRightPadding) property of [DaysView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_DaysView) sets the space between an appointment and the right edge of its cell in the `Day`, `Week`, and `WorkWeek` views. The default value is `-1`, which uses the built-in padding of the view (`10` for the `Day` view and `3` for the `Week` and `WorkWeek` views). Any other value replaces the built-in padding.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
@@ -1230,7 +1230,7 @@ this.Scheduler.DaysView.CellRightPadding = 75;
 
 ### Cell bottom padding in timeline views
 
-The `CellBottomPadding` property of [TimelineView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_TimelineView) sets the space at the bottom of the appointments in the [TimelineDay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineDay), [TimelineWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWeek), [TimelineWorkWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWorkWeek), and [TimelineMonth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineMonth) views. The default value is `5`.
+The [CellBottomPadding](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTimelineView.html#Syncfusion_Maui_Scheduler_SchedulerTimelineView_CellBottomPadding) property of [TimelineView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_TimelineView) sets the space at the bottom of the appointments in the [TimelineDay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineDay), [TimelineWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWeek), [TimelineWorkWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWorkWeek), and [TimelineMonth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineMonth) views. The default value is `5`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}

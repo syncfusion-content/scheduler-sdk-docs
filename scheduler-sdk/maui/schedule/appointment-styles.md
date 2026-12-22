@@ -10,13 +10,13 @@ keywords : .net maui scheduler, .net maui scheduler appointment styles, .net mau
 
 # Appointment Styles in .NET MAUI SfScheduler
 
-The [.NET MAUI Scheduler](https://www.syncfusion.com/maui-controls/maui-scheduler) (SfScheduler) provides predefined appointment styles that change how appointments are painted in the scheduler views. Use the `AppointmentStyle` property to apply a style to all appointments with a single setting, without using templates.
+The [.NET MAUI Scheduler](https://www.syncfusion.com/maui-controls/maui-scheduler) (SfScheduler) provides predefined appointment styles that change how appointments are painted in the scheduler views. Use the [AppointmentStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentStyle) property to apply a style to all appointments with a single setting, without using templates.
 
-The style changes only how the appointment color is painted. The color, size, position, and tap area of the appointments do not change. The default value is `Default`, which keeps the appearance of earlier releases.
+The style changes only how the appointment color is painted. The color, size, position, and tap area of the appointments do not change. The default value is [Default](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentStyle.html#Syncfusion_Maui_Scheduler_SchedulerAppointmentStyle_Default), which keeps the appearance of earlier releases.
 
 ## Apply an appointment style
 
-Set the `AppointmentStyle` property to a value of the `SchedulerAppointmentStyle` enum.
+Set the `AppointmentStyle` property to a value of the [SchedulerAppointmentStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentStyle.html) enum.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -42,20 +42,20 @@ this.Content = scheduler;
 | Style | Appearance |
 |---|---|
 | `Default` | Unchanged rendering. |
-| `Filled` | Solid fill of the appointment color. |
-| `Tonal` | Light tint of the appointment color with bold text in a darker shade, rounded corners, and no border. |
-| `Bordered` | Solid fill with a thin border in a darker shade. |
-| `Outlined` | Transparent body with an outline in the appointment color. |
-| `Traced` | Very light tint with a thin border in a darker shade. |
-| `Indented` | Light tint with a thick bar at the leading edge. |
-| `Dashed` | Light tint with a dashed border around the whole appointment and rounded corners. |
-| `Rounded` | Light tint with fully rounded (pill) corners. |
+| [Filled](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentStyle.html#Syncfusion_Maui_Scheduler_SchedulerAppointmentStyle_Filled) | Solid fill of the appointment color. |
+| [Tonal](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentStyle.html#Syncfusion_Maui_Scheduler_SchedulerAppointmentStyle_Tonal) | Light tint of the appointment color with bold text in a darker shade, rounded corners, and no border. |
+| [Bordered](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentStyle.html#Syncfusion_Maui_Scheduler_SchedulerAppointmentStyle_Bordered) | Solid fill with a thin border in a darker shade. |
+| [Outlined](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentStyle.html#Syncfusion_Maui_Scheduler_SchedulerAppointmentStyle_Outlined) | Transparent body with an outline in the appointment color. |
+| [Traced](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentStyle.html#Syncfusion_Maui_Scheduler_SchedulerAppointmentStyle_Traced) | Very light tint with a thin border in a darker shade. |
+| [Indented](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentStyle.html#Syncfusion_Maui_Scheduler_SchedulerAppointmentStyle_Indented) | Light tint with a thick bar at the leading edge. |
+| [Dashed](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentStyle.html#Syncfusion_Maui_Scheduler_SchedulerAppointmentStyle_Dashed) | Light tint with a dashed border around the whole appointment and rounded corners. |
+| [Rounded](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentStyle.html#Syncfusion_Maui_Scheduler_SchedulerAppointmentStyle_Rounded) | Light tint with fully rounded (pill) corners. |
 
 ## Text appearance
 
 Styled appointments draw the subject vertically centered, with 8 px of padding at the start and end. If the `AppointmentTextStyle.FontSize` is not set, the text size is 14 (12 in appointments that are too short for it). An explicit font size is always used as set.
 
-The text color follows the selected style. To use a different color, set the `TextColor` of the [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html), which takes precedence over the style.
+The text color follows the selected style. To use a different color, set the [TextColor](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html#Syncfusion_Maui_Scheduler_SchedulerAppointment_TextColor) of the [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html), which takes precedence over the style.
 
 ## Drag and drop and resizing
 
@@ -72,6 +72,6 @@ The style applies to timed and all-day appointments in the following views:
 N> The following always use the `Default` appearance:
 * The Agenda view and the month inline panel.
 * Appointments that use an appointment template.
-* Appointments that have a `BufferBefore` or `BufferAfter` while `EnableBuffer` is `true`. This keeps the appointment and its buffer bands as one continuous block.
+* Appointments that have a [BufferBefore](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html#Syncfusion_Maui_Scheduler_SchedulerAppointment_BufferBefore) or [BufferAfter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html#Syncfusion_Maui_Scheduler_SchedulerAppointment_BufferAfter) while [EnableBuffer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_EnableBuffer) is `true`. This keeps the appointment and its buffer bands as one continuous block.
 
-N> When `AppointmentStyle` is not `Default`, it overrides the [AppointmentBorderStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentBorderStyle.html) and the `Stroke` of each appointment. An undefined value is treated as `Default`.
+N> When `AppointmentStyle` is not `Default`, it overrides the [AppointmentBorderStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentBorderStyle.html) and the [Stroke](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html#Syncfusion_Maui_Scheduler_SchedulerAppointment_Stroke) of each appointment. An undefined value is treated as `Default`.

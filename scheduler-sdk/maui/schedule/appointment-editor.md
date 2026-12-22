@@ -360,9 +360,9 @@ public partial class MainPage : ContentPage
 
 ## Appointment Editor Validation
 
-The Scheduler provides built-in validation support for the default appointment editor through the `EditorValidation` property of `SfScheduler`. You can use the `SchedulerAppointmentEditorValidation` class to validate appointment details before they are saved.
+The Scheduler provides built-in validation support for the default appointment editor through the [EditorValidation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_EditorValidation) property of `SfScheduler`. You can use the [SchedulerAppointmentEditorValidation](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentEditorValidation.html) class to validate appointment details before they are saved.
 
-Validation can be applied to the Subject, Location, and Description fields using the `SchedulerFieldValidationRule` class. The appointment editor also validates the selected start and end date/time values and prevents users from saving appointments with invalid date or time ranges.
+Validation can be applied to the Subject, Location, and Description fields using the [SchedulerFieldValidationRule](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerFieldValidationRule.html) class. The appointment editor also validates the selected start and end date/time values and prevents users from saving appointments with invalid date or time ranges.
 
 When validation fails, the editor displays an error message and highlights the corresponding field until the validation errors are resolved.
 
@@ -450,7 +450,7 @@ The `SchedulerFieldValidationRule` class provides the following validation optio
 
 #### Required field validation
 
-To require users to enter a value before saving an appointment, set the `IsRequired` property to `true`.
+To require users to enter a value before saving an appointment, set the [IsRequired](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerFieldValidationRule.html#Syncfusion_Maui_Scheduler_SchedulerFieldValidationRule_IsRequired) property to `true`.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -500,7 +500,7 @@ When the field is left empty, the editor displays an error message and prevents 
 
 #### Length validation
 
-Use the `MinLength` and `MaxLength` properties to restrict the number of characters that can be entered.
+Use the [MinLength](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerFieldValidationRule.html#Syncfusion_Maui_Scheduler_SchedulerFieldValidationRule_MinLength) and [MaxLength](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerFieldValidationRule.html#Syncfusion_Maui_Scheduler_SchedulerFieldValidationRule_MaxLength) properties to restrict the number of characters that can be entered.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -540,7 +540,7 @@ public partial class MainPage : ContentPage
 
 #### Pattern validation
 
-Input values can be validated against a regular expression by using the `RegexPattern` property.
+Input values can be validated against a regular expression by using the [RegexPattern](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerFieldValidationRule.html#Syncfusion_Maui_Scheduler_SchedulerFieldValidationRule_RegexPattern) property.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -659,13 +659,13 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-N> Appointment editor validation is not applicable when `AppointmentEditorTemplate` is used.
+N> Appointment editor validation is not applicable when [AppointmentEditorTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AppointmentEditorTemplate) is used.
 
 ## Customize the appointment editor using template
 
 The `AppointmentEditorTemplate` property of [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) allows you to replace the built-in appointment editor with your own content. The template is used for both adding and editing appointments. The default value is `null`, which displays the built-in editor.
 
-The binding context of the template is an `AppointmentEditorDetails` object, which has the following members.
+The binding context of the template is an [AppointmentEditorDetails](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.AppointmentEditorDetails.html) object, which has the following members.
 
 <table>
     <tr>

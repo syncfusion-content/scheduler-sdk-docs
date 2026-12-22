@@ -14,9 +14,9 @@ The [.NET MAUI Scheduler](https://www.syncfusion.com/maui-controls/maui-schedule
 
 ## Enable event buffer
 
-Set the `EnableBuffer` property to `true` to display the buffers. The default value is `false`. When it is `false`, the buffer values are preserved in the data but have no effect.
+Set the [EnableBuffer](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_EnableBuffer) property to `true` to display the buffers. The default value is `false`. When it is `false`, the buffer values are preserved in the data but have no effect.
 
-Specify the buffer length in minutes using the `BufferBefore` and `BufferAfter`properties of the [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html). The default value of both is `0`.
+Specify the buffer length in minutes using the [BufferBefore](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html#Syncfusion_Maui_Scheduler_SchedulerAppointment_BufferBefore) and [BufferAfter](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html#Syncfusion_Maui_Scheduler_SchedulerAppointment_BufferAfter)properties of the [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html). The default value of both is `0`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="3" %}
@@ -143,18 +143,18 @@ When `EnableBuffer` is `true`, the built-in appointment editor shows **Buffer be
 
 ## Customize the buffer appearance
 
-By default, each buffer band is displayed as a lighter tone of the appointment background, next to the appointment. Use the `BufferTemplate` property to customize the content of the buffer bands, for example, to show an icon and the duration. The same template is used for both the before and after buffers.
+By default, each buffer band is displayed as a lighter tone of the appointment background, next to the appointment. Use the [BufferTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_BufferTemplate) property to customize the content of the buffer bands, for example, to show an icon and the duration. The same template is used for both the before and after buffers.
 
-The binding context of the template is `SchedulerBufferInfo`, which has the following properties.
+The binding context of the template is [SchedulerBufferInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html), which has the following properties.
 
 | Property | Description |
 |---|---|
-| `Appointment` | The appointment that owns the buffer. |
-| `Position` | Whether the buffer is `Before` or `After` the appointment `SchedulerBufferPosition`. |
-| `Duration` | The full length of the buffer. |
-| `StartTime` | The start time of the buffer. |
-| `EndTime` | The end time of the buffer. |
-| `Resource` | The resource of the lane in which the buffer is drawn in resource views; otherwise `null`. |
+| [Appointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_Appointment) | The appointment that owns the buffer. |
+| [Position](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_Position) | Whether the buffer is [Before](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferPosition.html#Syncfusion_Maui_Scheduler_SchedulerBufferPosition_Before) or [After](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferPosition.html#Syncfusion_Maui_Scheduler_SchedulerBufferPosition_After) the appointment [SchedulerBufferPosition](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferPosition.html). |
+| [Duration](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_Duration) | The full length of the buffer. |
+| [StartTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_StartTime) | The start time of the buffer. |
+| [EndTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_EndTime) | The end time of the buffer. |
+| [Resource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerBufferInfo.html#Syncfusion_Maui_Scheduler_SchedulerBufferInfo_Resource) | The resource of the lane in which the buffer is drawn in resource views; otherwise `null`. |
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

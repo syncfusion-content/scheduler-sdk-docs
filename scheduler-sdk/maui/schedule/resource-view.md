@@ -1703,7 +1703,7 @@ public partial class MainPage : ContentPage
 
 ## Resource header title
 
-The `HeaderTitle` property of [SchedulerResourceView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html) displays a title above the resource headers. It helps to label the resource section, for example, `Employees` or `Rooms`. The default value is `null`, and the title is not displayed.
+The [HeaderTitle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTitle) property of [SchedulerResourceView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html) displays a title above the resource headers. It helps to label the resource section, for example, `Employees` or `Rooms`. The default value is `null`, and the title is not displayed.
 
 The title is displayed in the timeline views (`TimelineDay`, `TimelineWeek`, `TimelineWorkWeek`, and `TimelineMonth`) and in the `Day`, `Week`, and `WorkWeek` views on `Windows` and `macOS`.
 
@@ -1742,7 +1742,7 @@ public partial class MainPage : ContentPage
 
 ### Customize header title appearance using style
 
-The text style and background of the title can be customized using the `HeaderTitleStyle` and `HeaderTitleBackground` properties. The default `HeaderTitleStyle` is font size `14` with text color `#1C1B1F`, and the default `HeaderTitleBackground` is transparent.
+The text style and background of the title can be customized using the [HeaderTitleStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTitleStyle) and [HeaderTitleBackground](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTitleBackground) properties. The default `HeaderTitleStyle` is font size `14` with text color `#1C1B1F`, and the default `HeaderTitleBackground` is transparent.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="8 9 10 11 12 13 14 15" %}
@@ -1792,7 +1792,7 @@ public partial class MainPage : ContentPage
 
 ### Customize header title appearance using DataTemplate
 
-The title area can be fully customized using the `HeaderTitleTemplate` property. The `HeaderTitle` string is the `BindingContext` of the template.
+The title area can be fully customized using the [HeaderTitleTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTitleTemplate) property. The `HeaderTitle` string is the `BindingContext` of the template.
 
 N> When `HeaderTitleTemplate` is set, the default title text is not drawn, and `HeaderTitleStyle` and `HeaderTitleBackground` are not applied. Set the background inside the template.
 

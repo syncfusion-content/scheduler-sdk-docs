@@ -337,7 +337,7 @@ public partial class MainPage : ContentPage
 
 ### Customize Allowed Views Order
 
-By default, Scheduler displays the allowed view buttons in the order defined by the [SchedulerViews](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViews.html) enumeration. Use the `AllowedViewOrder` property to customize the order of views displayed in the header and allowed views dropdown menu.
+By default, Scheduler displays the allowed view buttons in the order defined by the [SchedulerViews](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerViews.html) enumeration. Use the [AllowedViewOrder](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_AllowedViewOrder) property to customize the order of views displayed in the header and allowed views dropdown menu.
 
 The `AllowedViewOrder` property is of type `IList<SchedulerViews>`, which allows you to specify the desired sequence of views.
 
