@@ -320,7 +320,7 @@ public partial class MainPage : ContentPage
 
 ![Resource Grouping By Date in Days View in .NET MAUI Scheduler.](images/resource-view/group-resources-by-date-in-days-view-in-net-maui-scheduler.png)
 
-N> In the `Day`, `Week`, and `WorkWeek` views, **grouping resources by date is supported**. However, in the `Month` view, **grouping resources by date is not supported**. When the [ResourceGroupType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_ResourceGroupType) is set to `Date` while the `View` is `Month`, the scheduler automatically renders resources based on `ResourceGroupType` as `Resource` only.
+N> In the [Day](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Day), [Week](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Week), and [WorkWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_WorkWeek) views, **grouping resources by date is supported**. However, in the `Month` view, **grouping resources by date is not supported**. When the [ResourceGroupType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_ResourceGroupType) is set to `Date` while the `View` is `Month`, the scheduler automatically renders resources based on `ResourceGroupType` as `Resource` only.
 
 ## Adaptive resource grouping
 
@@ -1218,7 +1218,7 @@ N> Horizontal resource grouping is supported only on `desktop` platforms (`Windo
 
 ### Vertical Resource Grouping
 
-The Scheduler supports vertical resource grouping for hierarchical resources in `TimelineDay`, `TimelineWeek`, `TimelineWorkWeek`, and `TimelineMonth` views on both `desktop` (`Windows` and `macOS`) and `mobile` (`Android` and `iOS`) platforms.
+The Scheduler supports vertical resource grouping for hierarchical resources in [TimelineDay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineDay), [TimelineWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWeek), [TimelineWorkWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWorkWeek), and [TimelineMonth](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineMonth) views on both `desktop` (`Windows` and `macOS`) and `mobile` (`Android` and `iOS`) platforms.
 
 In this layout, resources are displayed vertically along the left side of the Scheduler, with the corresponding date and time slot cells displayed beside each resource row. Parent resources can be expanded or collapsed to show or hide their child resources. 
 

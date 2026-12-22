@@ -277,7 +277,7 @@ public partial class MainPage : ContentPage
 ![flexible-working-hours-in-maui-scheduler](images/timeline-views/flexible-working-hours-in-maui-scheduler.png)
 
 N>
-* The `NonWorkingDays` property is applicable only for `workWeek`, `TimelineWorkWeek`, and `TimelineMonth` views, and is not applicable for the remaining views.
+* The `NonWorkingDays` property is applicable only for `workWeek`, [TimelineWorkWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWorkWeek), and `TimelineMonth` views, and is not applicable for the remaining views.
 * No need to specify the decimal point values for `StartHour` and `EndHour` if you do not want to set the minutes.
 * The number of time slots will be calculated based on the total minutes of a day and time interval (total minutes of a day ((start hour - end hour) * 60) / time interval).
 * If a custom timeInterval is given, then the number of time slots calculated based on the given `TimeInterval` should result in an integer value (total minutes % timeInterval = 0), otherwise the next immediate time interval that results in an integer value when dividing total minutes of a day will be considered. For example, if TimeInterval=2 Hours 15 minutes and total minutes = 1440 (24 Hours per day), then the `TimeInterval` will be changed to '144' (1440%144=0) by considering (total minutes % TimeInterval = 0), and it will return an integer value for time slots rendering.
@@ -287,7 +287,7 @@ N> [View sample in GitHub](https://github.com/SyncfusionExamples/maui-scheduler-
 
 ## Major and minor ticks in Timeline view
 
-The Scheduler supports displaying minor ticks in `TimelineDay`, `TimelineWeek`, and `TimelineWorkWeek` views to provide a more detailed timescale representation. Minor ticks are displayed between major time slots, making it easier to identify and work with shorter scheduling intervals.
+The Scheduler supports displaying minor ticks in [TimelineDay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineDay), [TimelineWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_TimelineWeek), and `TimelineWorkWeek` views to provide a more detailed timescale representation. Minor ticks are displayed between major time slots, making it easier to identify and work with shorter scheduling intervals.
 
 You can customize the time slot subdivisions, the time format of minor tick labels, and the appearance of minor tick text to match your application's requirements.
 

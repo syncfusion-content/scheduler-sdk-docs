@@ -335,7 +335,7 @@ public partial class MainPage : ContentPage
 
 ## Show or hide the all-day panel
 
-The [ShowAllDay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDaysView.html#Syncfusion_Maui_Scheduler_SchedulerDaysView_ShowAllDay) property of [DaysView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDaysView.html) in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) controls the visibility of the all-day panel in the `Day`, `Week`, and `WorkWeek` views. The default value is `true`.
+The [ShowAllDay](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDaysView.html#Syncfusion_Maui_Scheduler_SchedulerDaysView_ShowAllDay) property of [DaysView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerDaysView.html) in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) controls the visibility of the all-day panel in the [Day](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Day), [Week](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Week), and [WorkWeek](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_WorkWeek) views. The default value is `true`.
 
 When it is set to `false`, the all-day panel, its selection area, and the expander icon are removed, and the time slots use the freed space.
 
@@ -357,7 +357,7 @@ this.Scheduler.DaysView.ShowAllDay = false;
 {% endhighlight %}
 {% endtabs %}
 
-N> When the all-day section is hidden, all-day and spanned appointments are not displayed in the `Day`, `Week`, and `WorkWeek` views. The appointments are not removed from the data source and are still displayed in the other views. The property does not affect the `Month`, `Timeline`, and `Agenda` views.
+N> When the all-day section is hidden, all-day and spanned appointments are not displayed in the `Day`, `Week`, and `WorkWeek` views. The appointments are not removed from the data source and are still displayed in the other views. The property does not affect the [Month](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Month), `Timeline`, and [Agenda](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerView.html#Syncfusion_Maui_Scheduler_SchedulerView_Agenda) views.
 
 ## Display spanned appointments in time slots
 
