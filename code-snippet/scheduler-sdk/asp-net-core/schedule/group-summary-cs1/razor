@@ -1,0 +1,33 @@
+@using Syncfusion.EJ2.Schedule
+
+@(Html.EJS().Schedule("schedule")
+    .Width("100%")
+    .Height("600px")
+    .SelectedDate(DateTime.Today)
+    .CurrentView(View.TimelineWeek)
+    .Views(view => {
+        view.Option(View.TimelineWeek).Add();
+    })
+    .Group(group => group.Resources(ViewBag.ResourceNames))
+    .Resources(res => {
+        res.DataSource(ViewBag.Buildings).Field("BuildingId").Title("Building").Name("Buildings").TextField("text").IdField("id").Add();
+        res.DataSource(ViewBag.Rooms).Field("RoomId").Title("Room").Name("Rooms").TextField("text").IdField("id").GroupIDField("buildingId").Add();
+    })
+    .EventSettings(e => e.DataSource(ViewBag.datasource))
+    .GroupSummary(gs => gs.Enable(true).Resources(ViewBag.SummaryResources).CellUnit(SummaryCellUnit.Hour).Template("<strong class='group-summary-template'>${eventData.length} events</strong>"))
+    .SummaryRow(sr => sr.Enable(true).CellUnit(SummaryCellUnit.Date))
+    .SummaryColumn(sc => sc.Enable(true))
+    .RenderSummaryCell("onRenderSummaryCell")
+    .Render()
+)
+
+<script type="text/javascript">
+    function onRenderSummaryCell(args) {
+        if (args.renderType === 'SummaryRow' ||
+            args.renderType === 'SummaryColumn' ||
+            args.renderType === 'SummaryTotal') {
+            var count = args.eventData ? args.eventData.length : 0;
+            args.text = count + ' events';
+        }
+    }
+</script>
