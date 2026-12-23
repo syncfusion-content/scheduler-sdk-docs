@@ -1,10 +1,9 @@
 ---
 layout: post
-title: Open datepicker popup on input click in TypeScript Datepicker control | Syncfusion
+title: How to open popup on click in TypeScript Datepicker control | Syncfusion
 description: Learn here all about Open datepicker popup on input click in Syncfusion TypeScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Open datepicker popup on input click 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

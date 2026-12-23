@@ -4,7 +4,6 @@ title: Date range in TypeScript Datepicker control | Syncfusion
 description: Learn here all about Date range in Syncfusion TypeScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Date range 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

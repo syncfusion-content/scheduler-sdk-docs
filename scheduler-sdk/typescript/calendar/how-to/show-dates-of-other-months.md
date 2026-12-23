@@ -4,7 +4,6 @@ title: Show dates of other months in TypeScript Calendar control | Syncfusion
 description: Learn here all about Show dates of other months in Syncfusion TypeScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Show dates of other months 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

@@ -1,10 +1,9 @@
 ---
 layout: post
-title: Customize the datepicker day header in TypeScript Datepicker control | Syncfusion
+title: Customize day header in TypeScript Datepicker control | Syncfusion
 description: Learn here all about Customize the datepicker day header in Syncfusion TypeScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customize the datepicker day header 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

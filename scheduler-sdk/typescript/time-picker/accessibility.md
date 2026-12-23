@@ -4,7 +4,6 @@ title: Accessibility in TypeScript Timepicker control | Syncfusion
 description: Learn here all about Accessibility in Syncfusion TypeScript Timepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Accessibility 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

@@ -4,7 +4,6 @@ title: Time range in JavaScript Timepicker control | Syncfusion
 description: Learn here all about Time range in Syncfusion JavaScript Timepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Time range 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

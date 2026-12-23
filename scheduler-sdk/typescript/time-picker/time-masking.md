@@ -4,7 +4,6 @@ title: Time masking in TypeScript Timepicker control | Syncfusion
 description: Learn here all about Time masking in Syncfusion TypeScript Timepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Time masking 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -15,14 +14,14 @@ TimePicker has `enableMask` property that provides the option to enable the buil
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/mask-module-cs2/index.ts %}
+{% include code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs2/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/mask-module-cs2/index.html %}
+{% include code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs2/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/mask-module-cs2" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs2" %}
 
 The mask pattern is defined based on the provided time format to the component. If the format is not specified, the mask pattern is formed based on the default format of the current culture.
 

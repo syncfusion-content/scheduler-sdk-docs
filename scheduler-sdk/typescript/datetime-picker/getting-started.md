@@ -4,7 +4,6 @@ title: Getting started | Syncfusion
 description:  Checkout and learn about Getting started with TypeScript Datetimepicker control of Syncfusion Essential JS 2 and more details.
 platform: scheduler-sdk
 control: Getting started 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

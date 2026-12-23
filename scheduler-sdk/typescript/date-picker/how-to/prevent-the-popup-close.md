@@ -4,7 +4,6 @@ title: Prevent the popup close in TypeScript Datepicker control | Syncfusion
 description: Learn here all about Prevent the popup close in Syncfusion TypeScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Prevent the popup close 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

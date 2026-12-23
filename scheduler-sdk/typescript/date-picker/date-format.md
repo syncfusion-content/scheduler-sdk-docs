@@ -4,7 +4,6 @@ title: Date format in TypeScript Datepicker control | Syncfusion
 description: Learn here all about Date format in Syncfusion TypeScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Date format 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -13,7 +12,7 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 Date format is a way of representing the date value in different string format in the textbox.
 
-By default, the DatePicker's format is based on the culture. You can also set the own custom format by using the [`format`](../api/datepicker/#format) property.
+By default, the DatePicker's format is based on the culture. You can also set the own custom format by using the [`format`](../api/datepicker#format) property.
 
 > Once the date format property has been defined it will be common to all the cultures.
 

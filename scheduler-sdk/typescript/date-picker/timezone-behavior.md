@@ -4,12 +4,11 @@ title: Timezone Behavior in TypeScript Datepicker | Syncfusion
 description: Learn here all about Timezone Behavior in Syncfusion TypeScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Timezone Behavior 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
 
-# Timezone Behavior in DatePicker Control
+# Timezone Behavior in TypeScript DatePicker Control
 
 The DatePicker component displays and maintains the selected date value based on the client system’s current time zone. When a user selects a value, it is stored and rendered using the local time zone of the system at the time of selection. This ensures that the value remains consistent and predictable during user interaction.
 

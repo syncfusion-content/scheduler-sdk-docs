@@ -1,10 +1,9 @@
 ---
 layout: post
-title: Customization using cssclass in TypeScript Daterangepicker control | Syncfusion
+title:  Apply CSSClass in TypeScript Daterangepicker control | Syncfusion
 description: Learn here all about Customization using cssclass in Syncfusion TypeScript Daterangepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customization using cssclass 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

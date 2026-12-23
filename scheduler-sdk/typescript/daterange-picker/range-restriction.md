@@ -4,7 +4,6 @@ title: Range restriction in TypeScript Daterangepicker control | Syncfusion
 description: Learn here all about Range restriction in Syncfusion TypeScript Daterangepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Range restriction 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

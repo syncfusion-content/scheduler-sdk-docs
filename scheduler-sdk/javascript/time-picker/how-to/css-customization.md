@@ -4,7 +4,6 @@ title: Css customization in JavaScript Timepicker control | Syncfusion
 description: Learn here all about Css customization in Syncfusion JavaScript Timepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Css customization 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

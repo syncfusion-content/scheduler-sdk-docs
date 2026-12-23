@@ -4,7 +4,6 @@ title: Customization in JavaScript Datetimepicker control | Syncfusion
 description: Learn here all about Customization in Syncfusion JavaScript Datetimepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customization 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

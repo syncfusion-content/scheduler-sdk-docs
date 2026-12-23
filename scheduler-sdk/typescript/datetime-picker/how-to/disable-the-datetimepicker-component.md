@@ -1,17 +1,16 @@
 ---
 layout: post
-title: Disable the datetimepicker component in TypeScript Datetimepicker control | Syncfusion
+title: How to disable it in  TypeScript Datetimepicker control | Syncfusion
 description: Learn here all about Disable the datetimepicker component in Syncfusion TypeScript Datetimepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Disable the datetimepicker component 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
 
-# Disable the datetimepicker component in TypeScript Datetimepicker control
+# How to disable it in TypeScript Datetimepicker control
 
-To disable the DateTimePicker, use its [`enable`](../../api/datetimepicker/#enabled) property to `false`.
+To disable the DateTimePicker, use its [`enable`](../../api/datetimepicker#enabled) property to `false`.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}

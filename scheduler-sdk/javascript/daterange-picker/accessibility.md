@@ -4,7 +4,6 @@ title: Accessibility in JavaScript Daterangepicker control | Syncfusion
 description: Learn here all about Accessibility in Syncfusion JavaScript Daterangepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Accessibility 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -43,7 +42,7 @@ The accessibility compliance for the DateRangePicker component is outlined below
 
 The web accessibility makes web content and web applications more accessible for people with disabilities. It especially helps in dynamic content change and development of advanced user interface controls with AJAX, HTML, JavaScript, and related technologies. DateRangePicker provides built-in compliance with [WAI-ARIA](http://www.w3.org/WAI/PF/aria-practices) specifications. WAI-ARIA support is achieved through the attributes like `aria-expanded`, `aria-disabled`, and `aria-activedescendant` applied as an input element.
 
-To know about the accessibility of Calendar, refer to the Calendar's [Accessibility](../calendar/accessibility/) section.
+To know about the accessibility of Calendar, refer to the Calendar's [Accessibility](../calendar/accessibility) section.
 
 It helps people with disabilities by providing information about the widget for assistive technology in the screen readers. DateRangePicker component contains grid role and grid cell for each day cell.
 

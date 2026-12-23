@@ -1,15 +1,14 @@
 ---
 layout: post
-title: Customize the daterangepicker day header in TypeScript Daterangepicker control | Syncfusion
+title: Set day header in TypeScript Daterangepicker control | Syncfusion
 description: Learn here all about Customize the daterangepicker day header in Syncfusion TypeScript Daterangepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customize the daterangepicker day header 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
 
-# Customize the daterangepicker day header in TypeScript Daterangepicker control
+# How to set day header in TypeScript Daterangepicker control
 
 You can change the format of the day that to be displayed in header using [`dayHeaderFormat`](../../api/daterangepicker#dayheaderformat) property. By default, the format is `Short`.
 

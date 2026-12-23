@@ -1,10 +1,9 @@
 ---
 layout: post
-title: Select a sequence of dates in calendar in TypeScript Calendar control | Syncfusion
+title: How to select a sequence in TypeScript Calendar control | Syncfusion
 description: Learn here all about Select a sequence of dates in calendar in Syncfusion TypeScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Select a sequence of dates in calendar 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

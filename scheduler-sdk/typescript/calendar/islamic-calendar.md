@@ -4,7 +4,6 @@ title: Islamic calendar in TypeScript Calendar control | Syncfusion
 description: Learn here all about Islamic calendar in Syncfusion TypeScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Islamic calendar 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

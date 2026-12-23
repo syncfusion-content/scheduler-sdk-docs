@@ -4,7 +4,6 @@ title: Strict mode in TypeScript Timepicker control | Syncfusion
 description: Learn here all about Strict mode in Syncfusion TypeScript Timepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Strict mode 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

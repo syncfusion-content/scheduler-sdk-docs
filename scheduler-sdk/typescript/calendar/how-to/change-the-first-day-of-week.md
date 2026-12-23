@@ -1,15 +1,14 @@
 ---
 layout: post
-title: Change the first day of week in TypeScript Calendar control | Syncfusion
+title: Change the first day in TypeScript Calendar control | Syncfusion
 description: Learn here all about Change the first day of week in Syncfusion TypeScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Change the first day of week 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
 
-# Change the first day of week in TypeScript Calendar control
+# Change first day of week in TypeScript Calendar
 
 The Calendar provides an option to change the first day of the week by using the [`firstDayOfWeek`](../../api/calendar#firstdayofweek) property. Generally, the day of the week starts from 0 (Sunday) and ends with 6 (Saturday).
 

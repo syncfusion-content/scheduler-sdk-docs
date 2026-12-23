@@ -4,7 +4,6 @@ title: Globalization in JavaScript Datepicker control | Syncfusion
 description: Learn here all about Globalization in Syncfusion JavaScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Globalization 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -111,7 +110,7 @@ L10n.load({
 });
 ```
 
-* Set the culture by using the [`locale`](../api/datepicker/#locale) property. The below code example, initialize the DatePicker component in `German` culture with corresponding localized text.
+* Set the culture by using the [`locale`](../api/datepicker#locale) property. The below code example, initialize the DatePicker component in `German` culture with corresponding localized text.
 
 ```ts
 //Load the L10n from ej2-base
@@ -150,7 +149,7 @@ The following example demonstrates the DatePicker in `German` culture.
 ## Right-To-Left
 
 The DatePicker supports right-to-left functionality for languages like Arabic, Hebrew to displays the text in the right-to-left direction. Use
-[`enableRtl`](../api/datepicker/#enablertl) property to set the RTL direction.
+[`enableRtl`](../api/datepicker#enablertl) property to set the RTL direction.
 
 ```ts
 
@@ -188,7 +187,7 @@ datepickerobject.appendTo('#element');
 ```
 
 The below code example demonstrates the DatePicker component in `Hebrew` culture and also explains how to set the localized text to
-the placeholder using `load` method of [L10n](../api/base/l10n/#load) class.
+the placeholder using `load` method of [L10n](../api/base/l10n#load) class.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}

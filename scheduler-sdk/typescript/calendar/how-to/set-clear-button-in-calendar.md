@@ -1,10 +1,9 @@
 ---
 layout: post
-title: Set clear button in calendar in TypeScript Calendar control | Syncfusion
+title:  How to set a clear button in TypeScript Calendar control | Syncfusion
 description: Learn here all about Set clear button in calendar in Syncfusion TypeScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Set clear button in calendar 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

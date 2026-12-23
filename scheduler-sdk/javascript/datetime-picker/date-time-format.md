@@ -4,7 +4,6 @@ title: Date time format in JavaScript Datetimepicker control | Syncfusion
 description: Learn here all about Date time format in Syncfusion JavaScript Datetimepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Date time format 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -17,7 +16,7 @@ By default, the DateTimePicker's format is based on the culture. You can also se
 
 > Once the format property has been defined it will be common to all the cultures.
 
-To know more about the date format standards, refer to the [Internationalization Date Time Format](http://ej2.syncfusion.com/documentation/base/internationalization/) section.
+To know more about the date format standards, refer to the [Internationalization Date Time Format](http://ej2.syncfusion.com/documentation/base/internationalization) section.
 
 The following example demonstrates the DateTimePicker with the custom format (`yyyy-MM-dd hh:mm`).
 

@@ -1,10 +1,9 @@
 ---
 layout: post
-title: Render the calendar with week numbers in TypeScript Calendar control | Syncfusion
+title: How to show week numbers in TypeScript Calendar control | Syncfusion
 description: Learn here all about Render the calendar with week numbers in Syncfusion TypeScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Render the calendar with week numbers 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

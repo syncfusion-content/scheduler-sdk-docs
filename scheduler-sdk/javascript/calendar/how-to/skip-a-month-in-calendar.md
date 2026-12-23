@@ -4,7 +4,6 @@ title: Skip a month in calendar in JavaScript Calendar control | Syncfusion
 description: Learn here all about Skip a month in calendar in Syncfusion JavaScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Skip a month in calendar 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

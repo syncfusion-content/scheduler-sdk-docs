@@ -1,10 +1,9 @@
 ---
 layout: post
-title: Disabled the datepicker component in TypeScript Datepicker control | Syncfusion
+title:  How to disable component in TypeScript Datepicker control | Syncfusion
 description: Learn here all about Disabled the datepicker component in Syncfusion TypeScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Disabled the datepicker component 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

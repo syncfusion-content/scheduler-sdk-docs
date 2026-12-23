@@ -1,15 +1,14 @@
 ---
 layout: post
-title: Search Navigation in ##Platform_Name## DatePicker | Syncfusion
-description: Navigate the ##Platform_Name## DatePicker to a typed date with enableSearchNavigation, and set the delay with searchNavigationDelay.
+title: Search Navigation in TypeScript DatePicker | Syncfusion
+description: Navigate the TypeScript DatePicker to a typed date with enableSearchNavigation, and set the delay with searchNavigationDelay.
 platform: ej2-javascript
 control: Search navigation
-publishingplatform: ##Platform_Name##
 documentation: ug
-domainurl: ##DomainURL##
+domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
 
-# Search Navigation in ##Platform_Name## DatePicker
+# Search Navigation in TypeScript DatePicker
 
 The DatePicker has the `enableSearchNavigation` property, which allows entering a date directly into the input and instantly navigating the calendar popup to the corresponding date based on the configured display or input formats. This eliminates the need to manually navigate through months or years, making it much faster to locate distant dates. The value is committed only when Enter is pressed or a date is selected from the calendar.
 
@@ -24,7 +23,7 @@ The following example demonstrates the DatePicker with enable search navigation.
 {% include code-snippet/scheduler-sdk/typescript/date-picker/search-navigation-cs1/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/search-navigation-cs1/ts/index.html %}
+{% include code-snippet/scheduler-sdk/typescript/date-picker/search-navigation-cs1/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

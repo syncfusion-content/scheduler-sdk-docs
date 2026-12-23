@@ -4,7 +4,6 @@ title: Date time masking in JavaScript Datetimepicker control | Syncfusion
 description: Learn here all about Date time masking in Syncfusion JavaScript Datetimepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Date time masking 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

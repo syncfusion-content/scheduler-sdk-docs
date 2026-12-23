@@ -1,10 +1,9 @@
 ---
 layout: post
-title: Change the first day of week in JavaScript Calendar control | Syncfusion
+title: How to change first day in JavaScript Calendar control | Syncfusion
 description: Learn here all about Change the first day of week in Syncfusion JavaScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Change the first day of week 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

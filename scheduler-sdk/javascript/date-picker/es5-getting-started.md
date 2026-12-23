@@ -4,7 +4,6 @@ title: Getting started with JavaScript Datepicker control | Syncfusion
 description:  Checkout and learn about Es5 getting started with JavaScript Datepicker control of Syncfusion Essential JS 2 and more details.
 platform: scheduler-sdk
 control: Es5 getting started 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -106,14 +105,14 @@ DatePicker. Here you can able to select a date within a range from 9th to 15th.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
-{% include code-snippet/datepicker/getting-started-cs10/index.js %}
+{% include code-snippet/scheduler-sdk/javascript/datepicker/getting-started-cs10/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/datepicker/getting-started-cs10/index.html %}
+{% include code-snippet/scheduler-sdk/javascript/datepicker/getting-started-cs10/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
-{% previewsample "page.domainurl/code-snippet/datepicker/getting-started-cs10" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datepicker/getting-started-cs10" %}
 
 N> The DatePicker component follows a **commit-on-Enter/focus-out** scenario. The underlying [value](https://ej2.syncfusion.com/javascript/documentation/api/datepicker/index-default#value) is updated only when the user commits the edit by pressing **Enter** or moving focus away (**blur**). The [refresh](https://ej2.syncfusion.com/javascript/documentation/api/datepicker/index-default#refresh) method rebuilds the component using the **last committed value**. If `refresh` is invoked—either directly or indirectly via ResizeObserver callbacks, layout shifts, or dynamic validation updates—while the user is actively typing, uncommitted input is discarded and restored to the previous committed value.
 

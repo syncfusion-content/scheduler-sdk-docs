@@ -4,7 +4,6 @@ title: Date views in TypeScript Datepicker control | Syncfusion
 description: Learn here all about Date views in Syncfusion TypeScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Date views 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -55,4 +54,4 @@ The following example demonstrates how to create a DatePicker that allows users 
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs5" %}
 
-> To know more about Calendar views refer the Calendar's [Calendar Views](../calendar/calendar-views/) section.
+> To know more about Calendar views refer the Calendar's [Calendar Views](../calendar/calendar-views) section.

@@ -4,7 +4,6 @@ title: Customization in TypeScript Daterangepicker control | Syncfusion
 description: Learn here all about Customization in Syncfusion TypeScript Daterangepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customization 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -32,7 +31,7 @@ The following example disables the weekends of every month by using `renderDayCe
 
 ## Preset Ranges
 
-DateRangePicker provides an option to set the predefined ranges via [`presets`](../api/daterangepicker/#presets) property with the corresponding label. This property will accept the values in the order of label, start date (date object), end date (date object), and append these ranges to the presets pop-up for quick selection. In the following sample, you can easily choose the frequently used range options from the list of ranges.
+DateRangePicker provides an option to set the predefined ranges via [`presets`](../api/daterangepicker#presets) property with the corresponding label. This property will accept the values in the order of label, start date (date object), end date (date object), and append these ranges to the presets pop-up for quick selection. In the following sample, you can easily choose the frequently used range options from the list of ranges.
 
 {% tabs %}
 {% highlight ts tabtitle="index.ts" %}

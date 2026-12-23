@@ -4,7 +4,6 @@ title: Getting started with JavaScript Calendar control | Syncfusion
 description:  Checkout and learn about Es5 getting started with JavaScript Calendar control of Syncfusion Essential JS 2 and more details.
 platform: scheduler-sdk
 control: Es5 getting started 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -106,14 +105,15 @@ Here the Calendar allows you to select a date within the range from 9th to 15th.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
-{% include code-snippet/calendar/getting-started-cs9/index.js %}
+{% include  code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs9/index.js %}
+
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/calendar/getting-started-cs9/index.html %}
+{% include code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs9/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
-{% previewsample "page.domainurl/code-snippet/calendar/getting-started-cs9" %}
+{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs9" %}
 
 N> The Calendar component follows a **commit-on-Enter/focus-out** scenario. The underlying [value](https://ej2.syncfusion.com/javascript/documentation/api/calendar/index-default#value) is updated only when the user commits the edit by pressing **Enter** or moving focus away (**blur**). The [refresh](https://ej2.syncfusion.com/javascript/documentation/api/calendar/index-default#refresh) method rebuilds the component using the **last committed value**. If `refresh` is invoked—either directly or indirectly via ResizeObserver callbacks, layout shifts, or dynamic validation updates—while the user is actively typing, uncommitted input is discarded and restored to the previous committed value.
 

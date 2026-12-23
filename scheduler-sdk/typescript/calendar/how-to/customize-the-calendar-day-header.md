@@ -1,10 +1,9 @@
 ---
 layout: post
-title: Customize the calendar day header in TypeScript Calendar control | Syncfusion
+title: Customize day header in TypeScript Calendar control | Syncfusion
 description: Learn here all about Customize the calendar day header in Syncfusion TypeScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customize the calendar day header 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

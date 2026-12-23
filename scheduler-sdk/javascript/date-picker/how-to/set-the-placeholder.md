@@ -4,7 +4,6 @@ title: Set the placeholder in JavaScript Datepicker control | Syncfusion
 description: Learn here all about Set the placeholder in Syncfusion JavaScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Set the placeholder 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
