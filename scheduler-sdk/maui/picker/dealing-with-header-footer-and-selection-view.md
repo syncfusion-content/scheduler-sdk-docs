@@ -570,3 +570,5 @@ this.Content = picker;
 {% endtabs %}
 
    ![Selected item customization in .NET MAUI Picker.](images/custom-views/maui-picker-selected-item-customization.png)
+
+N> The selection view customization does not take effect when the [TextDisplayMode](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Picker.PickerBase.html#Syncfusion_Maui_Picker_PickerBase_TextDisplayMode) property is set to `Fade`, `Shrink`, or `FadeAndShrink`. Set the `TextDisplayMode` to `Default` to apply the selection view properties.
