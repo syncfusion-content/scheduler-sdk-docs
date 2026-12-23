@@ -4,7 +4,6 @@ title: Strict mode in TypeScript Datetimepicker control | Syncfusion
 description: Learn here all about Strict mode in Syncfusion TypeScript Datetimepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Strict mode 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -18,9 +17,7 @@ The following example demonstrates the DateTimePicker in `strictMode` with min/m
 like `5/28/2019`, then the value will set to the `max` value as `5/25/2019 2:00 AM`. Since the value 28 is greater than to `max` value
 of 25. Or else if you are trying to enter the invalid date, then the value will stay with the previous value.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs8/index.ts %}
 {% endhighlight %}
@@ -31,29 +28,13 @@ of 25. Or else if you are trying to enter the invalid date, then the value will 
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs8" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs8/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs8/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs8" %}
-{% endif %}
-
 By default, the DateTimePicker act in strictMode `false` state, that allows to enter the invalid or out-of-range datetime in textbox.
 
 If the datetime is out-of-range or invalid, then the model value will be set to `out of range` datetime value or `null` respectively with highlighted `error` class to indicates the datetime is out of range or invalid.
 
 The following example demonstrates the `strictMode` as `false`. Here, it allows to enter the valid or invalid value in textbox. If you are entering the out-of-range or invalid datetime value, then the model value will be set to `out of range` datetime value or `null` respectively with highlighted `error` class to indicates the datetime is out of range or invalid.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs9/index.ts %}
 {% endhighlight %}
@@ -63,19 +44,5 @@ The following example demonstrates the `strictMode` as `false`. Here, it allows 
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs9" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs9/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs9/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs9" %}
-{% endif %}
 
 > If the value of `min` or `max` properties changed through code behind, then you have to update the `value` property to set within the range.

@@ -4,12 +4,11 @@ title: TimeZone Behavior in JavaScript Datetimepicker | Syncfusion
 description: Learn here all about Timezone Behavior in Syncfusion JavaScript Datetimepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Timezone Behavior
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
 
-# Timezone Behavior in DateTimePicker Control
+# Timezone Behavior in JavaScript DateTimePicker
 
 The DateTimePicker component displays and maintains the selected date and time value based on the client system’s current time zone. When a user selects a value, it is stored and rendered using the local time zone of the system at the time of selection. This ensures that the value remains consistent and predictable during user interaction.
 
@@ -29,9 +28,7 @@ N> The `serverTimezoneOffset` property is applicable **only for pre-bound values
 
 The following example demonstrates the DateTimePicker Timezone Behavior
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/datetime-picker/timezone-cs1/index.ts %}
 {% endhighlight %}
@@ -41,18 +38,3 @@ The following example demonstrates the DateTimePicker Timezone Behavior
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/timezone-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/timezone-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/timezone-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/timezone-cs1" %}
-{% endif %}
-

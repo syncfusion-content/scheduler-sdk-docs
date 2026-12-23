@@ -4,7 +4,6 @@ title: Time masking in TypeScript Timepicker control | Syncfusion
 description: Learn here all about Time masking in Syncfusion TypeScript Timepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Time masking 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -13,32 +12,16 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 TimePicker has `enableMask` property that provides the option to enable the built-in date masking support. Also, you must inject the MaskedDateTime module to enable the masking support.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/mask-module-cs2/index.ts %}
+{% include code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs2/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/mask-module-cs2/index.html %}
+{% include code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs2/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/mask-module-cs2" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/mask-module-cs2/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/mask-module-cs2/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/mask-module-cs2" %}
-{% endif %}
+{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs2" %}
 
 The mask pattern is defined based on the provided time format to the component. If the format is not specified, the mask pattern is formed based on the default format of the current culture.
 
@@ -49,9 +32,7 @@ The mask pattern is defined based on the provided time format to the component. 
 
 The following example demonstrates default and custom format of TimePicker component with mask.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/time-picker/mask-support-cs1/index.ts %}
 {% endhighlight %}
@@ -61,20 +42,6 @@ The following example demonstrates default and custom format of TimePicker compo
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/mask-support-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/mask-support-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/mask-support-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/mask-support-cs1" %}
-{% endif %}
 
 ## Configure Mask Placeholder
 
@@ -97,9 +64,7 @@ L10n.load({
 
 The following example demonstrates default and customized mask placeholder value.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/time-picker/mask-placeholder-cs1/index.ts %}
 {% endhighlight %}
@@ -109,17 +74,3 @@ The following example demonstrates default and customized mask placeholder value
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/mask-placeholder-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/mask-placeholder-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/mask-placeholder-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/mask-placeholder-cs1" %}
-{% endif %}

@@ -4,7 +4,6 @@ title: Accessibility in JavaScript Datepicker control | Syncfusion
 description: Learn here all about Accessibility in Syncfusion JavaScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Accessibility 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -47,7 +46,7 @@ The Web accessibility defines a way to make web content and web applications mor
 DatePicker provides built-in compliance with the [WAI-ARIA](http://www.w3.org/WAI/PF/aria-practices) specifications. WAI-ARIA
 supports is achieved through the attributes like `aria-expanded`, `aria-disabled`, `aria-activedescendant` applied to the input element.
 
-To know about the accessibility of Calendar refer to the Calendar's [Accessibility](../calendar/accessibility/) section.
+To know about the accessibility of Calendar refer to the Calendar's [Accessibility](../calendar/accessibility) section.
 
 It helps to provide information about the widget for assistive technology to the disabled person in screen reader.
 
@@ -98,9 +97,7 @@ Use the below list of keys to navigate the Calendar after the popup has opened.
 
 > To focus the DatePicker component use the `alt+t` keys.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/date-picker/getting-started-cs1/index.ts %}
 {% endhighlight %}
@@ -110,20 +107,6 @@ Use the below list of keys to navigate the Calendar after the popup has opened.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/getting-started-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/getting-started-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/getting-started-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/getting-started-cs1" %}
-{% endif %}
 
 ## Ensuring accessibility
 
