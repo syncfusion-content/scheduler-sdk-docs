@@ -230,6 +230,36 @@ public partial class MainPage : ContentPage
 
 ![Context-menu-customization-in-maui-scheduler](images/context-menu/customize-context-menu-using-textstyle.png)
 
+### Customize the menu item icon size
+
+The [IconSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MenuItem.html#Syncfusion_Maui_Scheduler_MenuItem_IconSize) property of a [MenuItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MenuItem.html) sets the size of its [Icon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MenuItem.html#Syncfusion_Maui_Scheduler_MenuItem_Icon). The default value is `14`.
+
+{% tabs %}
+{% highlight xaml tabtitle="XAML" hl_lines="3" %}
+<schedule:MenuItem Text="Add"
+                   Command="{x:Static schedule:SchedulerCommands.Add}"
+                   IconSize="20">
+    <schedule:MenuItem.Icon>
+        <FontImageSource Glyph="&#xE70D;"
+                         FontFamily="MauiMaterialAssets"/>
+    </schedule:MenuItem.Icon>
+</schedule:MenuItem>
+{% endhighlight %}
+{% highlight c# tabtitle="C#" hl_lines="4" %}
+var menuItem = new Syncfusion.Maui.Scheduler.MenuItem
+{
+    Text = "Add",
+    IconSize = 20,
+    Command = SchedulerCommands.Add,
+    Icon = new FontImageSource
+    {
+        FontFamily = "MauiMaterialAssets",
+        Glyph = "&#xE70D;",
+    }
+};
+{% endhighlight %}
+{% endtabs %}
+
 ## Handle Context Menu Opening
 
 The Scheduler raises the [ContextMenuOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ContextMenuOpening) event when a context menu is about to be displayed. This event provides access to the menu information and can be used to cancel the menu opening operation.
@@ -238,7 +268,7 @@ The [SchedulerContextMenuOpeningEventArgs](https://help.syncfusion.com/cr/maui/S
 
 - [ContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuOpeningEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuOpeningEventArgs_ContextMenu) – Gets the collection of menu items that will be displayed.
 - [MenuInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuOpeningEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuOpeningEventArgs_MenuInfo) – Gets information about the scheduler element that invoked the context menu. Provides the following details - selected appointment, cell date and time, associated resource and scheduler instance.
-- [MenuType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuOpeningEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuOpeningEventArgs_MenuType) – Gets the type of scheduler element (`Appointment`, `SchedulerCell`, or `AllDay`) for which the context menu is opened.
+- [MenuType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuOpeningEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuOpeningEventArgs_MenuType) – Gets the [SchedulerContextMenuType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuType.html) of the scheduler element (`Appointment`, `SchedulerCell`, or `AllDay`) for which the context menu is opened.
 - [MenuInfo.Appointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuInfo.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuInfo_Appointment) – The [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html) associated with the context menu (only for `Appointment` type).
 - [MenuInfo.DateTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuInfo.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuInfo_DateTime) – The date/time of the cell where the context menu was opened.
 - [MenuInfo.Resource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuInfo.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuInfo_Resource) – The associated [SchedulerResource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResource.html) (only in resource views).

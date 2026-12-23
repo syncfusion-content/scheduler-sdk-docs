@@ -122,6 +122,50 @@ public partial class MainPage : ContentPage
 
 ![change-today-highlight-brush-in-maui-scheduler](images/getting-started/change-today-highlight-brush-in-maui-scheduler.png)
 
+### Customize the today text style
+
+The [TodayTextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_TodayTextStyle) property of the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) customizes the text color, font family, and font attributes of today's date. It accepts a [SchedulerTextStyle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerTextStyle.html).
+
+{% tabs %}  
+{% highlight XAML %}
+
+<ContentPage   
+    . . .
+    xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <scheduler:SfScheduler x:Name="scheduler">
+        <scheduler:SfScheduler.TodayTextStyle>
+            <scheduler:SchedulerTextStyle TextColor="Black" FontAttributes="Bold" />
+        </scheduler:SfScheduler.TodayTextStyle>
+    </scheduler:SfScheduler>
+</ContentPage>
+
+{% endhighlight %}
+{% highlight C# %}
+
+using Syncfusion.Maui.Scheduler;
+
+. . .
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfScheduler scheduler = new SfScheduler();
+        scheduler.TodayTextStyle = new SchedulerTextStyle()
+        {
+            TextColor = Colors.Black,
+            FontAttributes = FontAttributes.Bold,
+        };
+        this.Content = scheduler;
+    }
+}
+
+{% endhighlight %}  
+{% endtabs %}
+
+N> The default `TextColor` of `TodayTextStyle` is `White`, because the text is drawn over the [TodayHighlightBrush](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_TodayHighlightBrush) circle. Choose a color that contrasts with the highlight brush. The font size comes from the text style of the view header or month cell, not from `TodayTextStyle`.
+
 ## Cell border brush
 
 The vertical and horizontal line color of the Scheduler can be customized by using the [CellBorderBrush](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_CellBorderBrush) property in the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html).
@@ -227,6 +271,40 @@ public partial class MainPage : ContentPage
 {% endtabs %}
 
 ![show-or-hide-navigation-arrow-in-maui-scheduler](images/getting-started/show-or-hide-navigation-arrow-in-maui-scheduler.png)
+
+## Show or hide the Today button
+
+The [ShowTodayButton](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ShowTodayButton) property of the [SfScheduler](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html) shows or hides the `Today` button in the header view. Selecting the button moves the Scheduler to the current date. The default value is `true`.
+
+{% tabs %}  
+{% highlight XAML %}
+
+<ContentPage   
+    . . .
+    xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <scheduler:SfScheduler x:Name="scheduler" ShowTodayButton="False"/>
+</ContentPage>
+
+{% endhighlight %}
+{% highlight C# %}
+
+using Syncfusion.Maui.Scheduler;
+
+. . .
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        SfScheduler scheduler = new SfScheduler();
+        scheduler.ShowTodayButton = false;
+        this.Content = scheduler;
+    }
+}
+
+{% endhighlight %}  
+{% endtabs %}
 
 ## Show week number
 

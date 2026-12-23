@@ -1701,6 +1701,25 @@ public partial class MainPage : ContentPage
 
 ![sticky resources rows in timeline view in .NET MAUI Scheduler.](images/resource-view/sticky-resource-view-timeline.gif)
 
+N> Only leaf resources are pinned, and invalid IDs are ignored. Sticky rows are inactive in non-timeline views, hierarchical resource views, and adaptive horizontal resource layouts.
+
+### Customize the sticky area height
+
+The [StickyResourceHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_StickyResourceHeight) property sets the total height of the visible sticky area. By default, it is `-1`, and the area height is the smaller of the sticky content height and the height of three sticky rows. A positive value sets the height of the whole area, which is limited so that the scrollable body keeps at least 30 pixels.
+
+{% tabs %}
+{% highlight C# hl_lines="4" %}
+
+this.scheduler.ResourceView = new SchedulerResourceView
+{
+    Resources = resources,
+    StickyResourceHeight = 150,
+    StickyResourceIds = new ObservableCollection<object> { "1000", "1002" }
+};
+
+{% endhighlight %}
+{% endtabs %}
+
 ## Resource header title
 
 The [HeaderTitle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTitle) property of [SchedulerResourceView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html) displays a title above the resource headers. It helps to label the resource section, for example, `Employees` or `Rooms`. The default value is `null`, and the title is not displayed.
