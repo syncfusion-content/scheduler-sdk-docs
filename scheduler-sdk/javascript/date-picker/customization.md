@@ -4,7 +4,6 @@ title: Customization in JavaScript Datepicker control | Syncfusion
 description: Learn here all about Customization in Syncfusion JavaScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customization 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -37,9 +36,7 @@ Below is the list of classes that provides flexible way to customize the DatePic
 
 The following example disables the weekends of every month using `renderDayCell` event. Here we have used the `e-disabled` class to highlight the disabled date.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/date-picker/customization-cs1/index.ts %}
 {% endhighlight %}
@@ -50,27 +47,11 @@ The following example disables the weekends of every month using `renderDayCell`
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/customization-cs1" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/customization-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/customization-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/customization-cs1" %}
-{% endif %}
-
 ## Adding mandatory asterisk to placeholder and float label
 
 You can add a mandatory `asterisk(*)` to placeholder and float label using <b>.e-input-group.e-control-wrapper.e-float-input .e-float-text::after</b> class.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/date-picker/asterisk-cs1/index.ts %}
 {% endhighlight %}
@@ -80,20 +61,6 @@ You can add a mandatory `asterisk(*)` to placeholder and float label using <b>.e
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/asterisk-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/asterisk-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/asterisk-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/asterisk-cs1" %}
-{% endif %}
 
 ## See Also
 
