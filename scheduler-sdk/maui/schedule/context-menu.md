@@ -61,6 +61,7 @@ The [CellContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Schedu
 {% highlight c# tabtitle="C#" hl_lines="11 12 14 16 17 18 19 21 22" %}
 
 using Syncfusion.Maui.Scheduler;
+using MenuItemCollection = Syncfusion.Maui.Scheduler.MenuItemCollection;
 
 . . .
 public partial class MainPage : ContentPage
@@ -81,7 +82,7 @@ public partial class MainPage : ContentPage
                 Icon = new FontImageSource
                 {
                     FontFamily = "MauiMaterialAssets",
-                    Glyph = "&#xE70D;",
+                    Glyph = "\uE70D",
                 }
             },
         };
@@ -132,9 +133,10 @@ The [AppointmentContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
     </schedule:SfScheduler>
 </ContentPage>
 {% endhighlight %}
-{% highlight c# tabtitle="C#" hl_lines="11 12 14 16 17 18 19 21 22 23 24 28 30 31 32 33 35 36 37" %}
+{% highlight c# tabtitle="C#" hl_lines="11 12 14 16 17 18 19 21 22 23 24 28 30 31 32 33 35 36 37 38" %}
 
 using Syncfusion.Maui.Scheduler;
+using MenuItemCollection = Syncfusion.Maui.Scheduler.MenuItemCollection;
 
 . . .
 public partial class MainPage : ContentPage
@@ -155,7 +157,7 @@ public partial class MainPage : ContentPage
                 Icon = new FontImageSource
                 {
                     FontFamily = "MauiMaterialAssets",
-                    Glyph = "&#xE710;",
+                    Glyph = "\xE710",
                     Color = Colors.Blue,
                     Size = 16
                 }
@@ -169,7 +171,7 @@ public partial class MainPage : ContentPage
                 Icon = new FontImageSource
                 {
                     FontFamily = "MauiMaterialAssets",
-                    Glyph = "&#xE70F;",
+                    Glyph = "\xE70F",
                     Color = Colors.Blue,
                     Size = 16
                     
@@ -208,6 +210,7 @@ You can modify the background and text appearance of the context menu displayed 
 {% highlight c# tabtitle="C#" hl_lines="11 12 14 15" %}
 
 using Syncfusion.Maui.Scheduler;
+using MenuItemCollection = Syncfusion.Maui.Scheduler.MenuItemCollection;
 
 . . .
 public partial class MainPage : ContentPage
@@ -235,28 +238,56 @@ public partial class MainPage : ContentPage
 The [IconSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MenuItem.html#Syncfusion_Maui_Scheduler_MenuItem_IconSize) property of a [MenuItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MenuItem.html) sets the size of its [Icon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MenuItem.html#Syncfusion_Maui_Scheduler_MenuItem_Icon). The default value is `14`.
 
 {% tabs %}
-{% highlight xaml tabtitle="XAML" hl_lines="3" %}
-<schedule:MenuItem Text="Add"
-                   Command="{x:Static schedule:SchedulerCommands.Add}"
-                   IconSize="20">
-    <schedule:MenuItem.Icon>
-        <FontImageSource Glyph="&#xE70D;"
-                         FontFamily="MauiMaterialAssets"/>
-    </schedule:MenuItem.Icon>
-</schedule:MenuItem>
+{% highlight xaml tabtitle="XAML" hl_lines="10" %}
+<ContentPage   
+    . . .
+    xmlns:schedule="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <schedule:SfScheduler x:Name="scheduler"
+                          View="Week">
+        <scheduler:SfScheduler.CellContextMenu>
+            <scheduler:MenuItemCollection>
+                <scheduler:MenuItem Text="Add"
+                                    IconSize="20"
+                                    Command="{x:Static scheduler:SchedulerCommands.Add}"
+                                    CommandParameter="{Binding}">
+                    <scheduler:MenuItem.Icon>
+                        <FontImageSource Glyph="&#xE70D;"
+                                         FontFamily="MauiMaterialAssets"/>
+                    </scheduler:MenuItem.Icon>
+                </scheduler:MenuItem>
+            </scheduler:MenuItemCollection>
+        </scheduler:SfScheduler.CellContextMenu>
+    </schedule:SfScheduler>
+</ContentPage>
 {% endhighlight %}
-{% highlight c# tabtitle="C#" hl_lines="4" %}
-var menuItem = new Syncfusion.Maui.Scheduler.MenuItem
+{% highlight c# tabtitle="C#" hl_lines="16" %}
+
+using Syncfusion.Maui.Scheduler;
+using MenuItemCollection = Syncfusion.Maui.Scheduler.MenuItemCollection;
+
+public partial class MainPage : ContentPage
 {
-    Text = "Add",
-    IconSize = 20,
-    Command = SchedulerCommands.Add,
-    Icon = new FontImageSource
+    public MainPage()
     {
-        FontFamily = "MauiMaterialAssets",
-        Glyph = "&#xE70D;",
+        InitializeComponent();
+        scheduler.CellContextMenu = new MenuItemCollection()
+        {
+            new Syncfusion.Maui.Scheduler.MenuItem
+            {
+                Text = "Add",
+                Command = SchedulerCommands.Add,
+                CommandParameter = new Binding("."),
+                IconSize = 20,
+                Icon = new FontImageSource
+                {
+                    FontFamily = "MauiMaterialAssets",
+                    Glyph = "\uE70D",
+                }
+            },
+        };
     }
-};
+}
 {% endhighlight %}
 {% endtabs %}
 
