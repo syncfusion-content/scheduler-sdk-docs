@@ -61,6 +61,7 @@ The [CellContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Schedu
 {% highlight c# tabtitle="C#" hl_lines="11 12 14 16 17 18 19 21 22" %}
 
 using Syncfusion.Maui.Scheduler;
+using MenuItemCollection = Syncfusion.Maui.Scheduler.MenuItemCollection;
 
 . . .
 public partial class MainPage : ContentPage
@@ -81,7 +82,7 @@ public partial class MainPage : ContentPage
                 Icon = new FontImageSource
                 {
                     FontFamily = "MauiMaterialAssets",
-                    Glyph = "&#xE70D;",
+                    Glyph = "\uE70D",
                 }
             },
         };
@@ -132,9 +133,10 @@ The [AppointmentContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui
     </schedule:SfScheduler>
 </ContentPage>
 {% endhighlight %}
-{% highlight c# tabtitle="C#" hl_lines="11 12 14 16 17 18 19 21 22 23 24 28 30 31 32 33 35 36 37" %}
+{% highlight c# tabtitle="C#" hl_lines="11 12 14 16 17 18 19 21 22 23 24 28 30 31 32 33 35 36 37 38" %}
 
 using Syncfusion.Maui.Scheduler;
+using MenuItemCollection = Syncfusion.Maui.Scheduler.MenuItemCollection;
 
 . . .
 public partial class MainPage : ContentPage
@@ -155,7 +157,7 @@ public partial class MainPage : ContentPage
                 Icon = new FontImageSource
                 {
                     FontFamily = "MauiMaterialAssets",
-                    Glyph = "&#xE710;",
+                    Glyph = "\xE710",
                     Color = Colors.Blue,
                     Size = 16
                 }
@@ -169,7 +171,7 @@ public partial class MainPage : ContentPage
                 Icon = new FontImageSource
                 {
                     FontFamily = "MauiMaterialAssets",
-                    Glyph = "&#xE70F;",
+                    Glyph = "\xE70F",
                     Color = Colors.Blue,
                     Size = 16
                     
@@ -208,6 +210,7 @@ You can modify the background and text appearance of the context menu displayed 
 {% highlight c# tabtitle="C#" hl_lines="11 12 14 15" %}
 
 using Syncfusion.Maui.Scheduler;
+using MenuItemCollection = Syncfusion.Maui.Scheduler.MenuItemCollection;
 
 . . .
 public partial class MainPage : ContentPage
@@ -230,6 +233,64 @@ public partial class MainPage : ContentPage
 
 ![Context-menu-customization-in-maui-scheduler](images/context-menu/customize-context-menu-using-textstyle.png)
 
+### Customize the menu item icon size
+
+The [IconSize](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MenuItem.html#Syncfusion_Maui_Scheduler_MenuItem_IconSize) property of a [MenuItem](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MenuItem.html) sets the size of its [Icon](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.MenuItem.html#Syncfusion_Maui_Scheduler_MenuItem_Icon). The default value is `14`.
+
+{% tabs %}
+{% highlight xaml tabtitle="XAML" hl_lines="10" %}
+<ContentPage   
+    . . .
+    xmlns:schedule="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <schedule:SfScheduler x:Name="scheduler"
+                          View="Week">
+        <scheduler:SfScheduler.CellContextMenu>
+            <scheduler:MenuItemCollection>
+                <scheduler:MenuItem Text="Add"
+                                    IconSize="20"
+                                    Command="{x:Static scheduler:SchedulerCommands.Add}"
+                                    CommandParameter="{Binding}">
+                    <scheduler:MenuItem.Icon>
+                        <FontImageSource Glyph="&#xE70D;"
+                                         FontFamily="MauiMaterialAssets"/>
+                    </scheduler:MenuItem.Icon>
+                </scheduler:MenuItem>
+            </scheduler:MenuItemCollection>
+        </scheduler:SfScheduler.CellContextMenu>
+    </schedule:SfScheduler>
+</ContentPage>
+{% endhighlight %}
+{% highlight c# tabtitle="C#" hl_lines="16" %}
+
+using Syncfusion.Maui.Scheduler;
+using MenuItemCollection = Syncfusion.Maui.Scheduler.MenuItemCollection;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+        scheduler.CellContextMenu = new MenuItemCollection()
+        {
+            new Syncfusion.Maui.Scheduler.MenuItem
+            {
+                Text = "Add",
+                Command = SchedulerCommands.Add,
+                CommandParameter = new Binding("."),
+                IconSize = 20,
+                Icon = new FontImageSource
+                {
+                    FontFamily = "MauiMaterialAssets",
+                    Glyph = "\uE70D",
+                }
+            },
+        };
+    }
+}
+{% endhighlight %}
+{% endtabs %}
+
 ## Handle Context Menu Opening
 
 The Scheduler raises the [ContextMenuOpening](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfScheduler.html#Syncfusion_Maui_Scheduler_SfScheduler_ContextMenuOpening) event when a context menu is about to be displayed. This event provides access to the menu information and can be used to cancel the menu opening operation.
@@ -238,7 +299,7 @@ The [SchedulerContextMenuOpeningEventArgs](https://help.syncfusion.com/cr/maui/S
 
 - [ContextMenu](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuOpeningEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuOpeningEventArgs_ContextMenu) – Gets the collection of menu items that will be displayed.
 - [MenuInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuOpeningEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuOpeningEventArgs_MenuInfo) – Gets information about the scheduler element that invoked the context menu. Provides the following details - selected appointment, cell date and time, associated resource and scheduler instance.
-- [MenuType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuOpeningEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuOpeningEventArgs_MenuType) – Gets the type of scheduler element (`Appointment`, `SchedulerCell`, or `AllDay`) for which the context menu is opened.
+- [MenuType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuOpeningEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuOpeningEventArgs_MenuType) – Gets the [SchedulerContextMenuType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuType.html) of the scheduler element (`Appointment`, `SchedulerCell`, or `AllDay`) for which the context menu is opened.
 - [MenuInfo.Appointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuInfo.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuInfo_Appointment) – The [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html) associated with the context menu (only for `Appointment` type).
 - [MenuInfo.DateTime](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuInfo.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuInfo_DateTime) – The date/time of the cell where the context menu was opened.
 - [MenuInfo.Resource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerContextMenuInfo.html#Syncfusion_Maui_Scheduler_SchedulerContextMenuInfo_Resource) – The associated [SchedulerResource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResource.html) (only in resource views).

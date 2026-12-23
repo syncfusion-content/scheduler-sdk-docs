@@ -735,6 +735,71 @@ var recurrenceRule = SchedulerRecurrenceManager.GenerateRRule(recurrenceProperti
 {% endhighlight %}	
 {% endtabs%}
 
+The [SchedulerRecurrenceInfo](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRecurrenceInfo.html) properties that apply depend on the [RecurrenceType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRecurrenceInfo.html#Syncfusion_Maui_Scheduler_SchedulerRecurrenceInfo_RecurrenceType).
+
+<table>
+<tr><th>RecurrenceType</th>
+<th>Properties used</th></tr>
+<tr><td>Daily</td>
+<td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRecurrenceInfo.html#Syncfusion_Maui_Scheduler_SchedulerRecurrenceInfo_Interval">Interval</a></td></tr>
+<tr><td>Weekly</td>
+<td><code>Interval</code> and <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRecurrenceInfo.html#Syncfusion_Maui_Scheduler_SchedulerRecurrenceInfo_WeekDays">WeekDays</a>. The appointment recurs on each day set in <code>WeekDays</code>.</td></tr>
+<tr><td>Monthly</td>
+<td><code>Interval</code> and <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRecurrenceInfo.html#Syncfusion_Maui_Scheduler_SchedulerRecurrenceInfo_DayOfWeek">DayOfWeek</a>.</td></tr>
+<tr><td>Yearly</td>
+<td><a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRecurrenceInfo.html#Syncfusion_Maui_Scheduler_SchedulerRecurrenceInfo_Month">Month</a> with <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRecurrenceInfo.html#Syncfusion_Maui_Scheduler_SchedulerRecurrenceInfo_DayOfMonth">DayOfMonth</a> for a fixed date. For a weekday-based pattern, use <code>Month</code>, <a href="https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerRecurrenceInfo.html#Syncfusion_Maui_Scheduler_SchedulerRecurrenceInfo_Week">Week</a>, and <code>DayOfWeek</code>.</td></tr>
+</table>
+
+The following example generates a weekly rule that recurs on Monday and Wednesday. `WeekDays` is a flags enumeration, so combine days with `|`.
+
+{% tabs %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="3" %}
+
+var weeklyProperties = new SchedulerRecurrenceInfo();
+weeklyProperties.RecurrenceType = SchedulerRecurrenceType.Weekly;
+weeklyProperties.WeekDays = SchedulerWeekDays.Monday | SchedulerWeekDays.Wednesday;
+weeklyProperties.Interval = 1;
+weeklyProperties.RecurrenceCount = 10;
+weeklyProperties.RecurrenceRange = SchedulerRecurrenceRange.Count;
+var weeklyRule = SchedulerRecurrenceManager.GenerateRRule(weeklyProperties, startTime, endTime);
+
+{% endhighlight %}
+{% endtabs%}
+
+The following example generates a yearly rule that recurs on June 16.
+
+{% tabs %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="3 4" %}
+
+var yearlyProperties = new SchedulerRecurrenceInfo();
+yearlyProperties.RecurrenceType = SchedulerRecurrenceType.Yearly;
+yearlyProperties.Month = 6;
+yearlyProperties.DayOfMonth = 16;
+yearlyProperties.Interval = 1;
+yearlyProperties.RecurrenceCount = 5;
+yearlyProperties.RecurrenceRange = SchedulerRecurrenceRange.Count;
+var yearlyRule = SchedulerRecurrenceManager.GenerateRRule(yearlyProperties, startTime, endTime);
+
+{% endhighlight %}
+{% endtabs%}
+
+### Appointment types
+
+The read-only [Type](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html#Syncfusion_Maui_Scheduler_SchedulerAppointment_Type) property of a [SchedulerAppointment](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointment.html) returns a [SchedulerAppointmentType](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerAppointmentType.html). Use it in event handlers and templates to tell a recurring series from its occurrences.
+
+<table>
+<tr><th>Value</th>
+<th>Description</th></tr>
+<tr><td>Normal</td>
+<td>A regular, non-recurring appointment.</td></tr>
+<tr><td>Pattern</td>
+<td>The recurring appointment that holds the <code>RecurrenceRule</code>.</td></tr>
+<tr><td>Occurrence</td>
+<td>An appointment generated from the <code>RecurrenceRule</code> of a pattern appointment.</td></tr>
+<tr><td>ChangedOccurrence</td>
+<td>An occurrence that was changed, so it is an exception to the pattern.</td></tr>
+</table>
+
 ## Recurrence pattern exceptions
 
 The recurrence pattern appointments can be deleted or changed by handling exception dates and exception appointments.
