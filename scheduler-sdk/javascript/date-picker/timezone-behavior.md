@@ -29,9 +29,7 @@ N> The `serverTimezoneOffset` property is applicable **only for pre-bound values
 
 The following example demonstrates the DatePicker timezone behavior
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/date-picker/timezone-cs1/index.ts %}
 {% endhighlight %}
@@ -41,17 +39,3 @@ The following example demonstrates the DatePicker timezone behavior
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/timezone-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/timezone-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/timezone-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/timezone-cs1" %}
-{% endif %}

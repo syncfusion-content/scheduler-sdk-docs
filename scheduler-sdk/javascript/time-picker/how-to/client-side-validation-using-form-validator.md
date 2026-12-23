@@ -15,9 +15,7 @@ To achieve client side validation in a TimePicker component, use [Essential<sup 
 
 In the following example, the required field validation is implemented by mapping the name attribute value to the rules property. It validates the TimePicker component and displays the validation message when the textbox value is empty during form post back or focus out.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/time-picker/validation-cs1/index.ts %}
 {% endhighlight %}
@@ -25,19 +23,5 @@ In the following example, the required field validation is implemented by mappin
 {% include code-snippet/scheduler-sdk/javascript/time-picker/validation-cs1/index.html %}
 {% endhighlight %}
 {% endtabs %}
-        
+     
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/time-picker/validation-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/time-picker/validation-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/time-picker/validation-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/time-picker/validation-cs1" %}
-{% endif %}

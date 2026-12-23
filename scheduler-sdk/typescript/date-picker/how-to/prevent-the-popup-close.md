@@ -15,9 +15,7 @@ To prevent the DatePicker popup from closing, use the preventDefault method from
 
 The following example demonstrates how to prevent the popup from closing.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs7/index.ts %}
 {% endhighlight %}
@@ -27,17 +25,3 @@ The following example demonstrates how to prevent the popup from closing.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs7" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs7/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs7/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs7" %}
-{% endif %}

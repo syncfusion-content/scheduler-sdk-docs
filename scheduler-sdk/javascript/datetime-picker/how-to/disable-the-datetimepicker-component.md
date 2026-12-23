@@ -13,9 +13,7 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 To disable the DateTimePicker, use its [`enable`](../../api/datetimepicker/#enabled) property to `false`.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs5/index.ts %}
 {% endhighlight %}
@@ -25,17 +23,3 @@ To disable the DateTimePicker, use its [`enable`](../../api/datetimepicker/#enab
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs5" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs5/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs5/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs5" %}
-{% endif %}

@@ -141,9 +141,7 @@ timeObject.appendTo('#element');
 
 The following example demonstrates the TimePicker in `German` culture.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/time-picker/internationalization-cs1/index.ts %}
 {% endhighlight %}
@@ -153,20 +151,6 @@ The following example demonstrates the TimePicker in `German` culture.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/internationalization-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/internationalization-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/internationalization-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/internationalization-cs1" %}
-{% endif %}
 
 ## Right-To-Left
 
@@ -212,9 +196,7 @@ timeObject.appendTo('#element');
 
 The following example demonstrates TimePicker in `Arabic` culture with right-to-left direction.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/time-picker/rtl-cs1/index.ts %}
 {% endhighlight %}
@@ -224,17 +206,3 @@ The following example demonstrates TimePicker in `Arabic` culture with right-to-
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/rtl-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/rtl-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/rtl-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/rtl-cs1" %}
-{% endif %}

@@ -136,9 +136,7 @@ datepickerObject.appendTo('#element');
 
 The following example demonstrates the DatePicker in `German` culture.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/date-picker/internationalization-cs1/index.ts %}
 {% endhighlight %}
@@ -148,20 +146,6 @@ The following example demonstrates the DatePicker in `German` culture.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/internationalization-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/internationalization-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/internationalization-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/internationalization-cs1" %}
-{% endif %}
 
 ## Right-To-Left
 
@@ -206,9 +190,7 @@ datepickerobject.appendTo('#element');
 The below code example demonstrates the DatePicker component in `Hebrew` culture and also explains how to set the localized text to
 the placeholder using `load` method of [L10n](../api/base/l10n/#load) class.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/date-picker/rtl-cs1/index.ts %}
 {% endhighlight %}
@@ -218,17 +200,3 @@ the placeholder using `load` method of [L10n](../api/base/l10n/#load) class.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/rtl-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/rtl-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/rtl-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/rtl-cs1" %}
-{% endif %}

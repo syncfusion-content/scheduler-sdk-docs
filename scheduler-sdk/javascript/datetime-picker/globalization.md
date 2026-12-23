@@ -119,9 +119,7 @@ L10n.load({
 
 The following example demonstrates the DateTimePicker in `German` culture.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/datetime-picker/globalization-cs1/index.ts %}
 {% endhighlight %}
@@ -132,28 +130,12 @@ The following example demonstrates the DateTimePicker in `German` culture.
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/globalization-cs1" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/globalization-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/globalization-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/globalization-cs1" %}
-{% endif %}
-
 ## Right-To-Left
 
 The DateTimePicker supports RTL (right-to-left) functionality for languages like Arabic and Hebrew to displays the text in the right-to-left direction. Use [`enableRtl`](../api/datetimepicker#enablertl) property to set the RTL direction. The following code example initialize the DateTimePicker component in `Arabic` culture and also explains how to set the localized text to the placeholder using `load` method of
 [L10n](../api/base/l10n#load) class.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/datetime-picker/rtl-cs1/index.ts %}
 {% endhighlight %}
@@ -163,17 +145,3 @@ The DateTimePicker supports RTL (right-to-left) functionality for languages like
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/rtl-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/rtl-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/rtl-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/rtl-cs1" %}
-{% endif %}

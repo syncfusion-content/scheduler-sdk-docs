@@ -23,9 +23,7 @@ When view is defined to the [`start`](../api/calendar/#start) property of the Ca
  
 The following example demonstrates how to set the `year` as the start view of the Calendar.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs2/index.ts %}
 {% endhighlight %}
@@ -35,20 +33,6 @@ The following example demonstrates how to set the `year` as the start view of th
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs2" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs2/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs2/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs2" %}
-{% endif %}
 
 ## View restriction
 
@@ -60,9 +44,7 @@ The following example displays the Calendar in `decade` view, and allows you to 
 
 > Depth view should always be smaller than the start view. If the views are the same, then the Calendar view remains unchanged.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs3/index.ts %}
 {% endhighlight %}
@@ -72,17 +54,3 @@ The following example displays the Calendar in `decade` view, and allows you to 
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs3" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs3/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs3/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs3" %}
-{% endif %}

@@ -13,9 +13,7 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 DateRangePicker can be inactivated on a page, by setting [`enabled`](../../api/daterangepicker#enabled) value as false that will disable the component completely from all the user interactions including in form post. The following example demonstrates the disabled component.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs6/index.ts %}
 {% endhighlight %}
@@ -25,17 +23,3 @@ DateRangePicker can be inactivated on a page, by setting [`enabled`](../../api/d
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs6" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs6/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs6/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs6" %}
-{% endif %}

@@ -21,9 +21,7 @@ To know more about the date format standards, refer to the [Internationalization
 
 The following example demonstrates the DateRangePicker with the custom format (`yyyy-MM-dd`).
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs14/index.ts %}
 {% endhighlight %}
@@ -34,20 +32,6 @@ The following example demonstrates the DateRangePicker with the custom format (`
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs14" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs14/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs14/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs14" %}
-{% endif %}
-
 ## Input formats 
 
 The [`inputFormats`](../api/daterangepicker/) property in the DateRangePicker control allows users to enter dates in various formats, providing flexibility in date entry. This property accepts an array of predefined formats that the control recognizes, enabling users to input dates in different ways while ensuring they are parsed correctly.
@@ -56,9 +40,7 @@ When the user types the date in any of the specified input formats, it will be a
  
 The following example demonstrates the DateRangePicker with multiple input formats.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs15/index.ts %}
 {% endhighlight %}
@@ -68,17 +50,3 @@ The following example demonstrates the DateRangePicker with multiple input forma
 {% endtabs %}
 
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs15" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs15/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs15/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs15" %}
-{% endif %}

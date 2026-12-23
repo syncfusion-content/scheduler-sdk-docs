@@ -22,9 +22,8 @@ You can find the possible formats on below.
 | `Abbreviated` | Sets the min format of day name (like Sun ) in day header. |
 | `Wide` | Sets the long format of day name (like Sunday ) in day header. |
 
-{% if page.publishingplatform == "typescript" %}
 
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/date-picker/header-format-cs1/index.ts %}
 {% endhighlight %}
@@ -34,17 +33,3 @@ You can find the possible formats on below.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/header-format-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/header-format-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/header-format-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/header-format-cs1" %}
-{% endif %}

@@ -13,9 +13,7 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 DatePicker has `enableMask` property that provides the option to enable the built-in date masking support. Also, you must inject the MaskedDateTime module to enable the masking support.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs1/index.ts %}
 {% endhighlight %}
@@ -26,20 +24,6 @@ DatePicker has `enableMask` property that provides the option to enable the buil
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs1" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/mask-module-cs1" %}
-{% endif %}
-
 The mask pattern is defined based on the provided date format to the component. If the format is not specified, the mask pattern is formed based on the default format of the current culture.
 
 | **Keys** | **Actions** |
@@ -49,9 +33,7 @@ The mask pattern is defined based on the provided date format to the component. 
 
 The following example demonstrates default and custom format of DatePicker component with mask.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/date-picker/mask-support-cs1/index.ts %}
 {% endhighlight %}
@@ -61,20 +43,6 @@ The following example demonstrates default and custom format of DatePicker compo
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/mask-support-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/mask-support-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/mask-support-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/mask-support-cs1" %}
-{% endif %}
 
 ## Configure Mask Placeholder
 
@@ -97,9 +65,7 @@ L10n.load({
 
 The following example demonstrates default and customized mask placeholder value.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/date-picker/mask-placeholder-cs1/index.ts %}
 {% endhighlight %}
@@ -109,17 +75,3 @@ The following example demonstrates default and customized mask placeholder value
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/mask-placeholder-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/mask-placeholder-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/mask-placeholder-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/mask-placeholder-cs1" %}
-{% endif %}

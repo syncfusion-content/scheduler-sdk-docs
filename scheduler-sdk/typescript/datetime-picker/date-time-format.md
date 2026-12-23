@@ -21,9 +21,7 @@ To know more about the date format standards, refer to the [Internationalization
 
 The following example demonstrates the DateTimePicker with the custom format (`yyyy-MM-dd hh:mm`).
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs3/index.ts %}
 {% endhighlight %}
@@ -34,20 +32,6 @@ The following example demonstrates the DateTimePicker with the custom format (`y
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs3" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs3/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs3/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs3" %}
-{% endif %}
-
 ## Input formats
 
 The [`inputFormats`](../api/datetimepicker) property in the DatetimePicker control allows users to enter dates and times in various formats, providing flexibility in date and time entry. This property accepts an array of predefined formats that the control recognizes, enabling users to input dates in different ways while ensuring they are parsed correctly.
@@ -56,9 +40,7 @@ When the user types the date and time in any of the specified input formats, it 
 
 The following example demonstrates the DateTimePicker with multiple input formats.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs13/index.ts %}
 {% endhighlight %}
@@ -68,17 +50,3 @@ The following example demonstrates the DateTimePicker with multiple input format
 {% endtabs %}
 
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs13" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs13/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs13/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/datetime-picker/getting-started-cs13" %}
-{% endif %}

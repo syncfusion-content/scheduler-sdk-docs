@@ -28,9 +28,7 @@ You can disable weekends of every month in a Calendar by using the [`renderDayCe
 
 The following example demonstrates how to disable weekends of every month.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs4/index.ts %}
 {% endhighlight %}
@@ -40,20 +38,6 @@ The following example demonstrates how to disable weekends of every month.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs4" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs4/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs4/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/getting-started-cs4" %}
-{% endif %}
 
 ## Day cell format
 
@@ -78,9 +62,7 @@ You can customize the appearance of the Calendar by overriding the existing styl
 The following example highlights the World Health Day (every 7th April) and World Forest Day (every 21st March) by using the
 custom icon and ToolTip.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/calendar/highlight-special-cs1/index.ts %}
 {% endhighlight %}
@@ -91,27 +73,11 @@ custom icon and ToolTip.
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/highlight-special-cs1" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/highlight-special-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/highlight-special-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/highlight-special-cs1" %}
-{% endif %}
-
 ## Highlight weekends
 
 You can highlight the weekends of every month in a Calendar by using theb[`renderDayCell`](../api/calendar/renderDayCellEventArgs#renderdaycelleventargs) event. The following example demonstrates how to highlights the weekends of every month.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/calendar/highlight-weekend-cs1/index.ts %}
 {% endhighlight %}
@@ -121,20 +87,6 @@ You can highlight the weekends of every month in a Calendar by using theb[`rende
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/highlight-weekend-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/highlight-weekend-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/highlight-weekend-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/highlight-weekend-cs1" %}
-{% endif %}
 
 ## See Also
 

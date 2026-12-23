@@ -15,9 +15,7 @@ The following example demonstrates how to set `placholder` in the DatePicker com
 
 Using `placeholder` you can display a short hint in the input element.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs8/index.ts %}
 {% endhighlight %}
@@ -27,17 +25,3 @@ Using `placeholder` you can display a short hint in the input element.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs8" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs8/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs8/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs8" %}
-{% endif %}

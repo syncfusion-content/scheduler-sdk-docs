@@ -15,9 +15,7 @@ To open the DatePicker popup upon input click by using `show` method in the `foc
 
 The following example demonstrates how to open the DatePicker popup upon focus the input.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/date-picker/open-popup-cs1/index.ts %}
 {% endhighlight %}
@@ -27,17 +25,3 @@ The following example demonstrates how to open the DatePicker popup upon focus t
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/open-popup-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/open-popup-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/date-picker/open-popup-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/date-picker/open-popup-cs1" %}
-{% endif %}

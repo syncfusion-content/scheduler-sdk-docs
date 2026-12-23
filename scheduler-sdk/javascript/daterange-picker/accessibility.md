@@ -58,9 +58,9 @@ This component implements the keyboard navigation support by following the  [WAI
 
 It supports the following list of shortcut keys:
 
-Input Navigation
+**Input Navigation**
 
-Before opening the popup, use the following list of keys to control the popup element.
+Before opening the popup, the following list of keys can be used to control the popup element.
 
 | **Press** | **To do this** |
 | --- | --- |
@@ -68,9 +68,9 @@ Before opening the popup, use the following list of keys to control the popup el
 | <kbd>Alt +  Up Arrow</kbd> | Closes the popup.|
 | <kbd>Esc</kbd> | Closes the popup. |
 
-Calendar Navigation
+**Calendar Navigation**
 
-Use the following list of keys to navigate the currently focused Calendar after the popup has opened.
+The following list of keys can be used to navigate the currently focused Calendar after the popup has opened.
 
 | **Press** | **To do this** |
 | --- | --- |
@@ -92,9 +92,7 @@ Use the following list of keys to navigate the currently focused Calendar after 
 
 > To focus the DateRangePicker component, use the `alt+t` keys.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs1/index.ts %}
 {% endhighlight %}
@@ -104,20 +102,6 @@ Use the following list of keys to navigate the currently focused Calendar after 
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs1" %}
-{% endif %}
 
 ## Ensuring accessibility
 

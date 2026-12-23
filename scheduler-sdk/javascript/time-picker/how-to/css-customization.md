@@ -31,9 +31,7 @@ state by using `e-custom-style` class. Following is the list of available classe
 | e-hover | Applied to LI element hovering time. |
 | e-active | Applied to active LI element. |
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/time-picker/how-to-cs1/index.ts %}
 {% endhighlight %}
@@ -43,17 +41,3 @@ state by using `e-custom-style` class. Following is the list of available classe
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/time-picker/how-to-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/time-picker/how-to-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/time-picker/how-to-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/time-picker/how-to-cs1" %}
-{% endif %}

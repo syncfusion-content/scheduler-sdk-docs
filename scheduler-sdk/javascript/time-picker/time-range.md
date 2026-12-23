@@ -19,9 +19,7 @@ The value property depends on the min/max with respect to [`strictMode`](./stric
 
 The following example allows you to select a time value within a range of `9:00 AM` to `11:30 AM`.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/time-picker/getting-started-cs4/index.ts %}
 {% endhighlight %}
@@ -32,20 +30,6 @@ The following example allows you to select a time value within a range of `9:00 
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/time-picker/getting-started-cs4" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/time-picker/getting-started-cs4/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/time-picker/getting-started-cs4/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/time-picker/getting-started-cs4" %}
-{% endif %}
-
 > If the value of `min` or `max` property is changed through code behind you have to update the `value` property to set within the range.
 
 ## Time Range customization using two TimePicker components
@@ -54,9 +38,7 @@ Here, two TimePicker components are used to select the start and end time. The b
 
 Before the start time selection, the end time TimePicker is in disable state. When the start time is selected, then you will be able to select the end time or else, need to select the entire business hours 9:00 to 18:00 from the Business Hours option. Once the options are checked, both the TimePicker components goes to readonly state.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/time-picker/time-range-customization-cs1/index.ts %}
 {% endhighlight %}
@@ -66,17 +48,3 @@ Before the start time selection, the end time TimePicker is in disable state. Wh
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/time-picker/time-range-customization-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/time-picker/time-range-customization-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/time-picker/time-range-customization-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/time-picker/time-range-customization-cs1" %}
-{% endif %}

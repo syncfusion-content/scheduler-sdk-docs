@@ -17,9 +17,7 @@ The Calendar provides an option to change the first day of the week by using the
 
 The following example shows the Calendar with `Tuesday` as the first day of the week.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/calendar/getting-started-cs6/index.ts %}
 {% endhighlight %}
@@ -29,17 +27,3 @@ The following example shows the Calendar with `Tuesday` as the first day of the 
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/calendar/getting-started-cs6" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/calendar/getting-started-cs6/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/calendar/getting-started-cs6/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/calendar/getting-started-cs6" %}
-{% endif %}

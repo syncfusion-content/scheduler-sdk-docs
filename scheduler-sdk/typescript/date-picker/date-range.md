@@ -19,9 +19,7 @@ The value property depends on the min/max with respect to [`strictMode`](./stric
 
 The below example allows selecting a date within the range from 7th to 27th day in a month.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs3/index.ts %}
 {% endhighlight %}
@@ -31,19 +29,5 @@ The below example allows selecting a date within the range from 7th to 27th day 
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs3" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs3/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs3/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs3" %}
-{% endif %}
 
 > If the value of `min` or `max` properties changed through code behind, then you have to update the `value` property to set within the range.
