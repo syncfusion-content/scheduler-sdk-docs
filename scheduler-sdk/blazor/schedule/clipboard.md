@@ -107,7 +107,7 @@ To use these shortcuts, click an appointment and press **Ctrl+C** to copy or **C
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htBRDGiwVHPaRVJk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNhdWrVUDqmRncwq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 N> For Mac users, use **Cmd** instead of **Ctrl** for copy, cut, and paste operations.
 
@@ -287,7 +287,7 @@ By using these methods, you can programmatically cut, copy, and paste appointmen
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htLdDwMGVxEkzjiR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrRWVhqldVLazJe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
 
 ## Modifying content before pasting
 
@@ -450,4 +450,4 @@ In this example, the `Paste` event can be used to intercept the event details be
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VXVntmiQBcMQVeCP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rDhdCLrqaaBjkWFN?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" %}
