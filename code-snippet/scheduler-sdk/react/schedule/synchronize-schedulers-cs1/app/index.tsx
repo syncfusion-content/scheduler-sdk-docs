@@ -36,7 +36,7 @@ const App = () => {
   const scheduler1Obj = useRef<ScheduleComponent>(null);
   const scheduler2Obj = useRef<ScheduleComponent>(null);
   const group: GroupModel = { resources: ['Resources'] };
-  const timeScale: TimeScaleModel = { enable: true, interval: 2, slotCount: 1 };
+  const timeScale: TimeScaleModel = { enable: true, interval: 60, slotCount: 1 };
   const eventSettings: EventSettingsModel = { dataSource: partnerEvents };
 
   const syncPartnerSchedulers = (): void => {

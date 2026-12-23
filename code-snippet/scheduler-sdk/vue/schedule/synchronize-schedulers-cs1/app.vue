@@ -61,7 +61,7 @@ export default {
             currentView1: 'TimelineWeek',
             currentView2: 'TimelineWeek',
             views: ['TimelineWeek'],
-            timeScale: { enable: true, interval: 2, slotCount: 1 },
+            timeScale: { enable: true, interval: 60, slotCount: 1 },
             rowAutoHeight: true,
             group: { resources: ['Resources'] },
             allowMultiple: false,

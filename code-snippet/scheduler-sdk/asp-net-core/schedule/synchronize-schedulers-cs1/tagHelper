@@ -6,7 +6,7 @@
             <e-schedule-views>
                 <e-schedule-view option="TimelineWeek"></e-schedule-view>
             </e-schedule-views>
-            <e-schedule-timescale enable="true" interval="2" slotCount="1"></e-schedule-timescale>
+            <e-schedule-timescale enable="true" interval="60" slotCount="1"></e-schedule-timescale>
             <e-schedule-group resources="@ViewBag.Groups"></e-schedule-group>
             <e-schedule-resources>
                 <e-schedule-resource dataSource="@ViewBag.Resources" field="ResourceId" title="Resource" name="Resources" textField="Text" idField="Id" allowMultiple="false"></e-schedule-resource>
@@ -19,7 +19,7 @@
             <e-schedule-views>
                 <e-schedule-view option="TimelineWeek"></e-schedule-view>
             </e-schedule-views>
-            <e-schedule-timescale enable="true" interval="2" slotCount="1"></e-schedule-timescale>
+            <e-schedule-timescale enable="true" interval="60" slotCount="1"></e-schedule-timescale>
             <e-schedule-group resources="@ViewBag.Groups"></e-schedule-group>
             <e-schedule-resources>
                 <e-schedule-resource dataSource="@ViewBag.Resources" field="ResourceId" title="Resource" name="Resources" textField="Text" idField="Id" allowMultiple="false"></e-schedule-resource>
