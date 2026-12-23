@@ -1,10 +1,9 @@
 ---
 layout: post
-title: Set clear button in calendar in JavaScript Calendar control | Syncfusion
+title: How to set a clear button in JavaScript Calendar control | Syncfusion
 description: Learn here all about Set clear button in calendar in Syncfusion JavaScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Set clear button in calendar 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -23,9 +22,7 @@ To configure `clear` button in Calendar UI, do the following:
 
 Code example is as follows:
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/calendar/how-to-cs1/index.ts %}
 {% endhighlight %}
@@ -35,17 +32,3 @@ Code example is as follows:
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/how-to-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/how-to-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/how-to-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/how-to-cs1" %}
-{% endif %}

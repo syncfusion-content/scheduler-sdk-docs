@@ -4,7 +4,6 @@ title: Date time range in JavaScript Datetimepicker control | Syncfusion
 description: Learn here all about Date time range in Syncfusion JavaScript Datetimepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Date time range 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -22,9 +21,7 @@ The value property depends on the min/max with respect to [`strictMode`](./stric
 
 The below example allows selecting a date within the range from 7th to 27th day in a month.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs4/index.ts %}
 {% endhighlight %}
@@ -34,20 +31,6 @@ The below example allows selecting a date within the range from 7th to 27th day 
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs4" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs4/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs4/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs4" %}
-{% endif %}
 
 > If the value of `min` or `max` properties changed through code behind, then you have to update the `value` property to set within the range.
 
@@ -62,9 +45,7 @@ The value property depends on the minTime/maxTime with respect to [`strictMode`]
 
 The below example allows selecting a date within the range from 10:00 AM to 8:30 PM of each day.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs12/index.ts %}
 {% endhighlight %}
@@ -74,17 +55,3 @@ The below example allows selecting a date within the range from 10:00 AM to 8:30
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs12" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs12/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs12/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs12" %}
-{% endif %}
