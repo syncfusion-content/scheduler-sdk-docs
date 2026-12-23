@@ -4,9 +4,8 @@ title: Search Navigation in JavaScript DateTimePicker | Syncfusion
 description: Navigate the JavaScript DateTimePicker to a typed date and time with enableSearchNavigation, and set the delay with searchNavigationDelay.
 platform: ej2-javascript
 control: Search navigation
-publishingplatform: ##Platform_Name##
 documentation: ug
-domainurl: ##DomainURL##
+domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
 
 # Search Navigation in JavaScript DateTimePicker
