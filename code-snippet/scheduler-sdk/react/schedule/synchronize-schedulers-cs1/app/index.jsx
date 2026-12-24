@@ -30,7 +30,7 @@ const App = () => {
   const scheduler1Obj = useRef(null);
   const scheduler2Obj = useRef(null);
   const group = { resources: ['Resources'] };
-  const timeScale = { enable: true, interval: 60, slotCount: 1 };
+  const timeScale = { enable: true, interval: 60, slotCount: 2 };
   const eventSettings = { dataSource: partnerEvents };
 
   const syncPartnerSchedulers = () => {

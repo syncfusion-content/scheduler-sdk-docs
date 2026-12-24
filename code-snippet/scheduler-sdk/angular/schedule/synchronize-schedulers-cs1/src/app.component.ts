@@ -43,7 +43,7 @@ export class AppComponent {
     public views: View[] = ['TimelineWeek'];
     public currentView: View = 'TimelineWeek';
     public rowAutoHeight: boolean = true;
-    public timeScale: TimeScaleModel = { enable: true, interval: 60, slotCount: 1 };
+    public timeScale: TimeScaleModel = { enable: true, interval: 60, slotCount: 2 };
     public group: GroupModel = { resources: ['Resources'] };
     public resourceDataSource: Object[] = sharedResources;
     public eventSettings: EventSettingsModel = { dataSource: partnerEvents };
