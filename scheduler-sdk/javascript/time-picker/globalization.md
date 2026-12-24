@@ -11,9 +11,9 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 # Globalization in JavaScript Timepicker control
 
-Globalization is the combination of internalization and localization. You can adapt the component to various languages by parsing and formatting the date or number [`internationalization`](../common/internationalization/), and also add culture specific customization and translation to the text [`localization`](../common/localization/).
+Globalization is the combination of internalization and localization. You can adapt the component to various languages by parsing and formatting the date or number [`internationalization`](https://ej2.syncfusion.com/javascript/documentation/common/internationalization/), and also add culture specific customization and translation to the text [`localization`](https://ej2.syncfusion.com/javascript/documentation/common/localization/).
 
-By default, the time format and meridian names are specific to the `American English` culture. It utilizes the [Essential<sup style="font-size:70%">&reg;</sup> JavaScript 2 Internationalization](../common/internationalization/) package to parse and format the date object based on the culture by using the official [`UNICODE CLDR`](http://cldr.unicode.org/) JSON data. It provides the `loadCldr` method to load culture specific CLDR JSON data. To use a different culture other than `English`, follow the steps below:
+By default, the time format and meridian names are specific to the `American English` culture. It utilizes the [Essential<sup style="font-size:70%">&reg;</sup> JavaScript 2 Internationalization](https://ej2.syncfusion.com/javascript/documentation/common/internationalization/) package to parse and format the date object based on the culture by using the official [`UNICODE CLDR`](http://cldr.unicode.org/) JSON data. It provides the `loadCldr` method to load culture specific CLDR JSON data. To use a different culture other than `English`, follow the steps below:
 
 * Install the `CLDR-Data` package by using the following command (installs all the CLDR JSON data). To know more about CLDR-Data refer to the [`CLDR-Data`](https://cldr.unicode.org/index/cldr-spec/cldr-json-bindings) link.
 
@@ -68,7 +68,7 @@ System.import('app');
 
 ```
 
-* Use the [`loadCldr`](../common/internationalization#cldr-data-dependencies) method to load the culture specific CLDR JSON data from the installed location to `app.ts` file.
+* Use the [`loadCldr`](https://ej2.syncfusion.com/javascript/documentation/common/internationalization#cldr-data-dependencies) method to load the culture specific CLDR JSON data from the installed location to `app.ts` file.
 
 * TimePicker displayed `Sunday` as the first day of week based on default culture ("en-US"). If you want to display the TimePicker with loaded culture's first day of week, you need to import `weekdata.json` file from the `cldr-data/suppemental` as given in the code example.
 
@@ -87,7 +87,7 @@ loadCldr(
 
 ```
 
-* Before changing to a culture other than `English`, ensure that the locale text for the concerned culture is loaded through [`L10n.load`](../api/base/l10n#load) method.
+* Before changing to a culture other than `English`, ensure that the locale text for the concerned culture is loaded through [`L10n.load`](https://ej2.syncfusion.com/javascript/documentation/api/base/l10n#load) method.
 
 ```ts
 
@@ -103,7 +103,7 @@ L10n.load({
 
  ```
 
-* Set the culture by using the [`locale`](../api/timepicker#locale) property. In the following code example, the TimePicker component is initialized in `German` culture with corresponding localized text.
+* Set the culture by using the [`locale`](https://ej2.syncfusion.com/javascript/documentation/api/timepicker#locale) property. In the following code example, the TimePicker component is initialized in `German` culture with corresponding localized text.
 
 ```ts
 
@@ -170,9 +170,9 @@ The following example demonstrates the TimePicker in `German` culture.
 
 ## Right-To-Left
 
-The TimePicker supports RTL (right-to-left) functionality for languages like Arabic and Hebrew to displays the text in the right-to-left direction. Use [`enableRtl`](../api/timepicker#enablertl) property to set the RTL direction.
+The TimePicker supports RTL (right-to-left) functionality for languages like Arabic and Hebrew to displays the text in the right-to-left direction. Use [`enableRtl`](https://ej2.syncfusion.com/javascript/documentation/api/timepicker#enablertl) property to set the RTL direction.
 
-The code example demonstrates the TimePicker component in `Arabic` culture. It also explains how to set localized text to the placeholder using [`L10n.load`](../api/base/l10n#load) method.
+The code example demonstrates the TimePicker component in `Arabic` culture. It also explains how to set localized text to the placeholder using [`L10n.load`](https://ej2.syncfusion.com/javascript/documentation/api/base/l10n#load) method.
 
  ```ts
 

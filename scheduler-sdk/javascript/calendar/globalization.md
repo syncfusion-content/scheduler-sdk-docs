@@ -11,7 +11,7 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 # Globalization in JavaScript Calendar control
 
-Globalization is the combination of  adapting the component to various languages by means of parsing and formatting the date or number [`Internationalization`](../common/internationalization/) and also by adding cultural specific customizations and translating the text [`localization`](../common/localization/)
+Globalization is the combination of  adapting the component to various languages by means of parsing and formatting the date or number [`Internationalization`](https://ej2.syncfusion.com/javascript/documentation/common/internationalization/) and also by adding cultural specific customizations and translating the text [`localization`](https://ej2.syncfusion.com/javascript/documentation/common/localization/)
 
 By default, the Calendar date format, week, and month names are specific to American English culture. It uses the [Essential<sup style="font-size:70%">&reg;</sup> JavaScript 2 Internationalization](https://ej2.syncfusion.com/documentation/common/internationalization/) package to parse and format date object based on the culture using the official [`UNICODE CLDR`](http://cldr.unicode.org/) JSON data. It provides the [`loadCldr`](https://ej2.syncfusion.com/documentation/common/internationalization/#loading-culture-data) method to load the culture-specific CLDR JSON data.
 
@@ -87,14 +87,14 @@ loadCldr(
     require('cldr-data/supplemental/weekdata.json')); // To load the culture based first day of week
 ```
 
-> The [`Localization`](../api/base/l10n) library allows you to localize default text content of the Calendar. The Calendar component has static text for  **today** feature that can be changed to other cultures (Arabic, Deutsch, French, etc.) by defining the [`locale`](../api/calendar#locale) value and translation object.
+> The [`Localization`](https://ej2.syncfusion.com/javascript/documentation/api/base/l10n) library allows you to localize default text content of the Calendar. The Calendar component has static text for  **today** feature that can be changed to other cultures (Arabic, Deutsch, French, etc.) by defining the [`locale`](https://ej2.syncfusion.com/javascript/documentation/api/calendar#locale) value and translation object.
 
 Locale keywords |Text
 -----|-----
 today | Name of the button to choose Today date.
 
 * Before changing the culture other than `English`, ensure that locale text for the concerned culture is loaded through `load` method of
-[L10n](../api/base/l10n#load) class.
+[L10n](https://ej2.syncfusion.com/javascript/documentation/api/base/l10n#load) class.
 
 ```ts
 
@@ -109,7 +109,7 @@ L10n.load({
 });
 ```
 
-* Set the culture by using the [`locale`](../api/calendar#locale) property. The code example initializes the Calendar component in the `German` culture.
+* Set the culture by using the [`locale`](https://ej2.syncfusion.com/javascript/documentation/api/calendar#locale) property. The code example initializes the Calendar component in the `German` culture.
 
 ```ts
 import { Calendar } from '@syncfusion/ej2-calendars';
@@ -169,7 +169,7 @@ The following example displays the Calendar in `German` culture.
 ## Right-to-left
 
 The Calendar supports right-to-left functionality for languages like Arabic,  Hebrew, etc. to display text in the right-to-left direction. Use
-[`enableRtl`](../api/calendar#enablertl) property to set the RTL direction.
+[`enableRtl`](https://ej2.syncfusion.com/javascript/documentation/api/calendar#enablertl) property to set the RTL direction.
 
 The following code example initializes the Calendar component in `Arabic` culture.
 
