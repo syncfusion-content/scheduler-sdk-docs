@@ -10,7 +10,7 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 # Virtual Scrolling in JavaScript Scheduler
 
-To improve performance when loading many resources and events, the Scheduler supports virtual scrolling, which loads resources and events on demand as the user scrolls and reduces initial render time and memory usage. Enable virtual scrolling by setting [`allowVirtualScrolling`](../api/schedule/viewsModel#allowvirtualscrolling) to `true` in the view settings. The Agenda view also supports virtual loading of events via the same property.
+To improve performance when loading many resources and events, the Scheduler supports virtual scrolling, which loads resources and events on demand as the user scrolls and reduces initial render time and memory usage. Enable virtual scrolling by setting [`allowVirtualScrolling`](https://ej2.syncfusion.com/javascript/documentation/api/schedule/viewsmodel#allowvirtualscrolling) to `true` in the view settings. The Agenda view also supports virtual loading of events via the same property.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
@@ -31,7 +31,7 @@ Lazy loading lets the Scheduler request appointment data on demand for the curre
 
 By default, the Scheduler requests all appointments for the configured date range. When lazy loading is enabled, the Scheduler queries the server whenever new resources come into view due to scrolling. These requests typically include the resource IDs currently visible (often as a comma-separated string) and the current date range. On the server, parse the resource IDs to return only the appointments required for the visible resources.
 
-Enable lazy loading by setting [`enableLazyLoading`](../api/schedule/viewsModel#enablelazyloading) to `true` in the view settings.
+Enable lazy loading by setting [`enableLazyLoading`](https://ej2.syncfusion.com/javascript/documentation/api/schedule/viewsmodel#enablelazyloading) to `true` in the view settings.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
