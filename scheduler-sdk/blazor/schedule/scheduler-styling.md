@@ -96,7 +96,7 @@ This CSS selector targets the work cells in the vertical views (Day, Week, and W
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXLdZcWchbLFYygM?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in vertical views](images/blazor-scheduler-verticalview-workcells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rNhdMBVqWUViBKYi?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in vertical views](images/blazor-scheduler-verticalview-workcells.webp)" %}
 
 ## Work cells in month view of Scheduler
 
@@ -139,7 +139,7 @@ This CSS selector targets the work cells in the month view of the Blazor Schedul
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BDLRDcimhvSIoZyZ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in month view](images/blazor-scheduler-monthview-workcells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDVRirLKNUhWrxow?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in month view](images/blazor-scheduler-monthview-workcells.webp)" %}
 
 ### Work cells of other month in month view of Scheduler
 
@@ -183,7 +183,7 @@ This CSS selector targets the work cells that represent days from adjacent month
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htVdNwscBvnVudwk?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Other month work cells in month view](images/blazor-scheduler-othermonth-workcells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZhRWVhUdVyOEGIl?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Other month work cells in month view](images/blazor-scheduler-othermonth-workcells.webp)" %}
 
 ### Work cells in timeline views of Scheduler
 
@@ -228,7 +228,7 @@ This CSS selector targets the work cells in the standard timeline views of the S
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BjLnZGWQqtBsyoGh?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in timeline views](images/blazor-scheduler-timelineview-workcells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXVnshrAfyEAeBAd?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in timeline views](images/blazor-scheduler-timelineview-workcells.webp)" %}
 
 ### Work cells in timeline month view of Scheduler
 
@@ -271,7 +271,7 @@ This CSS selector targets the work cells in the timeline month view of the Blazo
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hDLdXQicKNgTQKjO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in timeline month views](images/blazor-scheduler-timelinemonth-workcells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BZhRMhVqKDGeqzYW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in timeline month views](images/blazor-scheduler-timelinemonth-workcells.webp)" %}
 
 ### Work cells in timeline year view of Scheduler
 
@@ -314,7 +314,7 @@ This CSS selector targets the work cells in the timeline year view of the Blazor
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVRNciQUNxVaFrp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in timeline year views](images/blazor-scheduler-timelineyear-workcells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjVniLVKbyyQnDLW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in timeline year views](images/blazor-scheduler-timelineyear-workcells.webp)" %}
 
 ### Work cells of other month in timeline year view of Scheduler
 
@@ -357,7 +357,7 @@ This CSS selector targets the work cells representing days from adjacent months 
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hjVHXcMGqhCNmywI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in timeline other month views](images/blazor-scheduler-timeline-othermonth-workcells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZBRshBALpgLPriq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in timeline other month views](images/blazor-scheduler-timeline-othermonth-workcells.webp)" %}
 
 ### Work cells in month agenda view of Scheduler
 
@@ -399,7 +399,7 @@ This CSS selector targets the work cells in the month agenda view of the Schedul
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VDLnNQCQgxUuzwjF?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in month agenda view](images/blazor-scheduler-monthagenda-workcells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtVnCVBKDsGRlhQs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work cells in month agenda view](images/blazor-scheduler-monthagenda-workcells.webp)" %}
 
 ### Work cells of other month in month agenda view of Scheduler
 
@@ -446,7 +446,7 @@ This CSS selector targets the work cells representing days that belong to adjace
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rZBRjcCwUdnqqnxx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Other month work cells in month agenda view](images/blazor-scheduler-monthagenda-othermonth-workcells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDVRWVVgZuqmQnrq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Other month work cells in month agenda view](images/blazor-scheduler-monthagenda-othermonth-workcells.webp)" %}
 
 
 ### Work cells of other month in year view of Scheduler
@@ -489,7 +489,7 @@ This CSS selector targets the work cells representing days from adjacent months 
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hDBHZwswKdQHFEUF?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Other month work cells in Year view](images/blazor-scheduler-yearview-othermonth-workcells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZLdsrhgeaoTEcuz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Other month work cells in Year view](images/blazor-scheduler-yearview-othermonth-workcells.webp)" %}
 
 
 ### All-day cells in vertical views of Scheduler
@@ -534,7 +534,7 @@ This CSS selector targets the all-day cells in the vertical views (Day, Week, an
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rDLdjcCmKHOMpSTo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[All-Day cells in vertical view](images/blazor-scheduler-Alldaycells-verticalview.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LNhRWhBgKPqyXFff?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[All-Day cells in vertical view](images/blazor-scheduler-Alldaycells-verticalview.webp)" %}
 
 
 ### Work hour cells in vertical views of Scheduler
@@ -579,7 +579,7 @@ This CSS selector targets the work hour cells in vertical views (Day, Week, Work
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXVRjcsQUwhGePmT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work hour cells in vertical view](images/blazor-scheduler-work-hour-cells-verticalview.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXVxMVrghDCyrPJp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work hour cells in vertical view](images/blazor-scheduler-work-hour-cells-verticalview.webp)" %}
 
 
 ### Work day cells in month view of Scheduler
@@ -623,7 +623,7 @@ This CSS selector targets the work day cells in the month view of the Scheduler.
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htrRjQCQUQfsvlQo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work day cells in month view](images/blazor-scheduler-work-Day-cells-monthview.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rZLRCBBgmZpmIcWG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work day cells in month view](images/blazor-scheduler-work-Day-cells-monthview.webp)" %}
 
 
 ### Work day cells in month agenda view of Scheduler
@@ -667,7 +667,7 @@ This CSS selector targets the work day cells that represent the days in the mont
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hXhnXQWQgGnTxSXQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work day cells in month agenda view](images/blazor-scheduler-work-day-cells-monthagenda-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rtBHirhUEbVwwgFj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work day cells in month agenda view](images/blazor-scheduler-work-day-cells-monthagenda-view.webp)" %}
 
 
 ### Work hour cells in timeline views of Scheduler
@@ -712,7 +712,7 @@ This CSS selector targets the work hour cells in the timeline views (TimelineDay
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hDBxXwicUwRFSMGB?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work hour cells in timeline view](images/blazor-scheduler-work-hour-cells-timeline-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNhxMVVAARMLVQXJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work hour cells in timeline view](images/blazor-scheduler-work-hour-cells-timeline-view.webp)" %}
 
 
 ### Work day cells in timeline month view of Scheduler
@@ -756,7 +756,7 @@ This CSS selector targets the work day cells in the timeline month view of the S
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LtVxXwWcgGcQZrKr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work day cells in timeline month view](images/blazor-scheduler-work-day-cells-timeline-monthview.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rthRihhKYUkOhiAE?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work day cells in timeline month view](images/blazor-scheduler-work-day-cells-timeline-monthview.webp)" %}
 
 
 ### Work day cells in timeline year view of Scheduler
@@ -800,7 +800,7 @@ This CSS selector targets the work day cells in the timeline year view of the Sc
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BXrxZQiGUGvUwhwz?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work day cells in timeline year view](images/blazor-scheduler-work-day-cells-timeline-yearview.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VNBxChVqktpjKRwT?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Work day cells in timeline year view](images/blazor-scheduler-work-day-cells-timeline-yearview.webp)" %}
 
 ### Appointments in vertical views of Scheduler
 
@@ -855,7 +855,7 @@ This CSS selector targets the regular appointments that appear in vertical views
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZVdNciQqwFFEDKp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in vertical view](images/blazor-scheduler-appointments-vertical-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/rXLHirBUqjSHdpRJ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in vertical view](images/blazor-scheduler-appointments-vertical-view.webp)" %}
 
 ### All-day appointments in vertical views of Scheduler
 
@@ -911,7 +911,7 @@ This CSS selector targets the all-day appointments that appear in the vertical v
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VjhdXQMQgmYzhvEF?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[All day appointments in vertical view](images/blazor-scheduler-allday-appointments-vertical-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VDhxMhhKGhJUuNiG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[All day appointments in vertical view](images/blazor-scheduler-allday-appointments-vertical-view.webp)" %}
 
 ### Appointments in month view of Scheduler
 
@@ -964,7 +964,7 @@ This CSS selector targets appointment elements in the month view of the Blazor S
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VXVHDcCwqPXZVMUp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in month view](images/blazor-scheduler-appointments-month-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrnMhBUXbSytlHo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in month view](images/blazor-scheduler-appointments-month-view.webp)" %}
 
 ### Appointments in timeline views of Scheduler
 
@@ -1016,7 +1016,7 @@ This CSS selector targets appointment elements in the timeline views of the Blaz
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZrxjwWcgFteogCU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in timeline view](images/blazor-scheduler-appointments-Timeline-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BNVdWVLqGVUgdoFo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in timeline view](images/blazor-scheduler-appointments-Timeline-view.webp)" %}
 
 ### Appointments in timeline month view of Scheduler
 
@@ -1069,7 +1069,7 @@ This CSS selector targets appointment elements specifically in the timeline mont
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rNLntwMmqbsWLVJQ?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in timeline Month view](images/blazor-scheduler-appointments-TimelineMonth-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/htBniVhgYwoPOrbm?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in timeline Month view](images/blazor-scheduler-appointments-TimelineMonth-view.webp)" %}
 
 ### Appointments in timeline year view of Scheduler
 
@@ -1121,7 +1121,7 @@ This CSS selector targets appointment elements specifically in the timeline year
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BXrHDwsGgbsGMnoU?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in timeline year view](images/blazor-scheduler-appointments-TimelineYear-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BXBRWLVqsFkBRmMx?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in timeline year view](images/blazor-scheduler-appointments-TimelineYear-view.webp)" %}
 
 ### Appointments in year view of Scheduler
 
@@ -1169,7 +1169,7 @@ This CSS selector targets appointment elements specifically in the year view of 
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VZhRXwiwKPVhsWBP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments indicator in year view](images/blazor-scheduler-appointments-Year-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjrRMVrquQVIiOSr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments indicator in year view](images/blazor-scheduler-appointments-Year-view.webp)" %}
 
 ### Appointments in agenda view of Scheduler
 
@@ -1220,7 +1220,7 @@ This CSS selector targets appointment elements specifically in the agenda view o
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/VtBnjcWmqlJxLYrP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in agenda view](images/blazor-scheduler-appointments-agenda-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BDhRCrVgjzjRWSBe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in agenda view](images/blazor-scheduler-appointments-agenda-view.webp)" %}
 
 ### Appointments in month agenda view of Scheduler
 
@@ -1274,7 +1274,7 @@ This CSS selector targets appointment elements specifically in the month agenda 
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/htVdjmWGgPIAkELW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in month agenda view](images/blazor-scheduler-appointments-monthAgenda-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/BjBRsBhgegWuqxfI?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Appointments in month agenda view](images/blazor-scheduler-appointments-monthAgenda-view.webp)" %}
 
 ### Blocked appointments in Scheduler
 
@@ -1330,7 +1330,7 @@ This CSS selector targets appointment elements specifically designated as blocke
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hZrdZQMcKFRBVLEC?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blocked Appointment in schedule](images/blazor-scheduler-blocked-appointments.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hXLRMrLgfezUtCMG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Blocked Appointment in schedule](images/blazor-scheduler-blocked-appointments.webp)" %}
 
 ### Read-only appointments in Scheduler
 
@@ -1384,7 +1384,7 @@ This CSS selector targets appointment elements that are specifically marked as r
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/hDVRtmswglGHdrqP?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[ReadOnly Appointment in schedule](images/blazor-scheduler-readonly-appointments.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VjVnMLhqCoVZqaKj?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[ReadOnly Appointment in schedule](images/blazor-scheduler-readonly-appointments.webp)" %}
 
 ### Selected appointments in Scheduler
 
@@ -1439,7 +1439,7 @@ This CSS selector targets appointment elements that are specifically marked as s
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LjVdZGWmqlYZQPLo?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Selected Appointment in schedule](images/blazor-scheduler-selected-appointments.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LthniVVUYnimxofW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Selected Appointment in schedule](images/blazor-scheduler-selected-appointments.webp)" %}
 
 ### Selected cells in Scheduler
 
@@ -1493,7 +1493,7 @@ This CSS selector targets the cells that are specifically marked as selected in 
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZrdDQCGKEDEwAGr?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Selected cells in schedule](images/blazor-scheduler-selected-cells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjhnMrhqGobAPidL?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Selected cells in schedule](images/blazor-scheduler-selected-cells.webp)" %}
 
 ### Header cells in Scheduler
 
@@ -1544,7 +1544,7 @@ This CSS selector targets the cells that are specifically marked as header cells
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/BDLxXwWwUkWlPQyG?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Header cells in schedule](images/blazor-scheduler-header-cells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDVdWVVAhinRptfe?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Header cells in schedule](images/blazor-scheduler-header-cells.webp)" %}
 
 ### Resource cells in vertical views of Scheduler
 
@@ -1616,7 +1616,7 @@ This CSS selector targets the cells that are specifically marked as resource cel
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LjLRtciQKEqXKyPW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Resource cells in schedule](images/blazor-scheduler-resource-cells.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hDrHMBhqHgMUVdGb?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Resource cells in schedule](images/blazor-scheduler-resource-cells.webp)" %}
 
 ### Resource cells in month views of Scheduler
 
@@ -1689,7 +1689,7 @@ This CSS selector targets the resource cells in the Blazor Scheduler Month view.
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LZBRZmWwAuJchhTH?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Resource cells in month view](images/blazor-scheduler-resource-cells-month-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hjrHWVLKtiLHzobp?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Resource cells in month view](images/blazor-scheduler-resource-cells-month-view.webp)" %}
 
 ### Resource cells in timeline views of Scheduler
 
@@ -1763,7 +1763,7 @@ This CSS selector targets the cells that are specifically marked as resource cel
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rjVdtmWcqkydJjMR?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Resource cells in timeline view](images/blazor-scheduler-resource-cells-timeline-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXrRshrqJMsGlSkO?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Resource cells in timeline view](images/blazor-scheduler-resource-cells-timeline-view.webp)" %}
 
 ### Resource cells in timeline month views of Scheduler
 
@@ -1835,7 +1835,7 @@ This CSS selector targets the cells that are specifically marked as resource cel
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rZrHtcCcKEdosPTs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Resource cells in timeline month view](images/blazor-scheduler-resource-cells-timeline-month-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/VtBnCLLAGzejORSq?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Resource cells in timeline month view](images/blazor-scheduler-resource-cells-timeline-month-view.webp)" %}
 
 ### Resource cells in timeline month views of scheduler.
 
@@ -1907,7 +1907,7 @@ This CSS selector targets the cells that are specifically marked as resource cel
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/rZrHtcCcKEdosPTs?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Resource cells in timeline month view](images/blazor-scheduler-resource-cells-timeline-month-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/LXrnMLhAjBWRHJfg?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Resource cells in timeline month view](images/blazor-scheduler-resource-cells-timeline-month-view.webp)" %}
 
 ### Parent and child resource cells in timeline views of scheduler.
 
@@ -1995,4 +1995,4 @@ This CSS selector targets the parent and child resource cells in the timeline vi
 
 ```
 
-{% previewsample "https://blazorplayground.syncfusion.com/embed/LNhnjGiGqOckJIkA?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Parent and child resource cells in timeline month view](images/blazor-scheduler-parentandchild-resource-cells-timeline-month-view.webp)" %}
+{% previewsample "https://blazorplayground.syncfusion.com/embed/hZLdiLBKyQaeAfzW?appbar=false&editor=false&result=true&errorlist=false&theme=fluent2" backgroundimage "[Parent and child resource cells in timeline month view](images/blazor-scheduler-parentandchild-resource-cells-timeline-month-view.webp)" %}
