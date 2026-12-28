@@ -10,8 +10,8 @@
         <e-schedule-resource dataSource="@ViewBag.Rooms" field="RoomId" title="Room" name="Rooms" textField="text" idField="id" groupIDField="buildingId"></e-schedule-resource>
     </e-schedule-resources>
     <e-schedule-eventsettings dataSource="@ViewBag.datasource"></e-schedule-eventsettings>
-    <e-schedule-groupsummary enable="true" resources="@ViewBag.SummaryResources" cellUnit="Hour" template="<strong class='group-summary-template'>${eventData.length} events</strong>"></e-schedule-groupsummary>
-    <e-schedule-summaryrow enable="true" cellUnit="Date"></e-schedule-summaryrow>
+    <e-schedule-groupsummary enable="true" resources="@ViewBag.SummaryResources" cellUnit="@SummaryCellUnit.Hour" template="<strong class='group-summary-template'>${eventData.length} events</strong>"></e-schedule-groupsummary>
+    <e-schedule-summaryrow enable="true" cellUnit="@SummaryCellUnit.Date"></e-schedule-summaryrow>
     <e-schedule-summarycolumn enable="true"></e-schedule-summarycolumn>
 </ejs-schedule>
 

@@ -66,12 +66,9 @@
 
     function onActionComplete(args) {
         if (args.requestType === 'eventChanged' || args.requestType === 'eventCreated' || args.requestType === 'eventRemoved') {
-            // The events array is shared, so the partner only needs to re-read it.
-            if (this === getScheduler1()) {
-                getScheduler2().refreshEvents();
-            } else {
-                getScheduler1().refreshEvents();
-            }
+            var partner = this === getScheduler1() ? getScheduler2() : getScheduler1();
+            partner.eventSettings.dataSource = this.eventSettings.dataSource;
+            partner.refreshEvents();
         }
         if (args.requestType === 'viewNavigate' || args.requestType === 'dateNavigate') {
             syncPartnerSchedulers();
