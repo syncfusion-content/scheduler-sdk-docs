@@ -4,7 +4,6 @@ title: Show dates of other months in JavaScript Calendar control | Syncfusion
 description: Learn here all about Show dates of other months in Syncfusion JavaScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Show dates of other months 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -28,9 +27,7 @@ Using the styles below, you can bring the dates of other months to visibility fr
 }
 ```
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/calendar/how-to-othermonth-cs1/index.ts %}
 {% endhighlight %}
@@ -40,17 +37,3 @@ Using the styles below, you can bring the dates of other months to visibility fr
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/how-to-othermonth-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/how-to-othermonth-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/how-to-othermonth-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/how-to-othermonth-cs1" %}
-{% endif %}

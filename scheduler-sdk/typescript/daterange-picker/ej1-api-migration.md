@@ -4,7 +4,6 @@ title: Ej1 api migration in TypeScript Daterangepicker control | Syncfusion
 description: Learn here all about Ej1 api migration in Syncfusion TypeScript Daterangepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Ej1 api migration 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

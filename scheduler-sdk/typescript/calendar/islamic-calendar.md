@@ -4,7 +4,6 @@ title: Islamic calendar in TypeScript Calendar control | Syncfusion
 description: Learn here all about Islamic calendar in Syncfusion TypeScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Islamic calendar 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -22,9 +21,7 @@ By default, calendar mode is in **Gregorian**. You can enable the Islamic mode b
 
 The following example demonstrates how to display the Islamic Calendar (Hijri Calendar).
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/calendar/islamic-calendar-cs1/index.ts %}
 {% endhighlight %}
@@ -34,17 +31,3 @@ The following example demonstrates how to display the Islamic Calendar (Hijri Ca
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/calendar/islamic-calendar-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/calendar/islamic-calendar-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/calendar/islamic-calendar-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/calendar/islamic-calendar-cs1" %}
-{% endif %}

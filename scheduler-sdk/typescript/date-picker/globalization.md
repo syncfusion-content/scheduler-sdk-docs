@@ -4,7 +4,6 @@ title: Globalization in TypeScript Datepicker control | Syncfusion
 description: Learn here all about Globalization in Syncfusion TypeScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Globalization 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -87,7 +86,7 @@ loadCldr(
     );
 ```
 
-> The `Localization` library allows you to localize default text content of the DatePicker. The DatePicker component has static text for  **today** feature that can be changed to other cultures (Arabic, Deutsch, French, etc.) by defining the [`locale`](../api/datepicker/#locale) value and translation object.
+> The `Localization` library allows you to localize default text content of the DatePicker. The DatePicker component has static text for  **today** feature that can be changed to other cultures (Arabic, Deutsch, French, etc.) by defining the [`locale`](../api/datepicker#locale) value and translation object.
 
 Locale keywords |Text
 -----|-----
@@ -95,7 +94,7 @@ today | Name of the button to choose Today date.
 placeholder | Hint to describe expected value in input element.
 
 * Before changing the culture other than `English`, ensure that locale text for the concerned culture is loaded through `load` method of
-[L10n](../api/base/l10n/#load) class.
+[L10n](../api/base/l10n#load) class.
 
 ```ts
 
@@ -111,7 +110,7 @@ L10n.load({
 });
 ```
 
-* Set the culture by using the [`locale`](../api/datepicker/#locale) property. The below code example, initialize the DatePicker component in `German` culture with corresponding localized text.
+* Set the culture by using the [`locale`](../api/datepicker#locale) property. The below code example, initialize the DatePicker component in `German` culture with corresponding localized text.
 
 ```ts
 //Load the L10n from ej2-base
@@ -136,9 +135,7 @@ datepickerObject.appendTo('#element');
 
 The following example demonstrates the DatePicker in `German` culture.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/date-picker/internationalization-cs1/index.ts %}
 {% endhighlight %}
@@ -149,24 +146,10 @@ The following example demonstrates the DatePicker in `German` culture.
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/internationalization-cs1" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/internationalization-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/internationalization-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/internationalization-cs1" %}
-{% endif %}
-
 ## Right-To-Left
 
 The DatePicker supports right-to-left functionality for languages like Arabic, Hebrew to displays the text in the right-to-left direction. Use
-[`enableRtl`](../api/datepicker/#enablertl) property to set the RTL direction.
+[`enableRtl`](../api/datepicker#enablertl) property to set the RTL direction.
 
 ```ts
 
@@ -204,11 +187,9 @@ datepickerobject.appendTo('#element');
 ```
 
 The below code example demonstrates the DatePicker component in `Hebrew` culture and also explains how to set the localized text to
-the placeholder using `load` method of [L10n](../api/base/l10n/#load) class.
+the placeholder using `load` method of [L10n](../api/base/l10n#load) class.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/date-picker/rtl-cs1/index.ts %}
 {% endhighlight %}
@@ -218,17 +199,3 @@ the placeholder using `load` method of [L10n](../api/base/l10n/#load) class.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/rtl-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/rtl-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/rtl-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/rtl-cs1" %}
-{% endif %}
