@@ -1701,21 +1701,39 @@ public partial class MainPage : ContentPage
 
 ![sticky resources rows in timeline view in .NET MAUI Scheduler.](images/resource-view/sticky-resource-view-timeline.gif)
 
-N> Only leaf resources are pinned, and invalid IDs are ignored. Sticky rows are inactive in non-timeline views, hierarchical resource views, and adaptive horizontal resource layouts.
+### Customize the sticky resource row height
 
-### Customize the sticky area height
-
-The [StickyResourceHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_StickyResourceHeight) property sets the total height of the visible sticky area. By default, it is `-1`, and the area height is the smaller of the sticky content height and the height of three sticky rows. A positive value sets the height of the whole area, which is limited so that the scrollable body keeps at least 30 pixels.
+The [StickyResourceHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_StickyResourceHeight) property allows you to customize the height of the sticky resource area. By default, the height is automatically adjusted based on the available content. You can specify a custom height to control the space occupied by the sticky resource area.
 
 {% tabs %}
-{% highlight C# hl_lines="4" %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
 
-this.scheduler.ResourceView = new SchedulerResourceView
+<ContentPage
+    . . .
+    xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <scheduler:SfScheduler x:Name="Scheduler" View="TimelineDay">
+        <scheduler:SfScheduler.ResourceView>
+            <scheduler:SchedulerResourceView StickyResourceHeight="80"/>
+        </scheduler:SfScheduler.ResourceView>
+    </schedule:SfScheduler>
+</ContentPage>
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+
+using Syncfusion.Maui.Scheduler;
+using System.Collections.ObjectModel;
+
+. . .
+public partial class MainPage : ContentPage
 {
-    Resources = resources,
-    StickyResourceHeight = 150,
-    StickyResourceIds = new ObservableCollection<object> { "1000", "1002" }
-};
+    public MainPage()
+    {
+        InitializeComponent();
+		this.scheduler.ResourceView.StickyResourceHeight = 80;
+    }
+}
 
 {% endhighlight %}
 {% endtabs %}
