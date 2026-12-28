@@ -4,7 +4,6 @@ title: Style appearance in TypeScript Datetimepicker control | Syncfusion
 description: Learn here all about Style appearance in Syncfusion TypeScript Datetimepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Style appearance 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -52,7 +51,7 @@ Use the following CSS to customize the time picker popup in the DateTimePicker
 
 Please check the below section, to customize the style and appearance of the Calendar component in the DateTimePicker
 
-[Customizing Calendar's style and appearance](../calendar/style-appearance/)
+[Customizing Calendar's style and appearance](../calendar/style-appearance)
 
 ## Full screen mode support in mobiles and tablets
 

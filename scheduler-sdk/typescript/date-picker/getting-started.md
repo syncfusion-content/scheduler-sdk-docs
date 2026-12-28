@@ -4,7 +4,6 @@ title: Getting started with TypeScript Datepicker control | Syncfusion
 description:  Checkout and learn about Getting started with TypeScript Datepicker control of Syncfusion Essential JS 2 and more details.
 platform: scheduler-sdk
 control: Getting started 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -75,11 +74,7 @@ The quickstart application is preconfigured to use the **Material** theme in the
 {% tabs %}
 {% highlight css tabtitle="style.css" %}
 
-@import "../../node_modules/@syncfusion/ej2-base/styles/material.css";
-@import "../../node_modules/@syncfusion/ej2-buttons/styles/material.css";
-@import "../../node_modules/@syncfusion/ej2-inputs/styles/material.css";
-@import "../../node_modules/@syncfusion/ej2-popups/styles/material.css";
-@import "../../node_modules/@syncfusion/ej2-calendars/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-fluent2-theme/styles/datepicker/index.css";
 
 {% endhighlight %}
 {% endtabs %}
