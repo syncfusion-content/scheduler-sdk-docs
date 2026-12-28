@@ -4,7 +4,6 @@ title: Css customization in TypeScript Timepicker control | Syncfusion
 description: Learn here all about Css customization in Syncfusion TypeScript Timepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Css customization 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -31,9 +30,7 @@ state by using `e-custom-style` class. Following is the list of available classe
 | e-hover | Applied to LI element hovering time. |
 | e-active | Applied to active LI element. |
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/time-picker/how-to-cs1/index.ts %}
 {% endhighlight %}
@@ -43,17 +40,3 @@ state by using `e-custom-style` class. Following is the list of available classe
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/how-to-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/how-to-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/time-picker/how-to-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/time-picker/how-to-cs1" %}
-{% endif %}
