@@ -10,18 +10,13 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 # Fixed Rows in ASP.NET MVC Scheduler
 
-Fixed rows pin selected resource rows at the top of a Timeline view while the other rows scroll vertically beneath them. Pinned resources stay visible, so users can compare them with any other resource without losing their place.
+The ASP.NET MVC Scheduler supports fixed rows that keep selected resource rows visible at the top of Timeline views while other resources scroll vertically. This lets users monitor important resources and compare schedules without losing visibility.
 
-Typical uses include meeting rooms, support teams, critical equipment, and personal schedules.
-
-| Capability | What it gives you |
-|------------|-------------------|
-| Initial pinning | Pin resources from the data source with a Boolean field. |
-| Hierarchy support | Pin a parent resource together with its child resources. |
-| Separator | Show a plain line or a fully templated strip between pinned and scrolling rows. |
-| Events and API | Track or cancel pin changes, and read the pinned resources at any time. |
+Fixed rows are useful for workforce planning, equipment scheduling, meeting room management, and other scenarios that require continuous visibility of specific resources.
 
 ## Enable fixed rows
+
+Configure fixed rows in the group settings and use a supported Timeline view. The fixed region stays above the vertically scrollable resource rows and requires at least one row to remain scrollable. If all resources become fixed, the Scheduler returns the last fixed block to the scrolling region.
 
 1. Configure resource grouping with the `Group` property and its `Resources` option.
 2. Set `Enable` to `true` in the [`FixedRows`](https://ej2.syncfusion.com/documentation/api/schedule/group#fixedrows) option of the group, using the `FixedRows` builder.
@@ -46,11 +41,11 @@ The fixed region needs at least one scrolling row below it. If every resource is
 )
 ```
 
-## Set the initial fixed resources
+## Set initially fixed resources
 
 Map a Boolean field of the resource data with the [`FixedField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#fixedfield) property. Its default value is `Fixed`, and the field name in the resource data is case sensitive.
 
-Resources whose value is `true` start in the fixed region, in resource order.
+Resources whose value is `true` start in the fixed region, in resource order. The field is read from each resource record; for example, `FixedField("fixed")` maps the model’s Boolean `fixed` property. Fixed resources retain their relative resource order.
 
 ```csharp
 public List<MemberData> GetMembers()
@@ -156,9 +151,9 @@ A template expression runs with the template context as `data`, so it can read t
 </script>
 ```
 
-## Pin resource hierarchies
+## Fixed rows with hierarchical resources
 
-When resources have child levels, pinning moves a parent and its children as one block.
+When resources have child levels, pinning moves a parent and its children as one block. For example, when employees are grouped under departments, pinning Development keeps that parent and its employee rows together in the fixed region, while pinning an employee alone fixes only that child. The `path` template value lists ancestor resource names from the outermost parent inward.
 
 * Pinning a child moves only that child.
 * Pinning the parent of an already pinned child joins the child to the parent's block.
@@ -166,7 +161,7 @@ When resources have child levels, pinning moves a parent and its children as one
 * Expanding and collapsing a parent inside the fixed region affects the fixed block only.
 * Use `path` in the header template to show the parent names of a row.
 
-## Track pin changes
+## Handle fixed-row changes
 
 Pinning and unpinning raise [`ActionBegin`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_ActionBegin) before the change and [`ActionComplete`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_ActionComplete) after it. The `requestType` argument identifies the stage: `resourceFix` and `resourceUnfix` for `ActionBegin`, and `resourceFixed` and `resourceUnfixed` for `ActionComplete`.
 
@@ -205,7 +200,7 @@ Each resource entry contains `resource` and `resourceData`. A data refresh that 
 </script>
 ```
 
-## Read the pinned resources
+## Read fixed resources
 
 The `getFixedResources()` method returns the pinned resources in region order. Each entry provides `resource`, `resourceData`, `isFixed`, and `fixedIndex`. It returns an empty array when the fixed rows are not enabled for the active view.
 
@@ -214,7 +209,7 @@ var schedule = document.getElementById('schedule').ej2_instances[0];
 var pinned = schedule.getFixedResources();
 ```
 
-## Customize the separator
+## Customize the fixed-row separator
 
 * Set `ShowSeparator` to `false` to hide the separator.
 * Use `SeparatorTemplate` for one strip across the full width.
@@ -235,7 +230,7 @@ Each separator template receives these values:
         .SeparatorTemplate("<div class='pinned-strip'>Pinned resources: ${count}</div>")))
 ```
 
-The separator appears while at least one row is pinned. Changing a template at runtime refreshes the strip.
+The separator appears while at least one row is pinned. Separator templates receive `fixedResources` in fixed-region order and `count` for the number of pinned rows. Changing a template at runtime refreshes the strip.
 
 The sample pins the manager rows through `FixedField`, and users pin or unpin any row with the star in the `ResourceHeaderTemplate`. A separator template shows the number of pinned resources. Because the sample sets [`RowAutoHeight`](https://help.syncfusion.com/cr/aspnetmvc-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_RowAutoHeight) to `false`, rows keep a fixed height when appointments are dragged, resized, or added in either region.
 
