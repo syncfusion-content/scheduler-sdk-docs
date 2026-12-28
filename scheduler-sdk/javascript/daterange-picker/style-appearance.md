@@ -4,7 +4,6 @@ title: Style appearance in JavaScript Daterangepicker control | Syncfusion
 description: Learn here all about Style appearance in Syncfusion JavaScript Daterangepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Style appearance 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---

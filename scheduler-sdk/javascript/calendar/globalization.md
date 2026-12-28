@@ -4,16 +4,15 @@ title: Globalization in JavaScript Calendar control | Syncfusion
 description: Learn here all about Globalization in Syncfusion JavaScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Globalization 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
 
 # Globalization in JavaScript Calendar control
 
-Globalization is the combination of  adapting the component to various languages by means of parsing and formatting the date or number [`Internationalization`](../common/internationalization/) and also by adding cultural specific customizations and translating the text [`localization`](../common/localization/)
+Globalization is the combination of  adapting the component to various languages by means of parsing and formatting the date or number [`Internationalization`](../common/internationalization) and also by adding cultural specific customizations and translating the text [`localization`](../common/localization)
 
-By default, the Calendar date format, week, and month names are specific to American English culture. It uses the [Essential<sup style="font-size:70%">&reg;</sup> JavaScript 2 Internationalization](https://ej2.syncfusion.com/documentation/common/internationalization/) package to parse and format date object based on the culture using the official [`UNICODE CLDR`](http://cldr.unicode.org/) JSON data. It provides the [`loadCldr`](https://ej2.syncfusion.com/documentation/common/internationalization/#loading-culture-data) method to load the culture-specific CLDR JSON data.
+By default, the Calendar date format, week, and month names are specific to American English culture. It uses the [Essential<sup style="font-size:70%">&reg;</sup> JavaScript 2 Internationalization](https://ej2.syncfusion.com/documentation/common/internationalization) package to parse and format date object based on the culture using the official [`UNICODE CLDR`](http://cldr.unicode.org) JSON data. It provides the [`loadCldr`](https://ej2.syncfusion.com/documentation/common/internationalization#loading-culture-data) method to load the culture-specific CLDR JSON data.
 
 All the Essential<sup style="font-size:70%">&reg;</sup> JS 2  component are specific to English culture ('en-US'). If you want to go with the different culture other than `English`, follow the below steps.
 
@@ -69,7 +68,7 @@ System.import('app');
 
 ```
 
-* Now, use the [`loadCldr`](https://ej2.syncfusion.com/documentation/common/internationalization/#cldr-data-dependencies) method to load the culture-specific CLDR JSON data from the installed location to `app.ts` file.
+* Now, use the [`loadCldr`](https://ej2.syncfusion.com/documentation/common/internationalization#cldr-data-dependencies) method to load the culture-specific CLDR JSON data from the installed location to `app.ts` file.
 
 * Calendar displayed `Sunday` as the first day of week based on default culture ("en-US"). If you want to display the Calendar with loaded culture's first day of week, you need to import `weekdata.json` file from the `cldr-data/suppemental` as given in the code example.
 
@@ -139,9 +138,7 @@ calendarObject.appendTo('#element');
 
 The following example displays the Calendar in `German` culture.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/calendar/internationalization-cs1/index.ts %}
 {% endhighlight %}
@@ -151,20 +148,6 @@ The following example displays the Calendar in `German` culture.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/internationalization-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/internationalization-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/internationalization-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/internationalization-cs1" %}
-{% endif %}
 
 ## Right-to-left
 
@@ -205,9 +188,7 @@ calendarObject.appendTo('#element');
 The following example displays the Calendar in `Arabic`
 culture in the right-to-left direction.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/javascript/calendar/rtl-cs1/index.ts %}
 {% endhighlight %}
@@ -217,17 +198,3 @@ culture in the right-to-left direction.
 {% endtabs %}
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/rtl-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/rtl-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/calendar/rtl-cs1/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/javascript/calendar/rtl-cs1" %}
-{% endif %}

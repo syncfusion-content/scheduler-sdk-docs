@@ -4,7 +4,6 @@ title: Date views in TypeScript Datepicker control | Syncfusion
 description: Learn here all about Date views in Syncfusion TypeScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Date views 
-publishingplatform: scheduler-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/scheduler-sdk
 ---
@@ -25,9 +24,7 @@ You can use the [`start`](../api/datepicker#start) property to define the initia
 
 The following example demonstrates how to create a DatePicker with `decade` as initial rendering view.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs4/index.ts %}
 {% endhighlight %}
@@ -38,20 +35,6 @@ The following example demonstrates how to create a DatePicker with `decade` as i
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs4" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs4/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs4/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs4" %}
-{% endif %}
-
 ## Depth view
 
 Define the [`depth`](../api/datepicker#depth) property to control the view navigation.
@@ -60,9 +43,7 @@ Define the [`depth`](../api/datepicker#depth) property to control the view navig
 
 The following example demonstrates how to create a DatePicker that allows users to select a month.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
+{% tabs %}
 {% highlight ts tabtitle="index.ts" %}
 {% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs5/index.ts %}
 {% endhighlight %}
@@ -73,18 +54,4 @@ The following example demonstrates how to create a DatePicker that allows users 
         
 {% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs5" %}
 
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs5/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs5/index.html %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/scheduler-sdk/typescript/date-picker/getting-started-cs5" %}
-{% endif %}
-
-> To know more about Calendar views refer the Calendar's [Calendar Views](../calendar/calendar-views/) section.
+> To know more about Calendar views refer the Calendar's [Calendar Views](../calendar/calendar-views) section.
