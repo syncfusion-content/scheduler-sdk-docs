@@ -12,7 +12,7 @@
             .RowAutoHeight(true)
             .ScrollChange("onScrollChange1")
             .ActionComplete("onActionComplete")
-            .TimeScale(ts => ts.Enable(true).Interval(60).SlotCount(1))
+            .TimeScale(ts => ts.Enable(true).Interval(60).SlotCount(2))
             .Views(view => { view.Option(View.TimelineWeek).Add(); })
             .Group(group => group.Resources(ViewBag.Groups))
             .Resources(res =>
@@ -34,7 +34,7 @@
             .RowAutoHeight(true)
             .ScrollChange("onScrollChange2")
             .ActionComplete("onActionComplete")
-            .TimeScale(ts => ts.Enable(true).Interval(60).SlotCount(1))
+            .TimeScale(ts => ts.Enable(true).Interval(60).SlotCount(2))
             .Views(view => { view.Option(View.TimelineWeek).Add(); })
             .Group(group => group.Resources(ViewBag.Groups))
             .Resources(res =>
