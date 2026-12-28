@@ -106,10 +106,10 @@ DateRangePicker.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/daterangepicker/getting-started-cs8/index.js %}
+{% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs8/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/daterangepicker/getting-started-cs8/index.html %}
+{% include code-snippet/scheduler-sdk/javascript/daterange-picker/getting-started-cs8/index.html %}
 {% endhighlight %}
 {% endtabs %}
         

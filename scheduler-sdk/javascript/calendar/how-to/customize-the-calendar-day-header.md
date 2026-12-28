@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Customize the calendar day header in JavaScript Calendar control | Syncfusion
+title: How to customize day header in JavaScript Calendar | Syncfusion
 description: Learn here all about Customize the calendar day header in Syncfusion JavaScript Calendar control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customize the calendar day header 

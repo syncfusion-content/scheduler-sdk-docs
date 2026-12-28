@@ -108,10 +108,10 @@ The following example demonstrates the TimePicker component in 24 hours format w
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/timepicker/getting-started-cs1/index.js %}
+{% include code-snippet/scheduler-sdk/javascript/time-picker/getting-started-cs1/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/timepicker/getting-started-cs1/index.html %}
+{% include code-snippet/scheduler-sdk/javascript/time-picker/getting-started-cs1/index.html %}
 {% endhighlight %}
 {% endtabs %}
         

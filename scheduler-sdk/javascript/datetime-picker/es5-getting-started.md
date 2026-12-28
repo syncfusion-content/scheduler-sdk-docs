@@ -107,10 +107,10 @@ DateTime Picker.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/datetimepicker/getting-started-cs7/index.js %}
+{% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs7/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/datetimepicker/getting-started-cs7/index.html %}
+{% include code-snippet/scheduler-sdk/javascript/datetime-picker/getting-started-cs7/index.html %}
 {% endhighlight %}
 {% endtabs %}
         

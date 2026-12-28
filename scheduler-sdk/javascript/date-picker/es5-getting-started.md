@@ -105,10 +105,10 @@ DatePicker. Here you can able to select a date within a range from 9th to 15th.
 
 {% tabs %}
 {% highlight js tabtitle="index.js" %}
-{% include code-snippet/scheduler-sdk/javascript/datepicker/getting-started-cs10/index.js %}
+{% include code-snippet/scheduler-sdk/javascript/date-picker/getting-started-cs10/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/scheduler-sdk/javascript/datepicker/getting-started-cs10/index.html %}
+{% include code-snippet/scheduler-sdk/javascript/date-picker/getting-started-cs10/index.html %}
 {% endhighlight %}
 {% endtabs %}
         

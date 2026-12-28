@@ -86,7 +86,7 @@ loadCldr(
     );
 ```
 
-> The `Localization` library allows you to localize default text content of the DatePicker. The DatePicker component has static text for  **today** feature that can be changed to other cultures (Arabic, Deutsch, French, etc.) by defining the [`locale`](../api/datepicker/#locale) value and translation object.
+> The `Localization` library allows you to localize default text content of the DatePicker. The DatePicker component has static text for  **today** feature that can be changed to other cultures (Arabic, Deutsch, French, etc.) by defining the [`locale`](https://ej2.syncfusion.com/javascript/documentation/api/datepicker/index-default#locale) value and translation object.
 
 Locale keywords |Text
 -----|-----
@@ -94,7 +94,7 @@ today | Name of the button to choose Today date.
 placeholder | Hint to describe expected value in input element.
 
 * Before changing the culture other than `English`, ensure that locale text for the concerned culture is loaded through `load` method of
-[L10n](../api/base/l10n/#load) class.
+[L10n](https://ej2.syncfusion.com/javascript/documentation/api/base/l10n) class.
 
 ```ts
 

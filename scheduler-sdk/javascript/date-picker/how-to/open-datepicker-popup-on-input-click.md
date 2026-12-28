@@ -1,6 +1,6 @@
 ---
 layout: post
-title: How to open popup on click in JavaScript Datepicker control | Syncfusion
+title: How to open popup on click in JavaScript DatePicker | Syncfusion
 description: Learn here all about Open datepicker popup on input click in Syncfusion JavaScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Open datepicker popup on input click 

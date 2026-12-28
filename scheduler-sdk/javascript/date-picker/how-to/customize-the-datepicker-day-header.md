@@ -1,6 +1,6 @@
 ---
 layout: post
-title: How to customize day header in in JavaScript Datepicker control | Syncfusion
+title: How to customize day header in JavaScript DatePicker | Syncfusion
 description: Learn here all about Customize the datepicker day header in Syncfusion JavaScript Datepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customize the datepicker day header 

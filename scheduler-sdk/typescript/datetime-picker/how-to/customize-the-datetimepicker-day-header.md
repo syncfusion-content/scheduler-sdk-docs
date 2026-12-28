@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  How to set day header in TypeScript Datetimepicker control | Syncfusion
+title: How to set day header in TypeScript DateTime Picker | Syncfusion
 description: Learn here all about Customize the datetimepicker day header in Syncfusion TypeScript Datetimepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customize the datetimepicker day header 
