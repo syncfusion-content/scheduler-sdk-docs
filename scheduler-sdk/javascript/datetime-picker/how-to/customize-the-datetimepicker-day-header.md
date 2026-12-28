@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  How to set day header in JavaScript Datetimepicker control | Syncfusion
+title: How to set day header in JavaScript DateTimePicker | Syncfusion
 description: Learn here all about Customize the datetimepicker day header in Syncfusion JavaScript Datetimepicker control of Syncfusion Essential JS 2 and more.
 platform: scheduler-sdk
 control: Customize the datetimepicker day header 
