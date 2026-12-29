@@ -14,15 +14,15 @@
         res.DataSource(ViewBag.Rooms).Field("RoomId").Title("Room").Name("Rooms").TextField("text").IdField("id").GroupIDField("buildingId").Add();
     })
     .EventSettings(e => e.DataSource(ViewBag.datasource))
-    .GroupSummary(gs => gs.Enable(true).Resources(ViewBag.SummaryResources).CellUnit(SummaryCellUnit.Hour).Template("<strong class='group-summary-template'>${eventData.length} events</strong>"))
-    .SummaryRow(sr => sr.Enable(true).CellUnit(SummaryCellUnit.Date))
+    .GroupSummary(gs => gs.Enable(true).Resources(ViewBag.SummaryResources).CellUnit(SummaryRowCellUnit.Hour).Template("<strong class='group-summary-template'>${eventData.length} events</strong>"))
+    .SummaryRow(sr => sr.Enable(true).CellUnit(SummaryRowCellUnit.Date))
     .SummaryColumn(sc => sc.Enable(true))
     .RenderSummaryCell("onRenderSummaryCell")
     .Render()
 )
 
 <script type="text/javascript">
-    function onRenderSummaryCell(args) {
+    function onRenderSummaryCell(args = { renderType: '', eventData: [], text: '' }) {
         if (args.renderType === 'SummaryRow' ||
             args.renderType === 'SummaryColumn' ||
             args.renderType === 'SummaryTotal') {
