@@ -31,11 +31,10 @@
 )
 
 <script type="text/javascript">
-    /** @param {any} args */
+    // @ts-ignore
     function onRestrictionChange(args) {
-        /** @type {any} */
-        var scheduleElement = document.getElementById('schedule');
-        var scheduleObj = scheduleElement.ej2_instances[0];
+        // @ts-ignore
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
         scheduleObj.eventDragRestriction = args.value;
     }
 </script>
