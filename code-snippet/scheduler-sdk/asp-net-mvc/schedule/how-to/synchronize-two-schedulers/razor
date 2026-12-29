@@ -53,16 +53,17 @@
     var isScheduler2Syncing = false;
     var isNavigationSyncing = false;
 
-    function getScheduler(id) {
-        return document.getElementById(id).ej2_instances[0];
+    function getScheduler(id = '') {
+        var element = document.getElementById(id);
+        return element ? Reflect.get(element, 'ej2_instances')?.[0] : undefined;
     }
 
-    function onScheduler1ScrollChange(args) {
+    function onScheduler1ScrollChange(args = { region: '', position: { top: 0, left: 0 } }) {
         if (isScheduler2Syncing) {
             return;
         }
         isScheduler1Syncing = true;
-        getScheduler('Scheduler2').setScrollPosition({
+        getScheduler('Scheduler2')?.setScrollPosition({
             region: args.region, top: args.position.top, left: args.position.left
         });
         window.requestAnimationFrame(function () {
@@ -70,12 +71,12 @@
         });
     }
 
-    function onScheduler2ScrollChange(args) {
+    function onScheduler2ScrollChange(args = { region: '', position: { top: 0, left: 0 } }) {
         if (isScheduler1Syncing) {
             return;
         }
         isScheduler2Syncing = true;
-        getScheduler('Scheduler1').setScrollPosition({
+        getScheduler('Scheduler1')?.setScrollPosition({
             region: args.region, top: args.position.top, left: args.position.left
         });
         window.requestAnimationFrame(function () {
@@ -83,18 +84,18 @@
         });
     }
 
-    function onScheduler1ActionComplete(args) {
+    function onScheduler1ActionComplete(args = { requestType: '' }) {
         onPartnerActionComplete(args, 'Scheduler2');
     }
 
-    function onScheduler2ActionComplete(args) {
+    function onScheduler2ActionComplete(args = { requestType: '' }) {
         onPartnerActionComplete(args, 'Scheduler1');
     }
 
-    function onPartnerActionComplete(args, partnerId) {
+    function onPartnerActionComplete(args = { requestType: '' }, partnerId = '') {
         if (args.requestType === 'eventChanged' || args.requestType === 'eventCreated' || args.requestType === 'eventRemoved') {
             // The events array is shared, so the partner only needs to re-read it.
-            getScheduler(partnerId).refreshEvents();
+            getScheduler(partnerId)?.refreshEvents();
         }
         if (args.requestType === 'viewNavigate' || args.requestType === 'dateNavigate') {
             syncPartnerSchedulers();
@@ -105,9 +106,12 @@
         if (isNavigationSyncing) {
             return;
         }
-        isNavigationSyncing = true;
         var scheduler1 = getScheduler('Scheduler1');
         var scheduler2 = getScheduler('Scheduler2');
+        if (!scheduler1 || !scheduler2) {
+            return;
+        }
+        isNavigationSyncing = true;
         scheduler2.currentView = scheduler1.currentView;
         scheduler2.selectedDate = new Date(scheduler1.selectedDate);
         scheduler2.dataBind();
