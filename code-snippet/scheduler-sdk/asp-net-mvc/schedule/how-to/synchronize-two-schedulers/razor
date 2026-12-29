@@ -85,17 +85,21 @@
     }
 
     function onScheduler1ActionComplete(args = { requestType: '' }) {
-        onPartnerActionComplete(args, 'Scheduler2');
+        onPartnerActionComplete(args, 'Scheduler1', 'Scheduler2');
     }
 
     function onScheduler2ActionComplete(args = { requestType: '' }) {
-        onPartnerActionComplete(args, 'Scheduler1');
+        onPartnerActionComplete(args, 'Scheduler2', 'Scheduler1');
     }
 
-    function onPartnerActionComplete(args = { requestType: '' }, partnerId = '') {
+    function onPartnerActionComplete(args = { requestType: '' }, sourceId = '', partnerId = '') {
         if (args.requestType === 'eventChanged' || args.requestType === 'eventCreated' || args.requestType === 'eventRemoved') {
-            // The events array is shared, so the partner only needs to re-read it.
-            getScheduler(partnerId)?.refreshEvents();
+            var source = getScheduler(sourceId);
+            var partner = getScheduler(partnerId);
+            if (source && partner) {
+                partner.eventSettings.dataSource = source.eventSettings.dataSource;
+                partner.refreshEvents();
+            }
         }
         if (args.requestType === 'viewNavigate' || args.requestType === 'dateNavigate') {
             syncPartnerSchedulers();
