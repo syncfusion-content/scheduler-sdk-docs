@@ -14,7 +14,7 @@
         view.Option(View.TimelineWeek).Add();
     })
     .Group(group => group
-        .Resources(ViewBag.ResourceNames)
+        .Resources((string[])ViewBag.ResourceNames)
         .FixedRows(fixedRows => fixedRows
             .Enable(true)
             .ShowSeparator(true)
@@ -30,7 +30,7 @@
 
 <script id="resourceTemplate" type="text/x-template">
     <div class="member-header">
-        <span class="member-fav${(isFixed ? ' pinned' : '')}" role="button" tabindex="0" title="${getPinTitle(data)}" onclick="toggleMemberPin(${resourceData.id})" onkeydown="memberPinKeydown(event, ${resourceData.id})">${getPinIcon(data)}</span>
+        <button type="button" class="member-fav${(isFixed ? ' pinned' : '')}" title="${getPinTitle(data)}" aria-label="${getPinTitle(data)}" data-member-id="${resourceData.id}">${getPinIcon(data)}</button>
         <div class="member-avatar" style="background:${resourceData.color}">${getMemberInitial(data)}</div>
         <div class="member-info">
             <span class="member-name">${resourceData.text}</span>
@@ -43,22 +43,23 @@
 <script type="text/javascript">
     // The template context carries the pin() and unpin() callbacks, so keep it by resource id
     // and call them from the click handler. The template itself cannot call them directly.
-    window.pinnedMembers = {};
-    window.registerMember = function (data) {
-        window.pinnedMembers[data.resourceData.id] = data;
+    var pinnedMembers = new Map();
+    function registerMember(data = { resourceData: { id: 0 } }) {
+        pinnedMembers.set(String(data.resourceData.id), data);
         return '';
-    };
-    window.getPinIcon = function (data) {
+    }
+    function getPinIcon(data = { isFixed: false }) {
         return data.isFixed ? '\u2605' : '\u2606';
-    };
-    window.getPinTitle = function (data) {
+    }
+    function getPinTitle(data = { isFixed: false }) {
         return data.isFixed ? 'Click to unpin' : 'Click to pin';
-    };
-    window.getMemberInitial = function (data) {
+    }
+    function getMemberInitial(data = { resourceData: { text: '' } }) {
         return String(data.resourceData.text).charAt(0);
-    };
-    window.toggleMemberPin = function (id) {
-        var member = window.pinnedMembers[id];
+    }
+    document.getElementById('schedule')?.addEventListener('click', function (event) {
+        var button = event.target instanceof Element && event.target.closest('button[data-member-id]');
+        var member = button && pinnedMembers.get(button.getAttribute('data-member-id'));
         if (!member) {
             return;
         }
@@ -67,21 +68,16 @@
         } else if (!member.isFixed && member.canPin) {
             member.pin();
         }
-    };
-    window.memberPinKeydown = function (event, id) {
-        if (event.keyCode === 13 || event.keyCode === 32) {
-            event.preventDefault();
-            window.toggleMemberPin(id);
-        }
-    };
-    function onActionBegin(args) {
+    });
+    function onActionBegin(args = { requestType: '', cancel: false }) {
         // Stop a pin action once three resources are already pinned.
-        var schedule = document.getElementById('schedule').ej2_instances[0];
-        if (args.requestType === 'resourceFix' && schedule.getFixedResources().length >= 3) {
+        var element = document.getElementById('schedule');
+        var schedule = element && Reflect.get(element, 'ej2_instances')?.[0];
+        if (args.requestType === 'resourceFix' && schedule && schedule.getFixedResources().length >= 3) {
             args.cancel = true;
         }
     }
-    function onActionComplete(args) {
+    function onActionComplete(args = { requestType: '', currentFixedResources: [], cause: '' }) {
         if (args.requestType === 'resourceFixed' || args.requestType === 'resourceUnfixed') {
             console.log(args.currentFixedResources.length + ' resources pinned after ' + args.cause);
         }
@@ -98,6 +94,9 @@
     }
 
     .e-schedule .member-fav {
+        background: none;
+        border: 0;
+        padding: 0;
         color: #b0b0b0;
         cursor: pointer;
         flex: 0 0 auto;
