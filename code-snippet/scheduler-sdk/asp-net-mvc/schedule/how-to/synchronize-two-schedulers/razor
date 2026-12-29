@@ -3,13 +3,13 @@
 @(Html.EJS().Schedule("Scheduler1")
     .Width("100%")
     .Height("250px")
-    .SelectedDate(new DateTime(2026, 6, 1))
+    .SelectedDate(DateTime.Today)
     .CurrentView(View.TimelineWeek)
     .Views(view =>
     {
         view.Option(View.TimelineWeek).Add();
     })
-    .TimeScale(timescale => timescale.Enable(true).Interval(60).SlotCount(1))
+    .TimeScale(timescale => timescale.Enable(true).Interval(60).SlotCount(2))
     .StartHour("06:00")
     .EndHour("20:00")
     .RowAutoHeight(true)
@@ -27,13 +27,13 @@
 @(Html.EJS().Schedule("Scheduler2")
     .Width("100%")
     .Height("250px")
-    .SelectedDate(new DateTime(2026, 6, 1))
+    .SelectedDate(DateTime.Today)
     .CurrentView(View.TimelineWeek)
     .Views(view =>
     {
         view.Option(View.TimelineWeek).Add();
     })
-    .TimeScale(timescale => timescale.Enable(true).Interval(60).SlotCount(1))
+    .TimeScale(timescale => timescale.Enable(true).Interval(60).SlotCount(2))
     .StartHour("06:00")
     .EndHour("20:00")
     .RowAutoHeight(true)
