@@ -31,8 +31,11 @@
 )
 
 <script type="text/javascript">
+    /** @param {any} args */
     function onRestrictionChange(args) {
-        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        /** @type {any} */
+        var scheduleElement = document.getElementById('schedule');
+        var scheduleObj = scheduleElement.ej2_instances[0];
         scheduleObj.eventDragRestriction = args.value;
     }
 </script>
