@@ -30,7 +30,7 @@ function buildPartnerScheduleConfig(height, onScrollChange) {
         selectedDate: baseDate,
         currentView: 'TimelineWeek',
         views: ['TimelineWeek'],
-        timeScale: { enable: true, interval: 60, slotCount: 1 },
+        timeScale: { enable: true, interval: 60, slotCount: 2 },
         startHour: '06:00',
         endHour: '20:00',
         rowAutoHeight: true,

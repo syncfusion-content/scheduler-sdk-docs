@@ -6,7 +6,7 @@
             <e-schedule-views>
                 <e-schedule-view option="TimelineWeek"></e-schedule-view>
             </e-schedule-views>
-            <e-schedule-timescale enable="true" interval="60" slotCount="1"></e-schedule-timescale>
+            <e-schedule-timescale enable="true" interval="60" slotCount="2"></e-schedule-timescale>
             <e-schedule-group resources="@ViewBag.Groups"></e-schedule-group>
             <e-schedule-resources>
                 <e-schedule-resource dataSource="@ViewBag.Resources" field="ResourceId" title="Resource" name="Resources" textField="Text" idField="Id" allowMultiple="false"></e-schedule-resource>
@@ -19,7 +19,7 @@
             <e-schedule-views>
                 <e-schedule-view option="TimelineWeek"></e-schedule-view>
             </e-schedule-views>
-            <e-schedule-timescale enable="true" interval="60" slotCount="1"></e-schedule-timescale>
+            <e-schedule-timescale enable="true" interval="60" slotCount="2"></e-schedule-timescale>
             <e-schedule-group resources="@ViewBag.Groups"></e-schedule-group>
             <e-schedule-resources>
                 <e-schedule-resource dataSource="@ViewBag.Resources" field="ResourceId" title="Resource" name="Resources" textField="Text" idField="Id" allowMultiple="false"></e-schedule-resource>
@@ -66,12 +66,9 @@
 
     function onActionComplete(args) {
         if (args.requestType === 'eventChanged' || args.requestType === 'eventCreated' || args.requestType === 'eventRemoved') {
-            // The events array is shared, so the partner only needs to re-read it.
-            if (this === getScheduler1()) {
-                getScheduler2().refreshEvents();
-            } else {
-                getScheduler1().refreshEvents();
-            }
+            var partner = this === getScheduler1() ? getScheduler2() : getScheduler1();
+            partner.eventSettings.dataSource = this.eventSettings.dataSource;
+            partner.refreshEvents();
         }
         if (args.requestType === 'viewNavigate' || args.requestType === 'dateNavigate') {
             syncPartnerSchedulers();
