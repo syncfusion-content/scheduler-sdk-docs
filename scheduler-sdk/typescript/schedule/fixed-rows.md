@@ -10,25 +10,34 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 # Fixed Rows in TypeScript Scheduler
 
-The TypeScript Scheduler supports fixed rows that keep selected resource rows visible at the top of Timeline views while other resources scroll vertically. This lets users monitor important resources and compare schedules without losing visibility.
+The TypeScript Scheduler supports fixed rows that keep selected resource rows visible at the top of Timeline views while other resources scroll vertically. This allows users to continuously monitor important resources and compare their schedules without losing visibility.
 
-Fixed rows are useful for workforce planning, equipment scheduling, meeting room management, and other scenarios that require continuous visibility of specific resources.
+Fixed rows are useful for workforce planning, equipment scheduling, meeting room management, and other applications that require continuous visibility of specific resources.
 
 ## Enable fixed rows
 
-Fixed rows are enabled through the Scheduler group configuration and apply to supported Timeline views. Keep at least one resource row in the scrolling region; the fixed region is intended to remain above the vertically scrollable rows.
+To enable fixed rows, configure the [`fixedRows.enable`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#enable) property within the Scheduler's [`group`](https://ej2.syncfusion.com/documentation/api/schedule/group) settings and use a supported Timeline view. Inject the `FixedRows` along with the Timeline views.
 
-1. Inject the `FixedRows` module along with the Timeline views.
-2. Configure resource grouping in the [`group`](https://ej2.syncfusion.com/documentation/api/schedule/group) property.
-3. Set `enable` to `true` in [`group.fixedRows`](https://ej2.syncfusion.com/documentation/api/schedule/group#fixedrows).
+The following example enables fixed rows in the TimelineWeek view and initially pins two resources.
+
+Add a `<div id="schedule"></div>` element to the page.
 
 ```typescript
 import { Schedule, TimelineViews, FixedRows } from '@syncfusion/ej2-schedule';
 
 Schedule.Inject(TimelineViews, FixedRows);
 
+const members = [
+  { id: 1, text: 'Amelia Watson', fixed: true },
+  { id: 2, text: 'Daniel Carter', fixed: true },
+  { id: 3, text: 'Sophia Brown', fixed: false },
+  { id: 4, text: 'James Wilson', fixed: false },
+  { id: 5, text: 'Olivia Taylor', fixed: false }
+];
+
 let scheduleObj: Schedule = new Schedule({
     currentView: 'TimelineWeek',
+    height: '550px',
     group: {
         resources: ['Members'],
         fixedRows: { enable: true }
@@ -38,46 +47,68 @@ let scheduleObj: Schedule = new Schedule({
         textField: 'text', idField: 'id', fixedField: 'fixed'
     }]
 });
+scheduleObj.appendTo('#schedule');
 ```
+
+In this example, Amelia Watson and Daniel Carter appear in the fixed region. The remaining resources appear in the scrollable region.
 
 ## Set initially fixed resources
 
-Map a Boolean field of the resource data with the [`fixedField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#fixedfield) property (default `Fixed`). Resources whose value is `true` start in the fixed region, in resource order.
+The Scheduler allows specific resources to be fixed when the component initially loads.
+
+Use the [`fixedField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#fixedfield) property to map a Boolean field from the resource data source. Resources with a value of `true` appear in the fixed region, while resources with a value of `false` remain scrollable.
+
+The default field name is `Fixed`.
+
+The following example uses a custom field named `isPinned`.
 
 ```typescript
-let members: Record<string, any>[] = [
-    { id: 1, text: 'Amelia Watson', fixed: true },
-    { id: 2, text: 'Daniel Carter', fixed: false }
+const members = [
+  { id: 1, text: 'Amelia Watson', isPinned: true },
+  { id: 2, text: 'Daniel Carter', isPinned: false },
+  { id: 3, text: 'Sophia Brown', isPinned: true },
+  { id: 4, text: 'James Wilson', isPinned: false }
 ];
 ```
 
-The Scheduler reads this field and keeps the rows that users pin or unpin at runtime. A user choice remains until the `fixedField` value of that resource changes in the data.
+Map the field using the resource configuration:
 
-## Fixed rows options
+```typescript
+resources: [{
+  field: 'MemberId', name: 'Members', dataSource: members,
+  textField: 'text', idField: 'id', fixedField: 'isPinned'
+}]
+```
 
-The [`fixedRows`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings) object supports the following options:
+In this example, Amelia Watson and Sophia Brown initially appear in the fixed region.
 
-| Option | Default | Description |
-|--------|---------|-------------|
-| `enable` | `false` | Turns the fixed region on. The pinned state is retained while this is `false` and applies again when it is `true`. |
-| [`showSeparator`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#showseparator) | `true` | Shows a separator between the fixed and scrolling rows while at least one row is pinned. |
-| [`separatorTemplate`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#separatortemplate) | `null` | Renders one full-width strip in place of the plain separator. |
-| [`separatorPanelTemplate`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#separatorpaneltemplate) | `null` | Renders the strip part under the resource column. This part stays in place during horizontal scrolling. |
-| [`separatorTimeTemplate`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#separatortimetemplate) | `null` | Renders the strip part under the time slots. This part scrolls with the time axis. |
+Fixed resources maintain their relative resource order. Pinning or unpinning a resource changes its displayed region without requiring developers to reorder the original data source.
 
-## Pin and unpin from the resource header
+The Scheduler also maintains runtime pinning choices until the corresponding fixed-field value changes in the resource data.
 
-The [`resourceHeaderTemplate`](https://ej2.syncfusion.com/documentation/api/schedule#resourceheadertemplate) receives the pin state and the pin actions. Use them to render a star, a button, or a menu.
+## Pin and unpin resource rows
 
-| Template field | Type | Description |
-|----------------|------|-------------|
-| `isFixed` | `boolean` | `true` when the row is in the fixed region. |
-| `fixedIndex` | `number` | Zero-based position of the row in the fixed region. |
-| `canPin` | `boolean` | `true` when the row can be pinned now. |
-| `canUnpin` | `boolean` | `true` when the row is the root of a fixed block and can be unpinned. |
-| `path` | `string[]` | Names of the ancestor resources, outermost first. |
-| `pin()` | `function` | Pins the row with its child resources. |
-| `unpin()` | `function` | Returns the pinned block to the scrolling region. |
+The Scheduler supports dynamically pinning and unpinning resources through custom controls in the resource headers.
+
+Use the [`resourceHeaderTemplate`](https://ej2.syncfusion.com/documentation/api/schedule#resourceheadertemplate) to display pin and unpin controls for each resource.
+
+The template receives information about the resource's current fixed state and provides methods to change it. The values are described by the [`ResourceDetails`](https://ej2.syncfusion.com/documentation/api/schedule/resourceDetails) interface.
+
+The following properties and methods are available:
+
+| Property or method | Description |
+|---|---|
+| `isFixed` | Indicates whether the resource is currently fixed. |
+| `fixedIndex` | Returns the resource's zero-based position in the fixed region. |
+| `canPin` | Indicates whether the resource can be pinned. |
+| `canUnpin` | Indicates whether the resource can be unpinned. |
+| `pin()` | Moves the resource into the fixed region. |
+| `unpin()` | Returns the resource to the scrollable region. |
+| `path` | Provides the names of ancestor resources. |
+
+### Add pin and unpin controls
+
+The following example demonstrates a resource header template with a button that changes according to the resource's current state.
 
 ```typescript
 import { ResourceDetails } from '@syncfusion/ej2-schedule';
@@ -93,31 +124,167 @@ resourceHeaderTemplate: (data: ResourceDetails): HTMLElement[] => {
 }
 ```
 
+When users select **Pin**, the resource moves into the fixed region. Selecting **Unpin** returns it to the scrollable region.
+
+The template updates according to the current pinning state.
+
 ## Fixed rows with hierarchical resources
 
-When resources have child levels, pinning moves a parent and its children as one block. For example, grouping employees under departments lets users pin Development and keep Amelia and Daniel visible with that department, while pinning an employee alone fixes only that employee. The `path` value contains ancestor names (outermost first), which can be used to show this hierarchy in the resource header template.
+Fixed rows support hierarchical resource grouping, allowing parent resources and their child resources to be managed together.
 
-* Pinning a child moves only that child.
-* Pinning the parent of an already pinned child joins the child to the parent's block.
-* Unpinning the block root returns the whole block to the scrolling region.
-* Expanding and collapsing a parent inside the fixed region affects the fixed block only.
-* Use `path` in the header template to show the parent names of a row.
+When a parent resource is pinned, the Scheduler moves the parent and its child resources into the fixed region as a single block.
+
+The following behaviors apply:
+
+- **Pin a parent resource:** The parent and its children move into the fixed region.
+- **Pin a child resource:** Only the selected child resource is pinned.
+- **Pin a parent with an already fixed child:** The child becomes part of the parent's fixed block.
+- **Unpin a parent resource:** The parent and its associated fixed block return to the scrollable region.
+- **Expand or collapse a parent:** The operation affects the corresponding resource hierarchy within the fixed region.
+
+For example, consider a Scheduler with departments and employees.
+
+```typescript
+const departments = [
+  { id: 1, text: 'Development' },
+  { id: 2, text: 'Testing' }
+];
+
+const employees = [
+  { id: 101, text: 'Amelia', departmentId: 1 },
+  { id: 102, text: 'Daniel', departmentId: 1 },
+  { id: 103, text: 'Sophia', departmentId: 2 },
+  { id: 104, text: 'James', departmentId: 2 }
+];
+
+const group = {
+  resources: ['Departments', 'Employees'],
+  fixedRows: {
+    enable: true
+  }
+};
+```
+
+The resource hierarchy is configured using the [`groupIDField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#groupidfield) property to associate employees with their departments. Set it to `departmentId` on the `Employees` resource.
+
+When the Development department is pinned, its employee rows are included in the fixed block.
+
+This behavior is useful when users need to monitor an entire team or department while scrolling through other resources.
+
+## Customize the fixed-row separator
+
+The Scheduler displays a separator between fixed and scrollable resource rows.
+
+By default, the separator is visible when at least one resource is pinned.
+
+Developers can control its visibility and customize its appearance using the [`fixedRows`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings) configuration.
+
+### Show or hide the separator
+
+Use the [`showSeparator`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#showseparator) property to control separator visibility.
+
+```typescript
+const group = {
+  resources: ['Members'],
+  fixedRows: {
+    enable: true,
+    showSeparator: false
+  }
+};
+```
+
+Setting `showSeparator` to `false` hides the separator while keeping the fixed-row functionality enabled.
+
+### Customize the separator template
+
+Use the [`separatorTemplate`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#separatortemplate) property to display custom content between the fixed and scrollable regions.
+
+The following example displays the number of pinned resources.
+
+```typescript
+const group = {
+  resources: ['Members'],
+  fixedRows: {
+    enable: true,
+    separatorTemplate:
+      '<div class="fixed-row-separator">' +
+      'Pinned resources: ${count}' +
+      '</div>'
+  }
+};
+```
+
+The separator template receives the following values:
+
+| Property | Description |
+|---|---|
+| `fixedResources` | Collection of resources currently in the fixed region. |
+| `count` | Number of fixed resource rows. |
+
+The separator automatically reflects changes when resources are pinned or unpinned.
+
+### Customize resource and time separators separately
+
+The Scheduler also supports customizing the separator for the resource column and time-slot region independently.
+
+Use the following properties:
+
+| Property | Description |
+|---|---|
+| [`separatorPanelTemplate`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#separatorpaneltemplate) | Customizes the separator beneath the resource column. |
+| [`separatorTimeTemplate`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#separatortimetemplate) | Customizes the separator beneath the time slots. |
+
+The resource-column separator remains stationary during horizontal scrolling, while the time-slot separator scrolls with the time axis.
+
+The following example configures both regions.
+
+```typescript
+const group = {
+  resources: ['Members'],
+  fixedRows: {
+    enable: true,
+    separatorPanelTemplate:
+      '<div class="resource-separator">Pinned resources</div>',
+    separatorTimeTemplate:
+      '<div class="time-separator">Fixed schedule area</div>'
+  }
+};
+```
+
+**Note:** When `separatorTemplate` is configured along with the individual separator templates, the full-width `separatorTemplate` takes precedence.
 
 ## Handle fixed-row changes
 
-Pinning and unpinning raise [`actionBegin`](https://ej2.syncfusion.com/documentation/api/schedule#actionbegin) before the change and [`actionComplete`](https://ej2.syncfusion.com/documentation/api/schedule#actioncomplete) after it. The `requestType` argument identifies the stage: `resourceFix` and `resourceUnfix` for `actionBegin`, and `resourceFixed` and `resourceUnfixed` for `actionComplete`.
+The Scheduler provides events to track resource pinning and unpinning operations.
 
-The [`ActionEventArgs`](https://ej2.syncfusion.com/documentation/api/schedule/actionEventArgs) for these events include the following properties:
+Use the [`actionBegin`](https://ej2.syncfusion.com/documentation/api/schedule#actionbegin) event to monitor or cancel a pinning operation before it is completed.
+
+Use the [`actionComplete`](https://ej2.syncfusion.com/documentation/api/schedule#actioncomplete) event to perform additional actions after the fixed-row state changes.
+
+### Handle pinning and unpinning events
+
+The following request types identify fixed-row operations:
+
+| Event | Request type | Description |
+|---|---|---|
+| `actionBegin` | `resourceFix` | Triggered before a resource is pinned. |
+| `actionBegin` | `resourceUnfix` | Triggered before a resource is unpinned. |
+| `actionComplete` | `resourceFixed` | Triggered after a resource is pinned. |
+| `actionComplete` | `resourceUnfixed` | Triggered after a resource is unpinned. |
+
+The [`ActionEventArgs`](https://ej2.syncfusion.com/documentation/api/schedule/actionEventArgs) provide additional information about the affected resources.
 
 | Property | Description |
-|----------|-------------|
-| `fixedResources` | Resources affected by the change. |
-| `fixedIndex` | Zero-based position of the change in the fixed region. |
-| `previousFixedResources` | Complete fixed list before the change, in region order. |
-| `currentFixedResources` | Complete fixed list after the change, in region order. |
-| `cause` | `user` for a pin or unpin action, or `dataRefresh` when a data change updates the fixed rows. |
+|---|---|
+| `fixedResources` | Resources affected by the operation. |
+| `fixedIndex` | Position associated with the fixed-row change. |
+| `previousFixedResources` | Fixed resources before the operation. |
+| `currentFixedResources` | Fixed resources after the operation. |
+| `cause` | Indicates whether the change originated from a user action or data refresh. |
 
-Each resource entry contains `resource` and `resourceData`. A data refresh that changes the fixed rows raises only the `actionComplete` events with `cause` set to `dataRefresh`.
+### Track completed changes
+
+Use `actionComplete` to identify completed pinning and unpinning operations.
 
 ```typescript
 actionBegin: (args: ActionEventArgs): void => {
@@ -132,38 +299,30 @@ actionComplete: (args: ActionEventArgs): void => {
 }
 ```
 
-## Read fixed resources
+This event can be used to update application-level information, such as a pinned-resource counter or a custom resource summary.
 
-The [`getFixedResources`](https://ej2.syncfusion.com/documentation/api/schedule#getfixedresources) method returns the pinned resources in region order. Each entry provides `resource`, `resourceData`, `isFixed`, and `fixedIndex`.
+Changes caused by a resource data refresh can be identified through the `cause` property, which uses `dataRefresh` for those updates.
+
+## Retrieve fixed resources
+
+The Scheduler provides the [`getFixedResources()`](https://ej2.syncfusion.com/documentation/api/schedule#getfixedresources) method to retrieve resources currently displayed in the fixed region.
+
+The returned collection follows the fixed-region order.
+
+Each resource entry includes information such as:
+
+- `resource`: Resource configuration.
+- `resourceData`: Associated resource data.
+- `isFixed`: Current fixed state.
+- `fixedIndex`: Position within the fixed region.
+
+The following example retrieves the fixed resources.
 
 ```typescript
 let pinned: ResourceDetails[] = scheduleObj.getFixedResources();
 ```
 
-## Customize the fixed-row separator
-
-* Set `showSeparator` to `false` to hide the separator.
-* Use `separatorTemplate` for one strip across the full width.
-* Use `separatorPanelTemplate` and `separatorTimeTemplate` to design the resource column area and the time slot area independently. When `separatorTemplate` is also set, the single strip is used.
-
-Each separator template receives these values:
-
-| Value | Description |
-|-------|-------------|
-| `fixedResources` | Pinned resources in region order. |
-| `count` | Number of pinned rows. |
-
-```typescript
-group: {
-    resources: ['Members'],
-    fixedRows: {
-        enable: true,
-        separatorTemplate: '<div class="pinned-strip">Pinned resources: ${count}</div>'
-    }
-}
-```
-
-The separator appears while at least one row is pinned. The template receives `fixedResources` (in fixed-region order) and `count`; changing the template at runtime refreshes the strip.
+This method is useful for displaying fixed-resource summaries or reading the current pinned state.
 
 The sample pins the manager rows through `fixedField`, and users pin or unpin any row with the star in the `resourceHeaderTemplate`. A `separatorTemplate` shows the number of pinned resources. Because the sample sets `rowAutoHeight` to `false`, rows keep a fixed height when appointments are dragged, resized, or added in either region.
 
@@ -181,8 +340,10 @@ The sample pins the manager rows through `fixedField`, and users pin or unpin an
 
 {% previewsample "https://helpstaging.syncfusion.com/code-snippet/scheduler-sdk/typescript/schedule/fixed-rows-cs2" %}
 
-## See Also
+## See also
 
-* [Resources and Grouping](./resources)
-* [Row Auto Height](./row-auto-height)
-* [Module Injection](./module-injection)
+- [TypeScript Scheduler getting started](https://help.syncfusion.com/scheduler-sdk/typescript/schedule/getting-started)
+- [Scheduler resource grouping](https://help.syncfusion.com/scheduler-sdk/typescript/schedule/resources)
+- [Timeline header rows](https://help.syncfusion.com/scheduler-sdk/typescript/schedule/header-rows)
+- [Scheduler styling and appearance](https://help.syncfusion.com/scheduler-sdk/typescript/schedule/scheduler-styling)
+- [Fixed Rows in Angular Scheduler](https://help.syncfusion.com/scheduler-sdk/angular/schedule/fixed-rows)

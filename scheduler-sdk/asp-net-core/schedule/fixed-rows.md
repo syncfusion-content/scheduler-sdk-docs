@@ -10,18 +10,29 @@ domainurl: https://help.syncfusion.com/scheduler-sdk
 
 # Fixed Rows in ASP.NET Core Scheduler
 
-The ASP.NET Core Scheduler supports fixed rows that keep selected resource rows visible at the top of Timeline views while other resources scroll vertically. This lets users monitor important resources and compare schedules without losing visibility.
+The ASP.NET Core Scheduler supports fixed rows that keep selected resource rows visible at the top of Timeline views while other resources scroll vertically. This allows users to continuously monitor important resources and compare their schedules without losing visibility.
 
-Fixed rows are useful for workforce planning, equipment scheduling, meeting room management, and other scenarios that require continuous visibility of specific resources.
+Fixed rows are useful for workforce planning, equipment scheduling, meeting room management, and other applications that require continuous visibility of specific resources.
 
 ## Enable fixed rows
 
-Configure fixed rows in the group settings and use a supported Timeline view. The fixed region stays above the vertically scrollable resource rows and requires at least one row to remain scrollable. If all resources become fixed, the Scheduler returns the last fixed block to the scrolling region.
+To enable fixed rows, configure the [`fixedRows.enable`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#enable) property within the Scheduler's [`group`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_Group) settings and use a supported Timeline view. Configure fixed rows with the `<e-group-fixedrows>` tag helper.
 
-1. Configure resource grouping in the [`group`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_Group) property.
-2. Set `enable` to `true` in the [`fixedRows`](https://ej2.syncfusion.com/documentation/api/schedule/group#fixedrows) option of the group, using the `<e-group-fixedrows>` tag helper inside `<e-schedule-group>`.
+The following example enables fixed rows in the TimelineWeek view and initially pins two resources.
 
-The fixed region needs at least one scrolling row below it. If every resource is pinned, the Scheduler moves the last pinned block back to the scrolling region.
+Set the resource data in the controller, then configure the Scheduler in the Razor view.
+
+```csharp
+ViewBag.ResourceNames = new[] { "Members" };
+ViewBag.Members = new[]
+{
+    new { id = 1, text = "Amelia Watson", @fixed = true },
+    new { id = 2, text = "Daniel Carter", @fixed = true },
+    new { id = 3, text = "Sophia Brown", @fixed = false },
+    new { id = 4, text = "James Wilson", @fixed = false },
+    new { id = 5, text = "Olivia Taylor", @fixed = false }
+};
+```
 
 ```cshtml
 <ejs-schedule id="schedule" currentView="TimelineWeek">
@@ -34,65 +45,66 @@ The fixed region needs at least one scrolling row below it. If every resource is
     <e-schedule-resources>
         <e-schedule-resource dataSource="@ViewBag.Members" field="MemberId" name="Members" textField="text" idField="id" fixedField="fixed"></e-schedule-resource>
     </e-schedule-resources>
-    <e-schedule-eventsettings dataSource="@ViewBag.datasource"></e-schedule-eventsettings>
 </ejs-schedule>
 ```
 
+In this example, Amelia Watson and Daniel Carter appear in the fixed region. The remaining resources appear in the scrollable region.
+
 ## Set initially fixed resources
 
-Map a Boolean field of the resource data with the [`fixedField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#fixedfield) property. Its default value is `Fixed`, and the field name in the resource data is case sensitive.
+The Scheduler allows specific resources to be fixed when the component initially loads.
 
-Resources whose value is `true` start in the fixed region, in resource order. The field is read from each resource record; for example, `FixedField("fixed")` maps the model’s Boolean `fixed` property. Fixed resources retain their relative resource order.
+Use the [`fixedField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#fixedfield) property to map a Boolean field from the resource data source. Resources with a value of `true` appear in the fixed region, while resources with a value of `false` remain scrollable.
+
+The default field name is `Fixed`.
+
+The following example uses a custom field named `isPinned`.
 
 ```csharp
-public List<MemberData> GetMembers()
+ViewBag.Members = new[]
 {
-    List<MemberData> members = new List<MemberData>();
-    members.Add(new MemberData { id = 1, text = "Amelia Watson", designation = "Engineering Manager", color = "#ea7a57", @fixed = true });
-    members.Add(new MemberData { id = 2, text = "Daniel Carter", designation = "Delivery Lead", color = "#357cd2", @fixed = true });
-    members.Add(new MemberData { id = 3, text = "Sophia Reynolds", designation = "Product Manager", color = "#7fa900", @fixed = false });
-    return members;
-}
-
-public class MemberData
-{
-    public int id { get; set; }
-    public string text { get; set; }
-    public string designation { get; set; }
-    public string color { get; set; }
-    public bool @fixed { get; set; }
-}
+    new { id = 1, text = "Amelia Watson", isPinned = true },
+    new { id = 2, text = "Daniel Carter", isPinned = false },
+    new { id = 3, text = "Sophia Brown", isPinned = true },
+    new { id = 4, text = "James Wilson", isPinned = false }
+};
 ```
 
-The Scheduler reads this field and keeps the rows that users pin or unpin at runtime. A user choice remains until the `fixedField` value of that resource changes in the data.
+Map the field using the resource configuration:
 
-## Fixed rows options
+```cshtml
+<e-schedule-resource dataSource="@ViewBag.Members" field="MemberId" name="Members" textField="text" idField="id" fixedField="isPinned"></e-schedule-resource>
+```
 
-The `fixedRows` object supports the following options:
+In this example, Amelia Watson and Sophia Brown initially appear in the fixed region.
 
-| Option | Default | Description |
-|--------|---------|-------------|
-| [`enable`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.ScheduleFixedRowsSettings.html#Syncfusion_EJ2_Schedule_ScheduleFixedRowsSettings_Enable) | `false` | Turns the fixed region on. The pinned state is retained while this is `false` and applies again when it is `true`. |
-| [`showSeparator`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.ScheduleFixedRowsSettings.html#Syncfusion_EJ2_Schedule_ScheduleFixedRowsSettings_ShowSeparator) | `true` | Shows a separator between the fixed and scrolling rows while at least one row is pinned. |
-| [`separatorTemplate`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.ScheduleFixedRowsSettings.html#Syncfusion_EJ2_Schedule_ScheduleFixedRowsSettings_SeparatorTemplate) | `null` | Renders one full-width strip in place of the plain separator. |
-| [`separatorPanelTemplate`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.ScheduleFixedRowsSettings.html#Syncfusion_EJ2_Schedule_ScheduleFixedRowsSettings_SeparatorPanelTemplate) | `null` | Renders the strip part under the resource column. This part stays in place during horizontal scrolling. |
-| [`separatorTimeTemplate`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.ScheduleFixedRowsSettings.html#Syncfusion_EJ2_Schedule_ScheduleFixedRowsSettings_SeparatorTimeTemplate) | `null` | Renders the strip part under the time slots. This part scrolls with the time axis. |
+Fixed resources maintain their relative resource order. Pinning or unpinning a resource changes its displayed region without requiring developers to reorder the original data source.
 
-## Pin and unpin from the resource header
+The Scheduler also maintains runtime pinning choices until the corresponding fixed-field value changes in the resource data.
 
-The [`resourceHeaderTemplate`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_ResourceHeaderTemplate) receives the pin state and the pin actions. Use them to render a star, a button, or a menu.
+## Pin and unpin resource rows
 
-| Template field | Type | Description |
-|----------------|------|-------------|
-| `isFixed` | `boolean` | `true` when the row is in the fixed region. |
-| `fixedIndex` | `number` | Zero-based position of the row in the fixed region. |
-| `canPin` | `boolean` | `true` when the row can be pinned now. |
-| `canUnpin` | `boolean` | `true` when the row is the root of a fixed block and can be unpinned. |
-| `path` | `string[]` | Names of the ancestor resources, outermost first. |
-| `pin()` | `function` | Pins the row with its child resources. |
-| `unpin()` | `function` | Returns the pinned block to the scrolling region. |
+The Scheduler supports dynamically pinning and unpinning resources through custom controls in the resource headers.
 
-A template expression runs with the template context as `data`, so it can read these fields but cannot hold the `pin()` and `unpin()` functions. Store the context on `window` while the template renders, then call the functions from a click handler.
+Use the [`resourceHeaderTemplate`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_ResourceHeaderTemplate) to display pin and unpin controls for each resource.
+
+The template receives information about the resource's current fixed state and provides methods to change it. The values are described by the [`ResourceDetails`](https://ej2.syncfusion.com/documentation/api/schedule/resourceDetails) interface.
+
+The following properties and methods are available:
+
+| Property or method | Description |
+|---|---|
+| `isFixed` | Indicates whether the resource is currently fixed. |
+| `fixedIndex` | Returns the resource's zero-based position in the fixed region. |
+| `canPin` | Indicates whether the resource can be pinned. |
+| `canUnpin` | Indicates whether the resource can be unpinned. |
+| `pin()` | Moves the resource into the fixed region. |
+| `unpin()` | Returns the resource to the scrollable region. |
+| `path` | Provides the names of ancestor resources. |
+
+### Add pin and unpin controls
+
+The following example demonstrates a resource header template with a button that changes according to the resource's current state.
 
 ```cshtml
 <ejs-schedule id="schedule" resourceHeaderTemplate="#resourceTemplate">
@@ -146,31 +158,143 @@ A template expression runs with the template context as `data`, so it can read t
 </script>
 ```
 
+When users select **Pin**, the resource moves into the fixed region. Selecting **Unpin** returns it to the scrollable region.
+
+The template updates according to the current pinning state.
+
 ## Fixed rows with hierarchical resources
 
-When resources have child levels, pinning moves a parent and its children as one block. For example, when employees are grouped under departments, pinning Development keeps that parent and its employee rows together in the fixed region, while pinning an employee alone fixes only that child. The `path` template value lists ancestor resource names from the outermost parent inward.
+Fixed rows support hierarchical resource grouping, allowing parent resources and their child resources to be managed together.
 
-* Pinning a child moves only that child.
-* Pinning the parent of an already pinned child joins the child to the parent's block.
-* Unpinning the block root returns the whole block to the scrolling region.
-* Expanding and collapsing a parent inside the fixed region affects the fixed block only.
-* Use `path` in the header template to show the parent names of a row.
+When a parent resource is pinned, the Scheduler moves the parent and its child resources into the fixed region as a single block.
+
+The following behaviors apply:
+
+- **Pin a parent resource:** The parent and its children move into the fixed region.
+- **Pin a child resource:** Only the selected child resource is pinned.
+- **Pin a parent with an already fixed child:** The child becomes part of the parent's fixed block.
+- **Unpin a parent resource:** The parent and its associated fixed block return to the scrollable region.
+- **Expand or collapse a parent:** The operation affects the corresponding resource hierarchy within the fixed region.
+
+For example, consider a Scheduler with departments and employees.
+
+```csharp
+ViewBag.Departments = new[]
+{
+    new { id = 1, text = "Development" },
+    new { id = 2, text = "Testing" }
+};
+ViewBag.Employees = new[]
+{
+    new { id = 101, text = "Amelia", departmentId = 1 },
+    new { id = 102, text = "Daniel", departmentId = 1 },
+    new { id = 103, text = "Sophia", departmentId = 2 },
+    new { id = 104, text = "James", departmentId = 2 }
+};
+```
+
+The resource hierarchy is configured using the [`groupIDField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#groupidfield) property to associate employees with their departments. Set it to `departmentId` on the `Employees` resource and list `Departments` before `Employees` in the group resources.
+
+When the Development department is pinned, its employee rows are included in the fixed block.
+
+This behavior is useful when users need to monitor an entire team or department while scrolling through other resources.
+
+## Customize the fixed-row separator
+
+The Scheduler displays a separator between fixed and scrollable resource rows.
+
+By default, the separator is visible when at least one resource is pinned.
+
+Developers can control its visibility and customize its appearance using the [`fixedRows`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings) configuration.
+
+### Show or hide the separator
+
+Use the [`showSeparator`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#showseparator) property to control separator visibility.
+
+```cshtml
+<e-schedule-group resources="@ViewBag.ResourceNames">
+    <e-group-fixedrows enable="true" showSeparator="false"></e-group-fixedrows>
+</e-schedule-group>
+```
+
+Setting `showSeparator` to `false` hides the separator while keeping the fixed-row functionality enabled.
+
+### Customize the separator template
+
+Use the [`separatorTemplate`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#separatortemplate) property to display custom content between the fixed and scrollable regions.
+
+The following example displays the number of pinned resources.
+
+```cshtml
+<e-schedule-group resources="@ViewBag.ResourceNames">
+    <e-group-fixedrows enable="true" separatorTemplate="<div class='fixed-row-separator'>Pinned resources: ${count}</div>"></e-group-fixedrows>
+</e-schedule-group>
+```
+
+The separator template receives the following values:
+
+| Property | Description |
+|---|---|
+| `fixedResources` | Collection of resources currently in the fixed region. |
+| `count` | Number of fixed resource rows. |
+
+The separator automatically reflects changes when resources are pinned or unpinned.
+
+### Customize resource and time separators separately
+
+The Scheduler also supports customizing the separator for the resource column and time-slot region independently.
+
+Use the following properties:
+
+| Property | Description |
+|---|---|
+| [`separatorPanelTemplate`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#separatorpaneltemplate) | Customizes the separator beneath the resource column. |
+| [`separatorTimeTemplate`](https://ej2.syncfusion.com/documentation/api/schedule/fixedRowsSettings#separatortimetemplate) | Customizes the separator beneath the time slots. |
+
+The resource-column separator remains stationary during horizontal scrolling, while the time-slot separator scrolls with the time axis.
+
+The following example configures both regions.
+
+```cshtml
+<e-schedule-group resources="@ViewBag.ResourceNames">
+    <e-group-fixedrows enable="true" separatorPanelTemplate="<div class='resource-separator'>Pinned resources</div>" separatorTimeTemplate="<div class='time-separator'>Fixed schedule area</div>"></e-group-fixedrows>
+</e-schedule-group>
+```
+
+**Note:** When `separatorTemplate` is configured along with the individual separator templates, the full-width `separatorTemplate` takes precedence.
 
 ## Handle fixed-row changes
 
-Pinning and unpinning raise [`actionBegin`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_ActionBegin) before the change and [`actionComplete`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_ActionComplete) after it. The `requestType` argument identifies the stage: `resourceFix` and `resourceUnfix` for `actionBegin`, and `resourceFixed` and `resourceUnfixed` for `actionComplete`.
+The Scheduler provides events to track resource pinning and unpinning operations.
 
-The event arguments for these events include the following properties:
+Use the [`actionBegin`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_ActionBegin) event to monitor or cancel a pinning operation before it is completed.
+
+Use the [`actionComplete`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_ActionComplete) event to perform additional actions after the fixed-row state changes.
+
+### Handle pinning and unpinning events
+
+The following request types identify fixed-row operations:
+
+| Event | Request type | Description |
+|---|---|---|
+| `actionBegin` | `resourceFix` | Triggered before a resource is pinned. |
+| `actionBegin` | `resourceUnfix` | Triggered before a resource is unpinned. |
+| `actionComplete` | `resourceFixed` | Triggered after a resource is pinned. |
+| `actionComplete` | `resourceUnfixed` | Triggered after a resource is unpinned. |
+
+The [`ActionEventArgs`](https://ej2.syncfusion.com/documentation/api/schedule/actionEventArgs) provide additional information about the affected resources.
 
 | Property | Description |
-|----------|-------------|
-| `fixedResources` | Resources affected by the change. |
-| `fixedIndex` | Zero-based position of the change in the fixed region. |
-| `previousFixedResources` | Complete fixed list before the change, in region order. |
-| `currentFixedResources` | Complete fixed list after the change, in region order. |
-| `cause` | `user` for a pin or unpin action, or `dataRefresh` when a data change updates the fixed rows. |
+|---|---|
+| `fixedResources` | Resources affected by the operation. |
+| `fixedIndex` | Position associated with the fixed-row change. |
+| `previousFixedResources` | Fixed resources before the operation. |
+| `currentFixedResources` | Fixed resources after the operation. |
+| `cause` | Indicates whether the change originated from a user action or data refresh. |
 
-Each resource entry contains `resource` and `resourceData`. A data refresh that changes the fixed rows raises only the `actionComplete` events with `cause` set to `dataRefresh`.
+### Track completed changes
+
+Use `actionComplete` to identify completed pinning and unpinning operations.
 
 ```cshtml
 <ejs-schedule id="schedule" actionBegin="onActionBegin" actionComplete="onActionComplete">
@@ -192,35 +316,31 @@ Each resource entry contains `resource` and `resourceData`. A data refresh that 
 </script>
 ```
 
-## Read fixed resources
+This event can be used to update application-level information, such as a pinned-resource counter or a custom resource summary.
 
-The `getFixedResources()` method returns the pinned resources in region order. Each entry provides `resource`, `resourceData`, `isFixed`, and `fixedIndex`. It returns an empty array when the fixed rows are not enabled for the active view.
+Changes caused by a resource data refresh can be identified through the `cause` property, which uses `dataRefresh` for those updates.
+
+## Retrieve fixed resources
+
+The Scheduler provides the [`getFixedResources()`](https://ej2.syncfusion.com/documentation/api/schedule#getfixedresources) method to retrieve resources currently displayed in the fixed region.
+
+The returned collection follows the fixed-region order.
+
+Each resource entry includes information such as:
+
+- `resource`: Resource configuration.
+- `resourceData`: Associated resource data.
+- `isFixed`: Current fixed state.
+- `fixedIndex`: Position within the fixed region.
+
+The following example retrieves the fixed resources.
 
 ```javascript
 var schedule = document.getElementById('schedule').ej2_instances[0];
 var pinned = schedule.getFixedResources();
 ```
 
-## Customize the fixed-row separator
-
-* Set `showSeparator` to `false` to hide the separator.
-* Use `separatorTemplate` for one strip across the full width.
-* Use `separatorPanelTemplate` and `separatorTimeTemplate` to design the resource column area and the time slot area independently. When `separatorTemplate` is also set, the single strip is used.
-
-Each separator template receives these values:
-
-| Value | Description |
-|-------|-------------|
-| `fixedResources` | Pinned resources in region order. |
-| `count` | Number of pinned rows. |
-
-```cshtml
-<e-schedule-group resources="@ViewBag.ResourceNames">
-    <e-group-fixedrows enable="true" separatorTemplate="<div class='pinned-strip'>Pinned resources: ${count}</div>"></e-group-fixedrows>
-</e-schedule-group>
-```
-
-The separator appears while at least one row is pinned. Separator templates receive `fixedResources` in fixed-region order and `count` for the number of pinned rows. Changing a template at runtime refreshes the strip.
+This method is useful for displaying fixed-resource summaries or reading the current pinned state.
 
 The sample pins the manager rows through `fixedField`, and users pin or unpin any row with the star in the `resourceHeaderTemplate`. A `separatorTemplate` shows the number of pinned resources. Because the sample sets [`rowAutoHeight`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_RowAutoHeight) to `false`, rows keep a fixed height when appointments are dragged, resized, or added in either region.
 
@@ -233,7 +353,10 @@ The sample pins the manager rows through `fixedField`, and users pin or unpin an
 {% endhighlight %}
 {% endtabs %}
 
-## See Also
+## See also
 
-* [Resources and Grouping](./resources)
-* [Row Auto Height](./row-auto-height)
+- [ASP.NET Core Scheduler getting started](https://help.syncfusion.com/scheduler-sdk/asp-net-core/schedule/getting-started)
+- [Scheduler resource grouping](https://help.syncfusion.com/scheduler-sdk/asp-net-core/schedule/resources)
+- [Timeline header rows](https://help.syncfusion.com/scheduler-sdk/asp-net-core/schedule/header-rows)
+- [Scheduler styling and appearance](https://help.syncfusion.com/scheduler-sdk/asp-net-core/schedule/scheduler-styling)
+- [Fixed Rows in TypeScript Scheduler](https://help.syncfusion.com/scheduler-sdk/typescript/schedule/fixed-rows)

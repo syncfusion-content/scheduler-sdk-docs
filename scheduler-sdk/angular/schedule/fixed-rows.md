@@ -456,7 +456,7 @@ The sample pins the manager rows through `fixedField`, and users pin or unpin an
 ## See also
 
 - [Angular Scheduler getting started](https://help.syncfusion.com/scheduler-sdk/angular/schedule/getting-started)
-- [Scheduler resource grouping](https://help.syncfusion.com/scheduler-sdk/typescript/schedule/resources)
+- [Scheduler resource grouping](https://help.syncfusion.com/scheduler-sdk/angular/schedule/resources)
 - [Timeline header rows](https://help.syncfusion.com/scheduler-sdk/angular/schedule/header-rows)
 - [Scheduler styling and appearance](https://help.syncfusion.com/scheduler-sdk/angular/schedule/scheduler-styling)
 - [Fixed Rows in TypeScript Scheduler](https://help.syncfusion.com/scheduler-sdk/typescript/schedule/fixed-rows)
