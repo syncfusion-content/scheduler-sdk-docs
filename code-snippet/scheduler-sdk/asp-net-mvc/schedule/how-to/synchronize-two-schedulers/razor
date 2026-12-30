@@ -3,13 +3,13 @@
 @(Html.EJS().Schedule("Scheduler1")
     .Width("100%")
     .Height("250px")
-    .SelectedDate(new DateTime(2026, 6, 1))
+    .SelectedDate(DateTime.Today)
     .CurrentView(View.TimelineWeek)
     .Views(view =>
     {
         view.Option(View.TimelineWeek).Add();
     })
-    .TimeScale(timescale => timescale.Enable(true).Interval(60).SlotCount(1))
+    .TimeScale(timescale => timescale.Enable(true).Interval(60).SlotCount(2))
     .StartHour("06:00")
     .EndHour("20:00")
     .RowAutoHeight(true)
@@ -27,13 +27,13 @@
 @(Html.EJS().Schedule("Scheduler2")
     .Width("100%")
     .Height("250px")
-    .SelectedDate(new DateTime(2026, 6, 1))
+    .SelectedDate(DateTime.Today)
     .CurrentView(View.TimelineWeek)
     .Views(view =>
     {
         view.Option(View.TimelineWeek).Add();
     })
-    .TimeScale(timescale => timescale.Enable(true).Interval(60).SlotCount(1))
+    .TimeScale(timescale => timescale.Enable(true).Interval(60).SlotCount(2))
     .StartHour("06:00")
     .EndHour("20:00")
     .RowAutoHeight(true)
@@ -84,17 +84,19 @@
     }
 
     function onScheduler1ActionComplete(args) {
-        onPartnerActionComplete(args, 'Scheduler2');
+        onPartnerActionComplete(args, 'Scheduler1', 'Scheduler2');
     }
 
     function onScheduler2ActionComplete(args) {
-        onPartnerActionComplete(args, 'Scheduler1');
+        onPartnerActionComplete(args, 'Scheduler2', 'Scheduler1');
     }
 
-    function onPartnerActionComplete(args, partnerId) {
+    function onPartnerActionComplete(args, sourceId, partnerId) {
         if (args.requestType === 'eventChanged' || args.requestType === 'eventCreated' || args.requestType === 'eventRemoved') {
-            // The events array is shared, so the partner only needs to re-read it.
-            getScheduler(partnerId).refreshEvents();
+            var source = getScheduler(sourceId);
+            var partner = getScheduler(partnerId);
+            partner.eventSettings.dataSource = source.eventSettings.dataSource;
+            partner.refreshEvents();
         }
         if (args.requestType === 'viewNavigate' || args.requestType === 'dateNavigate') {
             syncPartnerSchedulers();
