@@ -88,7 +88,7 @@ The Scheduler supports dynamically pinning and unpinning resources through custo
 
 Use the [`resourceHeaderTemplate`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.Schedule.html#Syncfusion_EJ2_Schedule_Schedule_ResourceHeaderTemplate) to display pin and unpin controls for each resource.
 
-The resource header template receives a client-side context with the current fixed state and methods to change it.
+The template receives information about the resource's current fixed state and provides methods to change it. The values are described by the [`ResourceDetails`](https://ej2.syncfusion.com/documentation/api/schedule/resourceDetails) interface.
 
 The following properties and methods are available:
 
@@ -282,7 +282,7 @@ The following request types identify fixed-row operations:
 | `actionComplete` | `resourceFixed` | Triggered after a resource is pinned. |
 | `actionComplete` | `resourceUnfixed` | Triggered after a resource is unpinned. |
 
-The client-side event arguments provide additional information about the affected resources.
+The [`ActionEventArgs`](https://ej2.syncfusion.com/documentation/api/schedule/actionEventArgs) provide additional information about the affected resources.
 
 | Property | Description |
 |---|---|
@@ -316,7 +316,7 @@ Changes caused by a resource data refresh can be identified through the `cause` 
 
 ## Retrieve fixed resources
 
-Call `getFixedResources()` on the client-side Scheduler instance to retrieve resources currently displayed in the fixed region.
+The Scheduler provides the [`getFixedResources()`](https://ej2.syncfusion.com/documentation/api/schedule#getfixedresources) method to retrieve resources currently displayed in the fixed region.
 
 The returned collection follows the fixed-region order.
 
