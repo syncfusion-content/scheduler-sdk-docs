@@ -31,11 +31,8 @@
 )
 
 <script type="text/javascript">
-    function onRestrictionChange(args = { value: 'None' }) {
-        var element = document.getElementById('schedule');
-        if (element) {
-            var scheduleObj = Reflect.get(element, 'ej2_instances')[0];
-            scheduleObj.eventDragRestriction = args.value;
-        }
+    function onRestrictionChange(args) {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.eventDragRestriction = args.value;
     }
 </script>

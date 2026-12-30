@@ -26,11 +26,7 @@
 )
 
 <script type="text/javascript">
-    function getSchedule() {
-        var element = document.getElementById('schedule');
-        return element ? Reflect.get(element, 'ej2_instances')?.[0] : undefined;
-    }
-    function onActionComplete(args = { requestType: '' }) {
+    function onActionComplete(args) {
         if (args.requestType === 'undoAction' || args.requestType === 'redoAction') {
             showHistory();
         }
@@ -39,29 +35,30 @@
         showHistory();
     }
     function showHistory() {
-        var scheduleObj = getSchedule();
-        var status = document.getElementById('status');
-        if (!scheduleObj || !status) {
-            return;
-        }
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
         var history = scheduleObj.getUndoRedoHistory();
-        status.textContent =
+        document.getElementById('status').textContent =
             'Undo steps: ' + history.undoStack.length + ' | Redo steps: ' + history.redoStack.length;
     }
-    document.getElementById('undo')?.addEventListener('click', function () {
-        getSchedule()?.undo();
-    });
-    document.getElementById('redo')?.addEventListener('click', function () {
-        getSchedule()?.redo();
-    });
-    document.getElementById('undo-all')?.addEventListener('click', function () {
-        getSchedule()?.undoAll();
-    });
-    document.getElementById('redo-all')?.addEventListener('click', function () {
-        getSchedule()?.redoAll();
-    });
-    document.getElementById('clear')?.addEventListener('click', function () {
-        getSchedule()?.clearUndoRedoHistory();
+    document.getElementById('undo').onclick = function () {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.undo();
+    };
+    document.getElementById('redo').onclick = function () {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.redo();
+    };
+    document.getElementById('undo-all').onclick = function () {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.undoAll();
+    };
+    document.getElementById('redo-all').onclick = function () {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.redoAll();
+    };
+    document.getElementById('clear').onclick = function () {
+        var scheduleObj = document.getElementById('schedule').ej2_instances[0];
+        scheduleObj.clearUndoRedoHistory();
         showHistory();
-    });
+    };
 </script>

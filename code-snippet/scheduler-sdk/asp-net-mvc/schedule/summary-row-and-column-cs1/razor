@@ -17,7 +17,7 @@
 )
 
 <script type="text/javascript">
-    function onRenderSummaryCell(args = { renderType: '', eventData: [], mode: '', text: '' }) {
+    function onRenderSummaryCell(args) {
         if (args.renderType === 'SummaryRowLabel' || args.renderType === 'SummaryColumnLabel') {
             return;
         }

@@ -53,17 +53,16 @@
     var isScheduler2Syncing = false;
     var isNavigationSyncing = false;
 
-    function getScheduler(id = '') {
-        var element = document.getElementById(id);
-        return element ? Reflect.get(element, 'ej2_instances')?.[0] : undefined;
+    function getScheduler(id) {
+        return document.getElementById(id).ej2_instances[0];
     }
 
-    function onScheduler1ScrollChange(args = { region: '', position: { top: 0, left: 0 } }) {
+    function onScheduler1ScrollChange(args) {
         if (isScheduler2Syncing) {
             return;
         }
         isScheduler1Syncing = true;
-        getScheduler('Scheduler2')?.setScrollPosition({
+        getScheduler('Scheduler2').setScrollPosition({
             region: args.region, top: args.position.top, left: args.position.left
         });
         window.requestAnimationFrame(function () {
@@ -71,12 +70,12 @@
         });
     }
 
-    function onScheduler2ScrollChange(args = { region: '', position: { top: 0, left: 0 } }) {
+    function onScheduler2ScrollChange(args) {
         if (isScheduler1Syncing) {
             return;
         }
         isScheduler2Syncing = true;
-        getScheduler('Scheduler1')?.setScrollPosition({
+        getScheduler('Scheduler1').setScrollPosition({
             region: args.region, top: args.position.top, left: args.position.left
         });
         window.requestAnimationFrame(function () {
@@ -84,22 +83,20 @@
         });
     }
 
-    function onScheduler1ActionComplete(args = { requestType: '' }) {
+    function onScheduler1ActionComplete(args) {
         onPartnerActionComplete(args, 'Scheduler1', 'Scheduler2');
     }
 
-    function onScheduler2ActionComplete(args = { requestType: '' }) {
+    function onScheduler2ActionComplete(args) {
         onPartnerActionComplete(args, 'Scheduler2', 'Scheduler1');
     }
 
-    function onPartnerActionComplete(args = { requestType: '' }, sourceId = '', partnerId = '') {
+    function onPartnerActionComplete(args, sourceId, partnerId) {
         if (args.requestType === 'eventChanged' || args.requestType === 'eventCreated' || args.requestType === 'eventRemoved') {
             var source = getScheduler(sourceId);
             var partner = getScheduler(partnerId);
-            if (source && partner) {
-                partner.eventSettings.dataSource = source.eventSettings.dataSource;
-                partner.refreshEvents();
-            }
+            partner.eventSettings.dataSource = source.eventSettings.dataSource;
+            partner.refreshEvents();
         }
         if (args.requestType === 'viewNavigate' || args.requestType === 'dateNavigate') {
             syncPartnerSchedulers();
@@ -110,12 +107,9 @@
         if (isNavigationSyncing) {
             return;
         }
+        isNavigationSyncing = true;
         var scheduler1 = getScheduler('Scheduler1');
         var scheduler2 = getScheduler('Scheduler2');
-        if (!scheduler1 || !scheduler2) {
-            return;
-        }
-        isNavigationSyncing = true;
         scheduler2.currentView = scheduler1.currentView;
         scheduler2.selectedDate = new Date(scheduler1.selectedDate);
         scheduler2.dataBind();

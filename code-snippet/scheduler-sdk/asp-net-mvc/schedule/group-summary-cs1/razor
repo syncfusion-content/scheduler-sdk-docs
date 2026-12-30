@@ -22,7 +22,7 @@
 )
 
 <script type="text/javascript">
-    function onRenderSummaryCell(args = { renderType: '', eventData: [], text: '' }) {
+    function onRenderSummaryCell(args) {
         if (args.renderType === 'SummaryRow' ||
             args.renderType === 'SummaryColumn' ||
             args.renderType === 'SummaryTotal') {
