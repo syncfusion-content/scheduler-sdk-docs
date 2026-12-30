@@ -14,7 +14,7 @@
         view.Option(View.TimelineWeek).Add();
     })
     .Group(group => group
-        .Resources(ViewBag.ResourceNames)
+        .Resources((string[])ViewBag.ResourceNames)
         .FixedRows(fixedRows => fixedRows
             .Enable(true)
             .ShowSeparator(true)
