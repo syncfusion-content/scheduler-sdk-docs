@@ -160,7 +160,7 @@ const group = {
 };
 ```
 
-The resource hierarchy is configured using the [`groupIDField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#groupidfield) property to associate employees with their departments. Set it to `departmentId` on the `Employees` resource.
+The resource hierarchy is configured using the [`groupIDField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#groupidfield) property to associate employees with their departments.
 
 When the Development department is pinned, its employee rows are included in the fixed block.
 
@@ -282,14 +282,9 @@ The [`ActionEventArgs`](https://ej2.syncfusion.com/documentation/api/schedule/ac
 Use `actionComplete` to identify completed pinning and unpinning operations.
 
 ```js
-actionBegin: function (args) {
-    if (args.requestType === 'resourceFix' && scheduleObj.getFixedResources().length >= 3) {
-        args.cancel = true;
-    }
-},
 actionComplete: function (args) {
     if (args.requestType === 'resourceFixed' || args.requestType === 'resourceUnfixed') {
-        console.log(args.currentFixedResources.length + ' resources pinned');
+        console.log('Currently fixed resources:', args.currentFixedResources);
     }
 }
 ```

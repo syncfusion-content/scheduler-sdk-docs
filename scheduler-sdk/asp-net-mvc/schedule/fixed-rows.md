@@ -198,7 +198,7 @@ ViewBag.Employees = new[]
 };
 ```
 
-The resource hierarchy is configured using the [`groupIDField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#groupidfield) property to associate employees with their departments. Set it to `departmentId` on the `Employees` resource and list `Departments` before `Employees` in the group resources.
+The resource hierarchy is configured using the [`groupIDField`](https://ej2.syncfusion.com/documentation/api/schedule/resources#groupidfield) property to associate employees with their departments.
 
 When the Development department is pinned, its employee rows are included in the fixed block.
 
@@ -303,22 +303,15 @@ Use `actionComplete` to identify completed pinning and unpinning operations.
 
 ```cshtml
 @(Html.EJS().Schedule("schedule")
-    .ActionBegin("onActionBegin")
     .ActionComplete("onActionComplete")
     // schedule configuration
     .Render()
 )
 
 <script type="text/javascript">
-    function onActionBegin(args) {
-        var schedule = document.getElementById('schedule').ej2_instances[0];
-        if (args.requestType === 'resourceFix' && schedule.getFixedResources().length >= 3) {
-            args.cancel = true;
-        }
-    }
     function onActionComplete(args) {
         if (args.requestType === 'resourceFixed' || args.requestType === 'resourceUnfixed') {
-            console.log(args.currentFixedResources.length + ' resources pinned after ' + args.cause);
+            console.log('Currently fixed resources:', args.currentFixedResources);
         }
     }
 </script>
