@@ -11,7 +11,7 @@
     })
     .EventSettings(e => e.DataSource(ViewBag.datasource))
     .SummaryRow(sr => sr.Enable(true))
-    .SummaryColumn(sc => sc.Enable(true).CellUnit(SummaryCellUnit.Slot))
+    .SummaryColumn(sc => sc.Enable(true).CellUnit(SummaryColumnCellUnit.Slot))
     .RenderSummaryCell("onRenderSummaryCell")
     .Render()
 )
