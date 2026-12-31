@@ -1362,6 +1362,7 @@ You can customize the month cell appearance by using the [CellTemplate](https://
 
 N>
 * The BindingContext of the `CellTemplate` is the [SchedulerMonthCellDetails](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellDetails.html).
+* The [IsLeadingOrTrailingDate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerMonthCellDetails.html#Syncfusion_Maui_Scheduler_SchedulerMonthCellDetails_IsLeadingOrTrailingDate) property of `SchedulerMonthCellDetails` is `true` when the cell date belongs to the previous or next month. Use it in the template to style these cells differently.
 
 ### Customize month cell appearance using DataTemplateSelector
 

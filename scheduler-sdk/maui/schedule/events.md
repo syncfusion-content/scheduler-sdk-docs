@@ -22,7 +22,7 @@ A [Tapped](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SfSched
 
     * [Appointments](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerInteractionEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerInteractionEventArgs_Appointments): Returns the selected appointments.
     * [Date](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerInteractionEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerInteractionEventArgs_Date) : Returns the selected date.
-    * [Element](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerInteractionEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerInteractionEventArgs_Element) : Returns the `Scheduler` element tapped.
+    * [Element](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerInteractionEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerInteractionEventArgs_Element) : Returns the `Scheduler` element tapped as a [SchedulerElement](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerElement.html) value. The values are `Appointment`, `SchedulerCell`, `Header`, `ViewHeader`, `ResourceHeader`, `AllDayViewControl`, `MoreAppointmentRegion`, and `WeekNumber`.
     * [Resource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerInteractionEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerInteractionEventArgs_Resource) : Returns the resource associated with the tapped element.
     * [WeekNumber](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerInteractionEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerInteractionEventArgs_WeekNumber) : Returns the tapped week number value.
 
@@ -183,6 +183,8 @@ The [SelectionChanged](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Sched
 
     * [NewValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerSelectionChangedEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerSelectionChangedEventArgs_NewValue): Returns the new selected date.
     * [OldValue](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerSelectionChangedEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerSelectionChangedEventArgs_OldValue) : Returns the old selected date.
+    * [NewResource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerSelectionChangedEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerSelectionChangedEventArgs_NewResource) : Returns the resource of the newly selected cell in resource views.
+    * [OldResource](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerSelectionChangedEventArgs.html#Syncfusion_Maui_Scheduler_SchedulerSelectionChangedEventArgs_OldResource) : Returns the resource of the previously selected cell in resource views.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -200,6 +202,8 @@ private void OnSchedulerSelectionChanged(object sender, SchedulerSelectionChange
 {
     var oldDateTime = e.OldValue;
     var newDateTime = e.NewValue;
+    var oldResource = e.OldResource;
+    var newResource = e.NewResource;
 }
 
 {% endhighlight %}
@@ -524,6 +528,8 @@ public class SchedulerInteractionViewModel
     {
         var newDateTime = obj.NewValue;
         var oldDateTime = obj.OldValue;
+        var newResource = obj.NewResource;
+        var oldResource = obj.OldResource;
     }
 }
 

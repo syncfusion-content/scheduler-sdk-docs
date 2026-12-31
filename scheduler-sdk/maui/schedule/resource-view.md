@@ -1701,6 +1701,43 @@ public partial class MainPage : ContentPage
 
 ![sticky resources rows in timeline view in .NET MAUI Scheduler.](images/resource-view/sticky-resource-view-timeline.gif)
 
+### Customize the sticky resource row height
+
+The [StickyResourceHeight](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_StickyResourceHeight) property allows you to customize the height of the sticky resource area. By default, the height is automatically adjusted based on the available content. You can specify a custom height to control the space occupied by the sticky resource area.
+
+{% tabs %}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="7" %}
+
+<ContentPage
+    . . .
+    xmlns:scheduler="clr-namespace:Syncfusion.Maui.Scheduler;assembly=Syncfusion.Maui.Scheduler">
+
+    <scheduler:SfScheduler x:Name="Scheduler" View="TimelineDay">
+        <scheduler:SfScheduler.ResourceView>
+            <scheduler:SchedulerResourceView StickyResourceHeight="80"/>
+        </scheduler:SfScheduler.ResourceView>
+    </schedule:SfScheduler>
+</ContentPage>
+
+{% endhighlight %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="10" %}
+
+using Syncfusion.Maui.Scheduler;
+using System.Collections.ObjectModel;
+
+. . .
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+		this.scheduler.ResourceView.StickyResourceHeight = 80;
+    }
+}
+
+{% endhighlight %}
+{% endtabs %}
+
 ## Resource header title
 
 The [HeaderTitle](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html#Syncfusion_Maui_Scheduler_SchedulerResourceView_HeaderTitle) property of [SchedulerResourceView](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Scheduler.SchedulerResourceView.html) displays a title above the resource headers. It helps to label the resource section, for example, `Employees` or `Rooms`. The default value is `null`, and the title is not displayed.
