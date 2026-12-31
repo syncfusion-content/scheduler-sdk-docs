@@ -16,7 +16,7 @@ Quasar is a Vue.js-based open-source framework designed to build high-performanc
 
 ## Prerequisites
 
-[System requirements for Vue UI components](../system-requirements)
+[System requirements for Vue UI components](https://ej2.syncfusion.com/vue/documentation/system-requirements)
 
 ## Set up the Quasar project
 
