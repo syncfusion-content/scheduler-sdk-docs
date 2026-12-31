@@ -179,6 +179,7 @@ The following behaviors apply:
 For example, consider a Scheduler with departments and employees.
 
 ```csharp
+ViewBag.ResourceNames = new[] { "Departments", "Employees" };
 ViewBag.Departments = new[]
 {
     new { id = 1, text = "Development" },
@@ -191,6 +192,12 @@ ViewBag.Employees = new[]
     new { id = 103, text = "Sophia", departmentId = 2 },
     new { id = 104, text = "James", departmentId = 2 }
 };
+```
+
+```cshtml
+<e-schedule-group resources="@ViewBag.ResourceNames">
+    <e-group-fixedrows enable="true"></e-group-fixedrows>
+</e-schedule-group>
 ```
 
 The resource hierarchy is configured using the [`groupIDField`](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.Schedule.ScheduleResource.html#Syncfusion_EJ2_Schedule_ScheduleResource_GroupIDField) property to associate employees with their departments.
